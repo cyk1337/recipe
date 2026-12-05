@@ -1,0 +1,131 @@
+{
+  "version": "1.0",
+  "kicker": "DRY-FRIED SPICY PORK",
+  "equipment": ["28 cm 平底炒锅", "锅铲", "细探针温度计"],
+  "prepTime": 12,
+  "cookTime": 18,
+  "variant": "历史肉类未细分，本站复做版明确选猪里脊。参考鲜椒干煸肉丝的配料，结合干辣椒后下的顺序，采用分批煸炒而非深油炸。",
+  "preps": [
+    {
+      "name": "猪里脊",
+      "glyph": "pork",
+      "cut": "长 5 cm，截面约 3 × 3 mm",
+      "why": "不切成易断的细末，条形一致更好控制水分。"
+    },
+    {
+      "name": "青红椒与干辣椒",
+      "glyph": "pepper",
+      "cut": "鲜椒切 2 cm 小段；干椒剪段去部分籽",
+      "why": "鲜椒带来清香和水分，干椒短炒提香，两者都后下。"
+    },
+    {
+      "name": "葱姜蒜",
+      "glyph": "aromatics",
+      "cut": "葱 3 cm 段；姜丝、蒜片",
+      "why": "香料后下，避免随肉长煸而焦黑。"
+    }
+  ],
+  "steps": [
+    {
+      "title": "肉丝切齐，表面吸干",
+      "time": "5 分钟",
+      "heat": "不开火",
+      "before": "整块猪肉",
+      "after": "3 mm 肉丝",
+      "shape": "strips",
+      "detail": "猪里脊切 3 mm 薄片再切丝，长度约 5 cm；厨房纸轻压去多余液体。",
+      "check": "肉丝粗细一致，没有一滩肉汁。",
+      "fix": "太细会碎，太粗会外干内生。"
+    },
+    {
+      "title": "轻调味，冷藏短腌",
+      "time": "10 分钟",
+      "heat": "冷藏",
+      "before": "肉丝",
+      "after": "薄味肉丝",
+      "shape": "marinate",
+      "detail": "用一半生抽和料酒抓匀，不加厚淀粉糊。葱姜蒜、干辣椒与花椒同时备齐。",
+      "check": "只薄薄附味，碗底无积液。",
+      "fix": "不要追求滑肉式大量吸水；这道需要后续煸去水汽。"
+    },
+    {
+      "title": "分批煸肉，等水汽下降",
+      "time": "6–9 分钟参考",
+      "heat": "中火",
+      "before": "腌肉丝",
+      "after": "干香肉丝",
+      "shape": "strips-pan",
+      "detail": "总油 12 g，约 9 g 用于煸肉。肉丝单层摊开，定型后拨散，不停观察颜色和水汽。",
+      "check": "水汽减少，肉丝浅褐且仍能弯曲；厚丝需达到本站保守目标 74°C。",
+      "fix": "不要煸到又黑又硬；温度未够时先继续熟化，不急着下易焦香料。"
+    },
+    {
+      "title": "香料单独短炒",
+      "time": "1–2 分钟",
+      "heat": "中小火",
+      "before": "姜蒜辣椒",
+      "after": "香而不黑",
+      "shape": "chili-pan",
+      "detail": "肉丝盛出，余下 3 g 油先炒姜蒜、干辣椒和花椒约 20 秒，再下 80 g 青红椒炒到略软。",
+      "check": "鲜椒仍亮绿／红，干椒红褐而不黑，空气中无刺鼻焦烟。",
+      "fix": "锅太热先离火片刻再下香料。"
+    },
+    {
+      "title": "回锅收干，最后放葱",
+      "time": "1–2 分钟",
+      "heat": "中大火",
+      "before": "熟肉丝 + 调味",
+      "after": "干香成品",
+      "shape": "plate",
+      "detail": "肉丝回锅，加余生抽与 1 g 糖，快速翻匀，最后放葱段。汁收干后即出锅。",
+      "check": "盘底少汁，肉丝完整，入口有嚼劲但不硬。",
+      "fix": "发咸时不要加更多糖掩盖，可搭无盐蔬菜；下次减少酱油。"
+    }
+  ],
+  "lanes": [
+    {
+      "name": "肉丝支路",
+      "input": "猪里脊 220 g",
+      "prep": "5 cm × 3 mm 丝",
+      "cook": "分批煸至熟透干香",
+      "join": "步骤 05 回锅"
+    },
+    {
+      "name": "香料支路",
+      "input": "辣椒 + 葱姜蒜",
+      "prep": "切段切丝",
+      "cook": "后下短炒",
+      "join": "步骤 05 收味"
+    }
+  ],
+  "finish": ["肉丝深浅均匀，不焦黑、不硬脆。", "香料后下，干香而不是烧焦香。"],
+  "troubles": [
+    "肉很柴：火大且煸过头，或条切得太细。",
+    "不干香：腌料积水多、锅小或所有食材一起下锅。"
+  ],
+  "storage": "熟食两小时内分装浅盒并冷藏至 4°C 或以下；环境高于 32°C 时缩短为一小时。冷藏 3–4 天内吃完，复热中心达到 74°C。",
+  "references": [
+    {
+      "title": "鲜椒干煸肉丝：配料与成品参考",
+      "url": "https://m.meishichina.com/recipe/257079/",
+      "type": "做法参考"
+    },
+    {
+      "title": "干煸肉丝",
+      "url": "https://m.xiachufang.com/recipe/77440/",
+      "type": "做法参考"
+    },
+    {
+      "title": "FoodSafety.gov：熟度与复热温度",
+      "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-cooking-temperature",
+      "type": "食品安全"
+    },
+    {
+      "title": "FoodSafety.gov：剩菜冷藏与复热",
+      "url": "https://www.foodsafety.gov/blog/leftovers-gift-keeps-giving",
+      "type": "保存参考"
+    }
+  ],
+  "scaleMode": "linear",
+  "scaleNote": "按人数换算食材；火候、尺寸与每批装锅量保持不变，人数增加时分批做。"
+}

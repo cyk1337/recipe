@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "sources": [
     {
       "recipe": "beef-eggs",
@@ -48,6 +48,63 @@
       "saves": "5.4 万",
       "checked": "2026-12-05",
       "reason": "指定图文配方，确实含肉末。已核对作者评论区更正步骤图，采用先炒肉末、再炒蒜与杏鲍菇的顺序。下方主料克数为本站建议。"
+    },
+    {
+      "recipe": "di-san-xian",
+      "platform": "下厨房",
+      "author": "孔老师教做菜",
+      "title": "经典地三鲜",
+      "url": "https://m.xiachufang.com/recipe/106047349/",
+      "image": "https://i2.chuimg.com/e85ff1e674834149b971c751a60cf75b_1000w_667h.jpg",
+      "checked": "2026-12-06"
+    },
+    {
+      "recipe": "song-fa-bak-kut-teh",
+      "platform": "品牌官网",
+      "author": "松发 Song Fa",
+      "title": "排骨肉骨茶",
+      "url": "https://songfa.com.sg/products/pork-ribs-soup",
+      "image": "https://cdn.shopify.com/s/files/1/0013/0256/0841/products/01_Pork_Ribs_Soup.jpg?v=1535606808",
+      "label": "松发官网配图",
+      "checked": "2026-12-05"
+    },
+    {
+      "recipe": "garlic-ribs",
+      "platform": "下厨房",
+      "author": "臻小灶",
+      "title": "家庭版蒜香排骨",
+      "url": "https://m.xiachufang.com/recipe/106475308/",
+      "image": "https://i2.chuimg.com/e4477a925de84754b9fcf46da1b5fe17_1000w_750h.jpg?imageView2/1/w/640/h/520/q/75/format/jpg",
+      "label": "菜谱实物参考",
+      "checked": "2026-12-05"
+    },
+    {
+      "recipe": "pepper-chicken",
+      "platform": "下厨房",
+      "author": "雪雪是小猴",
+      "title": "小炒鸡腿肉",
+      "url": "https://m.xiachufang.com/recipe/104589363/",
+      "image": "https://i2.chuimg.com/71daf66926504d3fb7a843f93a1e0976_3024w_3024h.jpg",
+      "checked": "2026-12-06"
+    },
+    {
+      "recipe": "stir-fried-carrot",
+      "platform": "The Cook’s Treat",
+      "author": "The Cook’s Treat",
+      "title": "Garlic Butter Sautéed Carrots",
+      "url": "https://thecookstreat.com/garlic-butter-sauteed-carrots/",
+      "image": "https://i0.wp.com/thecookstreat.com/wp-content/uploads/2018/06/Garlic-butter-sauteed-carrots2.jpg?ssl=1",
+      "checked": "2026-12-06"
+    },
+    {
+      "recipe": "dry-fried-spicy-pork",
+      "platform": "下厨房",
+      "author": "灯芯绒",
+      "title": "干煸肉丝",
+      "url": "https://m.xiachufang.com/recipe/77440/",
+      "image": "https://i2.chuimg.com/b6dfbdac86f911e6a9a10242ac110002_400w_300h.jpg?imageView2/1/w/640/h/520/q/75/format/jpg",
+      "label": "菜谱实物参考",
+      "checked": "2026-12-05"
     }
   ]
 }

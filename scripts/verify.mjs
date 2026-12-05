@@ -5,6 +5,51 @@ import { prepareCatalog } from "./catalog.mjs";
 const root = resolve(import.meta.dirname, ".."),
   out = resolve(root, "_site");
 const recipes = JSON.parse(await readFile(resolve(root, "data/recipes.json")));
+assert.equal(recipes.length, 10, "Every archived dish has a local recipe");
+assert.equal(
+  recipes.find((r) => r.id === "stir-fried-carrot").title,
+  "蒜香胡萝卜",
+);
+for (const recipe of recipes) {
+  const sop = JSON.parse(
+    await readFile(resolve(root, `data/sop/${recipe.id}.json`)),
+  );
+  assert(sop.preps.length >= 3 && sop.steps.length >= 5);
+  for (const step of sop.steps)
+    for (const key of [
+      "title",
+      "time",
+      "heat",
+      "before",
+      "after",
+      "detail",
+      "check",
+      "fix",
+      "shape",
+    ])
+      assert(
+        typeof step[key] === "string" && step[key].trim(),
+        `${recipe.id}: missing ${key}`,
+      );
+  assert(sop.references.length >= 2);
+  await stat(resolve(out, `sop/${recipe.id}-master.svg`));
+  const page = await readFile(
+    resolve(out, `recipes/${recipe.id}/index.html`),
+    "utf8",
+  );
+  assert.equal(
+    [...page.matchAll(/class="sop-step"/g)].length,
+    sop.steps.length,
+  );
+  assert.equal(
+    [...page.matchAll(/class="prep-drawing-card"/g)].length,
+    sop.preps.length,
+  );
+  assert(page.includes('id="sop-references"'));
+  assert(page.includes("data-blueprint-dialog"));
+  if (sop.scaleMode === "fixed") assert(!page.includes("data-servings="));
+  else assert.equal([...page.matchAll(/data-servings=/g)].length, 4);
+}
 const weeks = JSON.parse(await readFile(resolve(root, "data/weeks.json")));
 const history = JSON.parse(await readFile(resolve(root, "data/history.json")));
 const catalog = prepareCatalog(
@@ -28,10 +73,7 @@ assert(
     .find((entry) => entry.id === "song-fa-bak-kut-teh")
     .foods.includes("猪肉"),
 );
-assert.equal(
-  catalog.find((entry) => entry.id === "garlic-ribs").method,
-  "待补充",
-);
+assert.equal(catalog.find((entry) => entry.id === "garlic-ribs").method, "烤");
 assert(history.every((entry) => entry.cookedOn === null));
 assert.equal(
   recipes.find((r) => r.id === "pepper-pork").source.url,
@@ -120,6 +162,11 @@ async function walk(dir) {
 const pages = (await walk(out)).filter((p) => p.endsWith(".html"));
 for (const page of pages) {
   const html = await readFile(page, "utf8");
+  assert(!html.includes("<select"), `No native dropdowns: ${page}`);
+  assert(
+    !html.includes('href="https://github.com/'),
+    `No GitHub site link: ${page}`,
+  );
   const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]);
   assert.equal(ids.length, new Set(ids).size, "Duplicate IDs in " + page);
   for (const match of html.matchAll(/aria-controls="([^"]+)"/g))

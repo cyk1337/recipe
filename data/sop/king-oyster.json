@@ -1,0 +1,129 @@
+{
+  "version": "1.0",
+  "kicker": "KING OYSTER & MINCED PORK",
+  "equipment": ["28 cm 不粘炒锅", "漏勺", "干净夹子", "细探针温度计"],
+  "prepTime": 12,
+  "cookTime": 13,
+  "variant": "采用 nono 的美食厨房评论区更正版顺序。原笔记未标主料克数，本站选瘦猪肉末 80 g 和杏鲍菇 400 g 作为两人建议，不回填历史。",
+  "preps": [
+    {
+      "name": "杏鲍菇",
+      "glyph": "mushroom",
+      "cut": "纵切 3–4 mm 长片",
+      "why": "厚度接近便于煸干水分，太薄容易破。"
+    },
+    {
+      "name": "瘦猪肉末",
+      "glyph": "mince",
+      "cut": "选颗粒约 3–5 mm 的肉末",
+      "why": "摊开炒散，避免一大团外熟内生。"
+    },
+    {
+      "name": "蒜与葱",
+      "glyph": "aromatics",
+      "cut": "蒜切末；葱切小粒",
+      "why": "蒜在肉末盛出后炒，葱花在最后加。"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切片，调好肉末",
+      "time": "5 分钟",
+      "heat": "不开火",
+      "before": "整菇 + 肉末",
+      "after": "薄片 + 腌肉末",
+      "shape": "mushroom-slices",
+      "detail": "杏鲍菇纵切薄片。肉末加 2 g 生抽、1 g 老抽、料酒、淀粉和少量总油拌匀。",
+      "check": "片厚 3–4 mm，肉末能用筷子拨开。",
+      "fix": "原作者更正版是肉末先炒，别误把蒜末当这一工序。"
+    },
+    {
+      "title": "焯片后沥水",
+      "time": "约 1 分钟 + 冷却",
+      "heat": "沸水",
+      "before": "菇片",
+      "after": "沥干菇片",
+      "shape": "blanch",
+      "detail": "沸水放入菇片约 1 分钟，捞出，稍凉到不烫手再用干净器具轻压去水。",
+      "check": "没有持续滴水，片形完整。",
+      "fix": "不要徒手挤滚烫的菇片；水没沥干会难以煸香。"
+    },
+    {
+      "title": "肉末炒散炒熟",
+      "time": "2–3 分钟参考",
+      "heat": "中火",
+      "before": "腌肉末",
+      "after": "熟肉粒",
+      "shape": "mince-pan",
+      "detail": "总油 8 g 分配使用，先用一部分炒肉末，铲散后炒熟盛出。",
+      "check": "肉末中心至少 71°C；生猪肉末不能只看变色判断。",
+      "fix": "如果凝成团，用铲切散继续加热，再确认熟度。"
+    },
+    {
+      "title": "蒜香后煸菇",
+      "time": "5–7 分钟",
+      "heat": "中大火",
+      "before": "沥干菇片",
+      "after": "焦边菇片",
+      "shape": "mushroom-pan",
+      "detail": "余油炒香蒜末，加入菇片铺开，中途翻动，等水汽明显减少再翻炒上色。",
+      "check": "片边浅金，水汽减少，锅底不再有一滩水。",
+      "fix": "锅小分批，不为催焦不断补油，也不要煎黑。"
+    },
+    {
+      "title": "肉末回锅，薄酱收尾",
+      "time": "1 分钟",
+      "heat": "中火",
+      "before": "熟菇 + 熟肉末",
+      "after": "均匀裹味",
+      "shape": "plate",
+      "detail": "肉末回锅，加入余生抽、蚝油、孜然与可选辣椒粉，翻匀撒葱。",
+      "check": "肉粒分布均匀，菇片有弹性，盘底无厚汁。",
+      "fix": "多种酱已含钠，不再追加盐。"
+    }
+  ],
+  "lanes": [
+    {
+      "name": "菌菇支路",
+      "input": "杏鲍菇 400 g",
+      "prep": "3–4 mm 片 → 焯水",
+      "cook": "沥干 → 煸金黄",
+      "join": "步骤 05 合锅"
+    },
+    {
+      "name": "肉末支路",
+      "input": "猪肉末 80 g",
+      "prep": "调味拌匀",
+      "cook": "先炒熟后盛出",
+      "join": "步骤 05 回锅"
+    }
+  ],
+  "finish": [
+    "菌菇熟透而有弹性，肉末分散。",
+    "属于含肉菜，搭配叶菜，不按纯素配菜计算。"
+  ],
+  "troubles": [
+    "不香而出水：菇片沥水不够或锅太拥挤。",
+    "肉末成块：入锅后没有及时铲散，需拨开再确认熟度。"
+  ],
+  "storage": "熟食两小时内分装浅盒并冷藏至 4°C 或以下；环境高于 32°C 时缩短为一小时。冷藏 3–4 天内吃完，复热中心达到 74°C。",
+  "references": [
+    {
+      "title": "感谢网友🙏……这个配方是真的！！",
+      "url": "https://xhslink.cn/o/AcKfNdpUgKQ",
+      "type": "做法参考"
+    },
+    {
+      "title": "FoodSafety.gov：熟度与复热温度",
+      "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-cooking-temperature",
+      "type": "食品安全"
+    },
+    {
+      "title": "FoodSafety.gov：剩菜冷藏与复热",
+      "url": "https://www.foodsafety.gov/blog/leftovers-gift-keeps-giving",
+      "type": "保存参考"
+    }
+  ],
+  "scaleMode": "linear",
+  "scaleNote": "按人数换算食材；火候、尺寸与每批装锅量保持不变，人数增加时分批做。"
+}

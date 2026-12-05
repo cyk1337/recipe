@@ -1,0 +1,129 @@
+{
+  "version": "1.0",
+  "kicker": "CHILI CHICKEN",
+  "equipment": ["28 cm 炒锅", "厨房剪刀", "细探针温度计"],
+  "prepTime": 15,
+  "cookTime": 15,
+  "variant": "根据小炒鸡腿肉的分段下料思路整理为本站定量版，减少油与咸味酱叠加；采用去骨鸡腿，不含骨鸡块。",
+  "preps": [
+    {
+      "name": "鸡腿肉",
+      "glyph": "chicken",
+      "cut": "去骨去多余皮脂，切 2 cm 块",
+      "why": "不要切成大小悬殊的碎丁，大块会延后熟透。"
+    },
+    {
+      "name": "青椒与小米辣",
+      "glyph": "pepper",
+      "cut": "青椒 2 cm 块；小米辣细圈",
+      "why": "青椒是主配菜，小米辣用于可选辣度。"
+    },
+    {
+      "name": "姜蒜与豆豉",
+      "glyph": "aromatics",
+      "cut": "姜蒜切片，豆豉轻切",
+      "why": "配料先备齐，快炒时不会分神。"
+    }
+  ],
+  "steps": [
+    {
+      "title": "先切蔬菜，再处理鸡肉",
+      "time": "5 分钟",
+      "heat": "不开火",
+      "before": "鸡腿 + 辣椒",
+      "after": "2 cm 肉块与椒块",
+      "shape": "chicken-cubes",
+      "detail": "先切椒姜蒜，另板去骨切鸡腿。不冲洗生鸡肉，切后洗手清洁刀板。",
+      "check": "肉块约 2 cm，多余皮脂去除，表面干爽。",
+      "fix": "软肉可冷藏至稍挺，切齐比切得极小更重要。"
+    },
+    {
+      "title": "少量浆，冷藏短腌",
+      "time": "10 分钟",
+      "heat": "冷藏",
+      "before": "鸡块",
+      "after": "薄浆鸡块",
+      "shape": "marinate",
+      "detail": "鸡肉拌一半生抽、料酒和淀粉，冷藏 10 分钟；加 2 g 油拌开。",
+      "check": "鸡肉表面薄黏，不是厚面糊。",
+      "fix": "碗底积水先抓匀，不用再加很多淀粉。"
+    },
+    {
+      "title": "摊开煎香",
+      "time": "5–7 分钟参考",
+      "heat": "中火至中大火",
+      "before": "腌鸡块",
+      "after": "表面金黄",
+      "shape": "chicken-pan",
+      "detail": "用 8 g 油润锅，鸡块单层铺开，先定型再翻面，炒到表面浅金，先盛出。",
+      "check": "肉块表面上色，锅里没有大量水；此时仍需最后测温。",
+      "fix": "鸡肉下锅后立即不停翻会出水；拥挤就分两批。"
+    },
+    {
+      "title": "姜蒜豆豉与椒",
+      "time": "1–2 分钟",
+      "heat": "中火",
+      "before": "配料 + 辣椒",
+      "after": "出香微软",
+      "shape": "pepper-pan",
+      "detail": "余下 2 g 油炒姜蒜与豆豉，香味出来后加入青椒和可选小米辣，炒到椒略软。",
+      "check": "蒜浅黄，豆豉香，辣椒还鲜亮。",
+      "fix": "豆豉已咸，别临时补一大勺酱油。"
+    },
+    {
+      "title": "鸡块回锅，测温再盛",
+      "time": "2–3 分钟参考",
+      "heat": "中大火",
+      "before": "鸡块 + 椒",
+      "after": "安全熟度成品",
+      "shape": "plate",
+      "detail": "放回鸡块，加余生抽翻匀。细探针插入最厚的几块中心，全部达到 74°C 后盛出。",
+      "check": "鸡肉至少 74°C，椒仍略脆，酱只薄薄附着。",
+      "fix": "未达到温度但锅发干，可补 1 汤匙水继续加热，不能只靠余温。"
+    }
+  ],
+  "lanes": [
+    {
+      "name": "鸡肉支路",
+      "input": "去骨鸡腿 250 g",
+      "prep": "2 cm 块 → 腌 10 min",
+      "cook": "单层煎香",
+      "join": "步骤 05 回锅至 74°C"
+    },
+    {
+      "name": "椒香支路",
+      "input": "青椒 + 姜蒜豆豉",
+      "prep": "切齐并分碗",
+      "cook": "依次炒香",
+      "join": "步骤 05 合炒"
+    }
+  ],
+  "finish": [
+    "鸡肉安全熟透，表面有浅金色。",
+    "不留厚汁，鸡块和辣椒都有清楚形状。"
+  ],
+  "troubles": [
+    "鸡肉发柴：切太小或测温合格后仍长时间炒。",
+    "辣椒发黑：先放了椒却等鸡肉很久才回锅。"
+  ],
+  "storage": "熟食两小时内分装浅盒并冷藏至 4°C 或以下；环境高于 32°C 时缩短为一小时。冷藏 3–4 天内吃完，复热中心达到 74°C。",
+  "references": [
+    {
+      "title": "小炒鸡腿肉：分段下料参考",
+      "url": "https://m.xiachufang.com/recipe/104589363/",
+      "type": "技法参考"
+    },
+    {
+      "title": "FoodSafety.gov：熟度与复热温度",
+      "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-cooking-temperature",
+      "type": "食品安全"
+    },
+    {
+      "title": "FoodSafety.gov：剩菜冷藏与复热",
+      "url": "https://www.foodsafety.gov/blog/leftovers-gift-keeps-giving",
+      "type": "保存参考"
+    }
+  ],
+  "scaleMode": "linear",
+  "scaleNote": "按人数换算食材；火候、尺寸与每批装锅量保持不变，人数增加时分批做。"
+}

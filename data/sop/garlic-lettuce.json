@@ -1,0 +1,129 @@
+{
+  "version": "1.0",
+  "kicker": "LETTUCE & SOYBEAN PASTE",
+  "equipment": ["大炒锅", "沥水篮", "锅铲"],
+  "prepTime": 7,
+  "cookTime": 3,
+  "variant": "多咪厨房视频的蒜末 + 黄豆酱顺序，主料与调味克数为本站两人建议。",
+  "preps": [
+    {
+      "name": "生菜",
+      "glyph": "lettuce",
+      "cut": "逐片洗净，长叶掰成 6–8 cm",
+      "why": "先充分沥干，减少入锅水汽，叶梗较厚可分开放。"
+    },
+    {
+      "name": "蒜",
+      "glyph": "garlic",
+      "cut": "切 2–3 mm 蒜末",
+      "why": "不要切成泥，细末更容易焦。"
+    },
+    {
+      "name": "黄豆酱",
+      "glyph": "sauce",
+      "cut": "称 8 g，提前放在锅旁",
+      "why": "酱本身含钠，不再加盐或生抽。"
+    }
+  ],
+  "steps": [
+    {
+      "title": "拆叶清洗，充分沥干",
+      "time": "5–7 分钟",
+      "heat": "不开火",
+      "before": "整棵生菜",
+      "after": "干爽叶片",
+      "shape": "leaves",
+      "detail": "逐片检查泥沙并清洗。大叶掰短，厚梗与嫩叶分开，放篮中沥水。",
+      "check": "叶面只带少量水珠，篮底不再滴水。",
+      "fix": "不要边洗边炒；水多会把快炒变成水煮。"
+    },
+    {
+      "title": "称油酱，锅边就位",
+      "time": "1 分钟",
+      "heat": "不开火",
+      "before": "油 + 酱 + 蒜",
+      "after": "三份备料",
+      "shape": "sauce",
+      "detail": "油 8 g、黄豆酱 8 g、蒜 10 g 先称好。500 g 生菜锅里摊不开就分两批。",
+      "check": "所有调味伸手可取，不临时找瓶子。",
+      "fix": "分批用油和酱也要分份，不能每批再加完整一份。"
+    },
+    {
+      "title": "先蒜后酱，低火出香",
+      "time": "20–30 秒",
+      "heat": "中小火",
+      "before": "蒜末 + 黄豆酱",
+      "after": "香味释放",
+      "shape": "aromatics-pan",
+      "detail": "温热锅中加油，蒜末炒到香味出来但尚未焦黄，放黄豆酱快速推匀。",
+      "check": "蒜仍浅黄，酱香出现，锅底无黑点。",
+      "fix": "酱发干要立即下菜，或补一小勺水降温。"
+    },
+    {
+      "title": "梗先叶后，大火翻匀",
+      "time": "1–2 分钟",
+      "heat": "中大火",
+      "before": "生叶",
+      "after": "亮绿微软",
+      "shape": "leaf-pan",
+      "detail": "先下厚梗约 20 秒，再下叶片，快速翻动让酱均匀裹住。",
+      "check": "叶子变软，菜梗仍有轻微脆感。",
+      "fix": "菜量大就分批；不要压成一团焖到发黄。"
+    },
+    {
+      "title": "关火装盘，马上上桌",
+      "time": "立即",
+      "heat": "关火",
+      "before": "熟叶菜",
+      "after": "清爽成品",
+      "shape": "plate",
+      "detail": "菜熟即盛出，避免在热锅里久放。不把大量盘底汁当额外酱料淋饭。",
+      "check": "颜色明亮，没有长时间焖煮造成的暗黄。",
+      "fix": "这道最后做，减少等待其他菜时继续塌软。"
+    }
+  ],
+  "lanes": [
+    {
+      "name": "叶菜支路",
+      "input": "生菜 500 g",
+      "prep": "拆叶 → 沥干",
+      "cook": "厚梗先下，嫩叶后下",
+      "join": "步骤 04 快炒"
+    },
+    {
+      "name": "酱香支路",
+      "input": "蒜 + 黄豆酱 + 油",
+      "prep": "分份称量",
+      "cook": "中小火炒香",
+      "join": "步骤 04 裹匀"
+    }
+  ],
+  "finish": [
+    "菜梗脆，叶片软，蒜和酱不焦苦。",
+    "酱香清楚而不过咸；不额外加盐。"
+  ],
+  "troubles": [
+    "盘底水太多：叶片沥水不足或锅小料多。",
+    "叶子发黄：加热太久，炒好后没有及时盛出。"
+  ],
+  "storage": "熟食两小时内分装浅盒并冷藏至 4°C 或以下；环境高于 32°C 时缩短为一小时。冷藏 3–4 天内吃完，复热中心达到 74°C。",
+  "references": [
+    {
+      "title": "黄豆酱炒生菜（视频做法）",
+      "url": "https://xhslink.cn/o/2bjlnMO40a",
+      "type": "做法参考"
+    },
+    {
+      "title": "FoodSafety.gov：熟度与复热温度",
+      "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-cooking-temperature",
+      "type": "食品安全"
+    },
+    {
+      "title": "FoodSafety.gov：剩菜冷藏与复热",
+      "url": "https://www.foodsafety.gov/blog/leftovers-gift-keeps-giving",
+      "type": "保存参考"
+    }
+  ],
+  "scaleMode": "linear",
+  "scaleNote": "按人数换算食材；火候、尺寸与每批装锅量保持不变，人数增加时分批做。"
+}

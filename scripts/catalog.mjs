@@ -1,3 +1,4 @@
+import { titleOverlay } from "./presentation.mjs";
 const esc = (s) =>
   String(s).replace(
     /[&<>"']/g,
@@ -34,7 +35,7 @@ export const axes = {
     title: "烹饪技法",
     unit: "当前筛选 · 每格 1 道 · 主要技法",
     labels: ["炒 / 煸", "炖 / 煮", "蒸", "烤", "待补充"],
-    note: "按已知主要技法归档。蒜香排骨尚未指定具体做法，不根据配图推断炸、蒸或烤。",
+    note: "按本站当前 SOP 的主要技法归档；蒜香排骨提供烤箱复做版，不回填历史做法。",
   },
   style: {
     title: "菜系 / 风味",
@@ -129,7 +130,7 @@ export function renderCatalog(
   };
   const ordered = entries;
   const card = (e, i) =>
-    `<li data-catalog-card="${e.id}"><article class="collection-card"><a class="collection-photo${e.photoSource.fit === "contain" ? " contain" : ""}" href="${e.href ? prefix + e.href : esc(e.source.url)}" ${e.href ? "" : 'target="_blank" rel="noopener noreferrer"'} aria-label="${esc(e.title)}，${e.href ? "查看做法" : "查看参考来源"}"><img src="${prefix}photos/${e.photo}" alt="${esc(e.title)}" width="640" height="520" loading="${i < 3 ? "eager" : "lazy"}" decoding="async"></a><div class="collection-body"><div class="collection-title-row"><h3>${e.href ? `<a href="${prefix + e.href}">${esc(e.title)}</a>` : esc(e.title)}</h3><span class="collection-status">${e.planned ? "本周计划" : e.kind}</span></div><p class="collection-essentials">${esc(e.style)} · ${esc(e.ingredients.join(" / "))}</p><div class="collection-links">${e.href ? `<a href="${prefix + e.href}">查看做法 →</a>` : "<span></span>"}<a class="collection-credit" href="${esc(e.photoSource.url)}" target="_blank" rel="noopener noreferrer">图片出处</a></div></div></article></li>`;
+    `<li data-catalog-card="${e.id}"><article class="collection-card"><a class="collection-photo editorial-cover${e.photoSource.fit === "contain" ? " contain" : ""}" href="${e.href ? prefix + e.href : esc(e.source.url)}" ${e.href ? "" : 'target="_blank" rel="noopener noreferrer"'} aria-label="${esc(e.title)}，${e.href ? "查看做法" : "查看参考来源"}"><img src="${prefix}photos/${e.photo}" alt="${esc(e.title)}" width="640" height="520" loading="${i < 3 ? "eager" : "lazy"}" decoding="async">${titleOverlay(e)}</a><div class="collection-body"><div class="collection-title-row"><h3>${e.href ? `<a href="${prefix + e.href}">${esc(e.title)}</a>` : esc(e.title)}</h3><span class="collection-status">${e.planned ? "本周计划" : e.kind}</span></div><p class="collection-essentials">${esc(e.style)} · ${esc(e.ingredients.join(" / "))}</p><div class="collection-links">${e.href ? `<a href="${prefix + e.href}">查看做法 →</a>` : "<span></span>"}<a class="collection-credit" href="${esc(e.photoSource.url)}" target="_blank" rel="noopener noreferrer">图片出处</a></div></div></article></li>`;
   const fields = Object.entries(choices)
     .map(
       ([key, group]) =>

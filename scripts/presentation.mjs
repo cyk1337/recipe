@@ -1,0 +1,29 @@
+export const esc = (value) =>
+  String(value).replace(
+    /[&<>"']/g,
+    (c) =>
+      ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[
+        c
+      ],
+  );
+const captions = {
+  "beef-eggs": "嫩牛肉 · 软滑蛋",
+  "pepper-pork": "煸椒香 · 薄肉片",
+  "garlic-lettuce": "蒜与豆酱 · 脆叶菜",
+  "king-oyster": "菌菇焦香 · 孜然肉末",
+  "di-san-xian": "茄子 · 土豆 · 青椒",
+  "song-fa-bak-kut-teh": "胡椒清汤 · 蒜香排骨",
+  "garlic-ribs": "烤出金边 · 蒜香入骨",
+  "pepper-chicken": "鲜椒香 · 嫩鸡腿",
+  "stir-fried-carrot": "蒜香黄油 · 轻煎清甜",
+  "dry-fried-spicy-pork": "干香肉丝 · 辣而有味",
+};
+export const coverCaption = (id) => captions[id] || "好好做一餐";
+export function titleOverlay(r) {
+  return `<span class="photo-editorial-title${["pepper-pork", "dry-fried-spicy-pork"].includes(r.id) ? " title-top" : ""}" aria-hidden="true"><small>THE WEEKEND TABLE</small><strong>${esc(r.title)}</strong><em>${esc(coverCaption(r.id))}</em></span>`;
+}
+export function servingsControl({ fixed = false, note = "" } = {}) {
+  if (fixed)
+    return `<div class="servings-static"><span>参考份量</span><b>1–2 人</b></div>`;
+  return `<div class="servings-control"><span>用餐人数</span><div class="servings-segments" role="group" aria-label="用餐人数">${[1, 2, 3, 4].map((n) => `<button type="button" data-servings="${n}" aria-pressed="${n === 2}">${n}<small> 人</small></button>`).join("")}</div></div>`;
+}

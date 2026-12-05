@@ -1,19 +1,19 @@
 {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "scope": "External reference photos for confirmed cooked dishes; not personal meal photos, no dates or ingredients inferred.",
   "photos": [
     {
       "dish": "di-san-xian",
+      "url": "https://m.xiachufang.com/recipe/106047349/",
+      "image": "https://i2.chuimg.com/e85ff1e674834149b971c751a60cf75b_1000w_667h.jpg",
+      "author": "孔老师教做菜",
       "platform": "下厨房",
-      "author": "失去梦想变成兔兔烤鸡",
-      "title": "地三鲜",
-      "url": "https://m.xiachufang.com/recipe/103751828/",
-      "image": "https://i2.chuimg.com/4b6ac10d28ac443281459d6ac15cab85_1242w_1242h.jpg?imageView2/1/w/640/h/520/q/75/format/jpg",
-      "label": "菜谱实物参考",
+      "title": "经典地三鲜",
       "checked": "2026-12-05",
-      "local": "photos/history-di-san-xian.webp",
-      "bytes": 53916,
-      "imageTreatment": "Resize to at most 900 × 700, preserve aspect ratio; convert to WebP. No watermark removal."
+      "label": "成品参考",
+      "local": "photos/di-san-xian-editorial.webp",
+      "bytes": 127058,
+      "imageTreatment": "Preserve original image and any watermark; resize/encode as WebP. Editorial title is a separate HTML layer."
     },
     {
       "dish": "song-fa-bak-kut-teh",
@@ -26,7 +26,7 @@
       "checked": "2026-12-05",
       "local": "photos/history-song-fa-bak-kut-teh.webp",
       "bytes": 25478,
-      "imageTreatment": "Resize to at most 900 × 700, preserve aspect ratio; convert to WebP. No watermark removal."
+      "imageTreatment": "Preserve original image and any watermark; resize/encode as WebP. Editorial title is a separate HTML layer."
     },
     {
       "dish": "garlic-ribs",
@@ -39,46 +39,46 @@
       "checked": "2026-12-05",
       "local": "photos/history-garlic-ribs.webp",
       "bytes": 55404,
-      "imageTreatment": "Resize to at most 900 × 700, preserve aspect ratio; convert to WebP. No watermark removal."
+      "imageTreatment": "Preserve original image and any watermark; resize/encode as WebP. Editorial title is a separate HTML layer."
     },
     {
       "dish": "pepper-chicken",
+      "url": "https://m.xiachufang.com/recipe/104589363/",
+      "image": "https://i2.chuimg.com/71daf66926504d3fb7a843f93a1e0976_3024w_3024h.jpg",
+      "author": "雪雪是小猴",
       "platform": "下厨房",
-      "author": "接骨木花花",
-      "title": "青花椒炒鸡",
-      "url": "https://m.xiachufang.com/recipe/107266649/",
-      "image": "https://i2.chuimg.com/6f407745be9946c2a53d40133b2270f2_1920w_2560h.jpg?imageView2/1/w/640/h/520/q/75/format/jpg",
-      "label": "青花椒版参考",
+      "title": "小炒鸡腿肉",
       "checked": "2026-12-05",
-      "local": "photos/history-pepper-chicken.webp",
-      "bytes": 99188,
-      "imageTreatment": "Resize to at most 900 × 700, preserve aspect ratio; convert to WebP. No watermark removal."
+      "label": "成品参考",
+      "local": "photos/pepper-chicken-editorial.webp",
+      "bytes": 211486,
+      "imageTreatment": "Preserve original image and any watermark; resize/encode as WebP. Editorial title is a separate HTML layer."
     },
     {
       "dish": "stir-fried-carrot",
-      "platform": "下厨房",
-      "author": "zhy_123",
-      "title": "清炒胡萝卜丝",
-      "url": "https://m.xiachufang.com/recipe/107060272/",
-      "image": "https://i2.chuimg.com/63868972b5f2439e9b41a3477c756d6b_1280w_1280h.jpg?imageView2/1/w/640/h/520/q/75/format/jpg",
-      "label": "菜谱实物参考",
+      "url": "https://thecookstreat.com/garlic-butter-sauteed-carrots/",
+      "image": "https://i0.wp.com/thecookstreat.com/wp-content/uploads/2018/06/Garlic-butter-sauteed-carrots2.jpg?ssl=1",
+      "author": "The Cook’s Treat",
+      "platform": "The Cook’s Treat",
+      "title": "Garlic Butter Sautéed Carrots",
       "checked": "2026-12-05",
-      "local": "photos/history-stir-fried-carrot.webp",
-      "bytes": 37970,
-      "imageTreatment": "Resize to at most 900 × 700, preserve aspect ratio; convert to WebP. No watermark removal."
+      "label": "成品参考",
+      "local": "photos/garlic-carrots-editorial.webp",
+      "bytes": 92636,
+      "imageTreatment": "Preserve original image and any watermark; resize/encode as WebP. Editorial title is a separate HTML layer."
     },
     {
       "dish": "dry-fried-spicy-pork",
-      "platform": "下厨房",
-      "author": "灯芯绒",
+      "platform": "美食天下",
+      "author": "好吃嘴y",
       "title": "干煸肉丝",
-      "url": "https://m.xiachufang.com/recipe/77440/",
-      "image": "https://i2.chuimg.com/b6dfbdac86f911e6a9a10242ac110002_400w_300h.jpg?imageView2/1/w/640/h/520/q/75/format/jpg",
-      "label": "菜谱实物参考",
-      "checked": "2026-12-05",
-      "local": "photos/history-dry-fried-spicy-pork.webp",
-      "bytes": 40370,
-      "imageTreatment": "Resize to at most 900 × 700, preserve aspect ratio; convert to WebP. No watermark removal."
+      "url": "https://m.meishichina.com/recipe/257079/",
+      "image": "https://i3r.meishitx.com/atta/recipe/2016/03/19/2016031914583939897919149426.jpg?x-oss-process=style/p800",
+      "checked": "2026-12-06",
+      "label": "成品参考",
+      "local": "photos/dry-fried-pork-editorial.webp",
+      "bytes": 67130,
+      "imageTreatment": "Preserve original image and any watermark; resize/encode as WebP. Editorial title is a separate HTML layer."
     }
   ]
 }

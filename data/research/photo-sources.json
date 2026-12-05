@@ -38,5 +38,65 @@
     "retrieved": "2026-12-05",
     "local": "photos/king-oyster-minced-xhs.webp",
     "bytes": 271206
+  },
+  {
+    "recipe": "di-san-xian",
+    "source": "https://m.xiachufang.com/recipe/106047349/",
+    "image": "https://i2.chuimg.com/e85ff1e674834149b971c751a60cf75b_1000w_667h.jpg",
+    "author": "孔老师教做菜",
+    "platform": "下厨房",
+    "retrieved": "2026-12-05",
+    "local": "photos/di-san-xian-editorial.webp",
+    "bytes": 127058
+  },
+  {
+    "recipe": "song-fa-bak-kut-teh",
+    "source": "https://songfa.com.sg/products/pork-ribs-soup",
+    "image": "https://cdn.shopify.com/s/files/1/0013/0256/0841/products/01_Pork_Ribs_Soup.jpg?v=1535606808",
+    "author": "松发 Song Fa",
+    "platform": "品牌官网",
+    "retrieved": "2026-12-05",
+    "local": "photos/history-song-fa-bak-kut-teh.webp",
+    "bytes": 25478
+  },
+  {
+    "recipe": "garlic-ribs",
+    "source": "https://m.xiachufang.com/recipe/106475308/",
+    "image": "https://i2.chuimg.com/e4477a925de84754b9fcf46da1b5fe17_1000w_750h.jpg?imageView2/1/w/640/h/520/q/75/format/jpg",
+    "author": "臻小灶",
+    "platform": "下厨房",
+    "retrieved": "2026-12-05",
+    "local": "photos/history-garlic-ribs.webp",
+    "bytes": 55404
+  },
+  {
+    "recipe": "pepper-chicken",
+    "source": "https://m.xiachufang.com/recipe/104589363/",
+    "image": "https://i2.chuimg.com/71daf66926504d3fb7a843f93a1e0976_3024w_3024h.jpg",
+    "author": "雪雪是小猴",
+    "platform": "下厨房",
+    "retrieved": "2026-12-05",
+    "local": "photos/pepper-chicken-editorial.webp",
+    "bytes": 211486
+  },
+  {
+    "recipe": "stir-fried-carrot",
+    "source": "https://thecookstreat.com/garlic-butter-sauteed-carrots/",
+    "image": "https://i0.wp.com/thecookstreat.com/wp-content/uploads/2018/06/Garlic-butter-sauteed-carrots2.jpg?ssl=1",
+    "author": "The Cook’s Treat",
+    "platform": "The Cook’s Treat",
+    "retrieved": "2026-12-05",
+    "local": "photos/garlic-carrots-editorial.webp",
+    "bytes": 92636
+  },
+  {
+    "recipe": "dry-fried-spicy-pork",
+    "source": "https://m.meishichina.com/recipe/257079/",
+    "image": "https://i3r.meishitx.com/atta/recipe/2016/03/19/2016031914583939897919149426.jpg?x-oss-process=style/p800",
+    "author": "好吃嘴y",
+    "platform": "美食天下",
+    "retrieved": "2026-12-06",
+    "local": "photos/dry-fried-pork-editorial.webp",
+    "bytes": 67130
   }
 ]

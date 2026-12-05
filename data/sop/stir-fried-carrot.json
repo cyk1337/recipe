@@ -1,0 +1,129 @@
+{
+  "version": "1.0",
+  "kicker": "GARLIC CARROTS",
+  "equipment": ["24–26 cm 带盖平底锅", "刀板", "量勺"],
+  "prepTime": 7,
+  "cookTime": 15,
+  "variant": "由蒜香煎胡萝卜思路整理的本站短条版。保留少量黄油提香，使用少水加盖先软化，蒜末最后加以减少焦苦。",
+  "preps": [
+    {
+      "name": "胡萝卜",
+      "glyph": "carrot",
+      "cut": "长 4–5 cm、厚约 8 mm 的短条",
+      "why": "先削出平面再放稳，切同样粗细，避免细条焦、粗条硬。"
+    },
+    {
+      "name": "蒜",
+      "glyph": "garlic",
+      "cut": "切 2–3 mm 蒜末",
+      "why": "分开留到最后一段，不与胡萝卜一起长时间煎。"
+    },
+    {
+      "name": "油与黄油",
+      "glyph": "butter",
+      "cut": "油 8 g；黄油 5 g",
+      "why": "油用于前段煎焖，黄油用于最后蒜香。"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切平面，再切均匀短条",
+      "time": "5–7 分钟",
+      "heat": "不开火",
+      "before": "整根胡萝卜",
+      "after": "8 mm 短条",
+      "shape": "carrot-batons",
+      "detail": "去头尾，刷洗去皮。先纵切出平面，平面朝下，再切成约 8 mm 粗条，长度 4–5 cm。",
+      "check": "条粗相近，能平稳放在锅面。",
+      "fix": "别用圆滚的胡萝卜悬空切，先切平面保证稳定。"
+    },
+    {
+      "title": "铺开煎一面",
+      "time": "3–4 分钟",
+      "heat": "中火",
+      "before": "生短条",
+      "after": "表面微黄",
+      "shape": "carrot-pan",
+      "detail": "锅热放 8 g 油，胡萝卜单层铺开，煎到一面浅黄再翻动。",
+      "check": "浅金色斑点出现，没有焦黑。",
+      "fix": "锅太挤容易焖软不上色，可分批或换大锅。"
+    },
+    {
+      "title": "少水加盖软化",
+      "time": "5–7 分钟",
+      "heat": "中小火",
+      "before": "微黄短条",
+      "after": "内芯软化",
+      "shape": "covered-pan",
+      "detail": "沿锅边加 30 ml 清水，盖上盖子。中途检查一次水量，水将干且仍硬时补一小勺。",
+      "check": "叉子能插进最粗条中心，仍略有咬感。",
+      "fix": "时间不保证熟度，粗条要多焖；不要让锅完全干烧。"
+    },
+    {
+      "title": "揭盖收水，最后炒蒜",
+      "time": "2–3 分钟",
+      "heat": "中火 → 小火",
+      "before": "软短条 + 蒜",
+      "after": "焦边蒜香",
+      "shape": "garlic-pan",
+      "detail": "揭盖蒸发余水，转小火，放 5 g 黄油和蒜末拌炒约 30–60 秒，再加盐和黑胡椒。",
+      "check": "蒜香出来，蒜末仍浅色；胡萝卜表面有光泽。",
+      "fix": "蒜焦得快就马上离火，余温足以继续释放香气。"
+    },
+    {
+      "title": "翻匀出锅",
+      "time": "30 秒",
+      "heat": "关火",
+      "before": "蒜香短条",
+      "after": "上桌成品",
+      "shape": "plate",
+      "detail": "可撒少量欧芹或葱花，翻匀装盘。不额外加糖，尝胡萝卜本身的甜味。",
+      "check": "胡萝卜柔软但不碎，边缘浅金。",
+      "fix": "不要盖着放很久，蒸汽会让焦边回软。"
+    }
+  ],
+  "lanes": [
+    {
+      "name": "胡萝卜支路",
+      "input": "胡萝卜 350 g",
+      "prep": "4–5 cm × 8 mm 条",
+      "cook": "煎 → 少水焖 → 收水",
+      "join": "步骤 04 蒜香收尾"
+    },
+    {
+      "name": "蒜香支路",
+      "input": "蒜 + 黄油",
+      "prep": "切末，分开放",
+      "cook": "最后小火加入",
+      "join": "步骤 05 出锅"
+    }
+  ],
+  "finish": [
+    "均匀短条，内芯柔软，外缘浅金。",
+    "蒜香不焦苦，盐味轻，清甜明显。"
+  ],
+  "troubles": [
+    "外焦内硬：切太粗且没加盖软化。",
+    "油腻：没称量油和黄油，或起锅前重复加油。"
+  ],
+  "storage": "熟食两小时内分装浅盒并冷藏至 4°C 或以下；环境高于 32°C 时缩短为一小时。冷藏 3–4 天内吃完，复热中心达到 74°C。",
+  "references": [
+    {
+      "title": "The Cook’s Treat：Garlic Butter Sautéed Carrots",
+      "url": "https://thecookstreat.com/garlic-butter-sauteed-carrots/",
+      "type": "技法参考"
+    },
+    {
+      "title": "FoodSafety.gov：熟度与复热温度",
+      "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-cooking-temperature",
+      "type": "食品安全"
+    },
+    {
+      "title": "FoodSafety.gov：剩菜冷藏与复热",
+      "url": "https://www.foodsafety.gov/blog/leftovers-gift-keeps-giving",
+      "type": "保存参考"
+    }
+  ],
+  "scaleMode": "linear",
+  "scaleNote": "按人数换算食材；火候、尺寸与每批装锅量保持不变，人数增加时分批做。"
+}

@@ -1,0 +1,129 @@
+{
+  "version": "1.0",
+  "kicker": "EGGPLANT · POTATO · PEPPER",
+  "equipment": ["蒸锅", "28 cm 不粘锅", "锅铲"],
+  "prepTime": 10,
+  "cookTime": 25,
+  "variant": "本站少油家庭版：土豆和茄子先蒸至接近熟，再分别煎香、薄芡合炒。参考传统分料处理思路，区别于原参考中的油炸做法。",
+  "preps": [
+    {
+      "name": "土豆",
+      "glyph": "potato",
+      "cut": "2 cm 滚刀块",
+      "why": "块小而一致，先蒸让中心熟透，再煎表面。"
+    },
+    {
+      "name": "茄子",
+      "glyph": "eggplant",
+      "cut": "约 3 cm 块，保留紫皮",
+      "why": "与土豆分放，茄子熟得更快。"
+    },
+    {
+      "name": "青椒",
+      "glyph": "pepper",
+      "cut": "2–3 cm 片；蒜切末",
+      "why": "最后快炒，让椒香和脆度保留下来。"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切配分盘，调好薄芡",
+      "time": "8–10 分钟",
+      "heat": "不开火",
+      "before": "整蔬菜",
+      "after": "三种均匀块",
+      "shape": "veg-chunks",
+      "detail": "土豆去皮切块，茄子切略大的块，青椒去蒂籽切片。生抽、老抽、糖、淀粉与 40 ml 水调匀。",
+      "check": "三种主料分盘，料汁无干淀粉块。",
+      "fix": "茄子不与土豆混着长时间蒸，避免先烂。"
+    },
+    {
+      "title": "先蒸土豆，再放茄子",
+      "time": "土豆 8–10 分钟；茄子 4–5 分钟",
+      "heat": "蒸汽稳定",
+      "before": "生块",
+      "after": "接近熟透",
+      "shape": "steam",
+      "detail": "水开后蒸土豆，后半程另盘加入茄子。时间仅参考，用筷子检查。",
+      "check": "土豆可扎入但仍成块；茄子刚软、不塌烂。",
+      "fix": "土豆心硬就多蒸 1–2 分钟，不靠最后短炒补熟。"
+    },
+    {
+      "title": "分别煎香",
+      "time": "6–8 分钟",
+      "heat": "中火",
+      "before": "蒸熟块",
+      "after": "浅金边",
+      "shape": "veg-pan",
+      "detail": "油 18 g 分配：土豆 8 g、茄子 6 g、炒蒜 4 g。土豆先煎到浅金盛出，茄子轻煎后盛出。",
+      "check": "表面浅金，内里软，锅底无焦黑碎屑。",
+      "fix": "食材表面太湿先散热沥干，锅里不要反复加油。"
+    },
+    {
+      "title": "蒜香与青椒",
+      "time": "1–2 分钟",
+      "heat": "中大火",
+      "before": "蒜末 + 青椒",
+      "after": "椒片微软",
+      "shape": "pepper-pan",
+      "detail": "余下 4 g 油炒香大部分蒜末，加入青椒快炒到略软。",
+      "check": "青椒保持亮色，蒜末不黑。",
+      "fix": "蒜炒太深容易苦，香味一出立即下椒。"
+    },
+    {
+      "title": "重搅料汁，合炒挂芡",
+      "time": "1–2 分钟",
+      "heat": "中火",
+      "before": "三种熟块 + 料汁",
+      "after": "薄芡成品",
+      "shape": "plate",
+      "detail": "料汁入锅前再搅一次，加入土豆茄子，翻匀煮到淀粉熟、汁由浑变亮；余蒜末在最后 20–30 秒加入。",
+      "check": "汁只薄挂在食材上，盘底不是一碗糊。",
+      "fix": "太稠补少量热水；太稀再短时收汁，避免把茄子翻碎。"
+    }
+  ],
+  "lanes": [
+    {
+      "name": "土豆支路",
+      "input": "土豆 180 g",
+      "prep": "2 cm 滚刀块",
+      "cook": "先蒸后煎",
+      "join": "步骤 05 合锅"
+    },
+    {
+      "name": "茄椒支路",
+      "input": "茄子 + 青椒",
+      "prep": "分切、分盘",
+      "cook": "茄蒸煎；椒快炒",
+      "join": "步骤 05 薄芡"
+    }
+  ],
+  "finish": [
+    "土豆无硬芯，茄子软而成形，青椒略脆。",
+    "土豆属于薯类，这盘不等同于纯绿叶蔬菜。"
+  ],
+  "troubles": [
+    "茄子成泥：蒸太久或合炒时翻动过猛。",
+    "口感像糊：淀粉用量过多，或没重新搅匀就倒入。"
+  ],
+  "storage": "熟食两小时内分装浅盒并冷藏至 4°C 或以下；环境高于 32°C 时缩短为一小时。冷藏 3–4 天内吃完，复热中心达到 74°C。",
+  "references": [
+    {
+      "title": "孔老师教做菜：经典地三鲜",
+      "url": "https://m.xiachufang.com/recipe/106047349/",
+      "type": "技法参考"
+    },
+    {
+      "title": "FoodSafety.gov：熟度与复热温度",
+      "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-cooking-temperature",
+      "type": "食品安全"
+    },
+    {
+      "title": "FoodSafety.gov：剩菜冷藏与复热",
+      "url": "https://www.foodsafety.gov/blog/leftovers-gift-keeps-giving",
+      "type": "保存参考"
+    }
+  ],
+  "scaleMode": "linear",
+  "scaleNote": "按人数换算食材；火候、尺寸与每批装锅量保持不变，人数增加时分批做。"
+}

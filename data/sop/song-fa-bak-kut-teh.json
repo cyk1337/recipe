@@ -1,0 +1,129 @@
+{
+  "version": "1.0",
+  "kicker": "SONG FA · BAK KUT TEH",
+  "equipment": ["2–3 L 厚底汤锅", "漏勺", "量杯", "夹子"],
+  "prepTime": 15,
+  "cookTime": 65,
+  "variant": "对应松发官网 1–2 人指南：450 g 焯水后排骨、1.2 L 水、12 瓣蒜和 1 包香料（内含 2 小袋）。包装如有新版指示，以实际包装为先；此配方不按人数机械倍增香料。",
+  "preps": [
+    {
+      "name": "带骨排骨",
+      "glyph": "ribs",
+      "cut": "约 4–5 cm 段，焯水后称 450 g",
+      "why": "骨头占重量，不能把 450 g 当成可食肉重量。"
+    },
+    {
+      "name": "大蒜",
+      "glyph": "garlic",
+      "cut": "12 瓣轻拍，去松脱外皮",
+      "why": "保持整瓣，久炖后不易碎得满锅都是。"
+    },
+    {
+      "name": "松发香料包",
+      "glyph": "spicebag",
+      "cut": "1 包内 2 小袋，保持完整",
+      "why": "不要撕开滤袋；品牌浓度与普通胡椒粉不同。"
+    }
+  ],
+  "steps": [
+    {
+      "title": "焯排骨，去浮沫",
+      "time": "5–8 分钟",
+      "heat": "中火至沸",
+      "before": "带骨排骨",
+      "after": "焯后排骨",
+      "shape": "blanch",
+      "detail": "生排骨冷水入锅，煮开后撇沫约 2–3 分钟。捞出，用热水轻洗浮沫，焯后称 450 g。",
+      "check": "无厚层浮沫附着；刀板与漏勺接触生料后清洗。",
+      "fix": "焯水不等于已经炖熟，后面仍要完整炖煮。"
+    },
+    {
+      "title": "先煮蒜与香料",
+      "time": "15 分钟",
+      "heat": "煮沸后中小火",
+      "before": "水 + 蒜 + 香料袋",
+      "after": "胡椒蒜汤底",
+      "shape": "pot",
+      "detail": "另锅放 1200 ml 水、12 瓣蒜及 2 小袋香料，煮开后计时 15 分钟。",
+      "check": "汤保持轻微滚动，香料袋完整。",
+      "fix": "不要猛烈滚沸到蒸发过多；锅盖留缝防溢。"
+    },
+    {
+      "title": "加排骨，恢复微沸",
+      "time": "2–4 分钟",
+      "heat": "中火",
+      "before": "汤底 + 排骨",
+      "after": "微沸炖锅",
+      "shape": "ribs-pot",
+      "detail": "加入焯好的排骨，生抽与老抽各 2.5 ml。重新煮开后转小火。",
+      "check": "排骨大致浸在汤中，表面只有缓慢小泡。",
+      "fix": "水位不够可少量补热水，并记录实际加水，避免浓缩变咸。"
+    },
+    {
+      "title": "温和炖煮",
+      "time": "约 50 分钟",
+      "heat": "小火微沸",
+      "before": "较硬排骨",
+      "after": "软烂排骨",
+      "shape": "simmer",
+      "detail": "加盖留缝，保持微沸约 50 分钟，中途检查一次水位。夹起厚肉段检查。",
+      "check": "肉可轻松咬断，靠骨处熟透；不以汤开了就判断肉熟。",
+      "fix": "仍硬则每次延长 10 分钟；猛烈沸腾会令汤浑且流失更多水。"
+    },
+    {
+      "title": "取香料袋，调整汤量",
+      "time": "1–2 分钟",
+      "heat": "关火",
+      "before": "炖锅",
+      "after": "清香热汤",
+      "shape": "bowl",
+      "detail": "炖好后夹出香料袋。先尝再决定是否需要调味，默认不加额外盐。肉与汤分别盛，趁热吃。",
+      "check": "胡椒香清楚，汤不因久煮缩量而过浓。",
+      "fix": "味重优先补热水，不再叠加蘸酱进汤。"
+    }
+  ],
+  "lanes": [
+    {
+      "name": "排骨支路",
+      "input": "带骨排骨",
+      "prep": "焯水 → 称 450 g",
+      "cook": "焯后沥净，等待入汤",
+      "join": "步骤 05 检查软烂"
+    },
+    {
+      "name": "汤底支路",
+      "input": "1.2 L 水 + 蒜 + 香料",
+      "prep": "香料袋保持完整",
+      "cook": "先煮 15 min",
+      "join": "步骤 03 加排骨"
+    }
+  ],
+  "finish": [
+    "排骨熟透软嫩，汤保持胡椒蒜香。",
+    "汤与肉分开估计食用量；整包香料用量以包装说明为准。"
+  ],
+  "troubles": [
+    "汤太咸：蒸发过多或又加了盐；先补热水。",
+    "肉还硬：时间不足、块过大或火过弱，继续微沸至软。"
+  ],
+  "storage": "熟食两小时内分装浅盒并冷藏至 4°C 或以下；环境高于 32°C 时缩短为一小时。冷藏 3–4 天内吃完，复热中心达到 74°C。",
+  "references": [
+    {
+      "title": "松发官方：1–2 人肉骨茶香料包烹饪指南",
+      "url": "https://songfa.com.sg/blogs/experience-song-fa/cooking-bak-kut-teh-at-home-has-never-been-easier-with-bak-kut-teh-spices-pack",
+      "type": "官方配方"
+    },
+    {
+      "title": "FoodSafety.gov：熟度与复热温度",
+      "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-cooking-temperature",
+      "type": "食品安全"
+    },
+    {
+      "title": "FoodSafety.gov：剩菜冷藏与复热",
+      "url": "https://www.foodsafety.gov/blog/leftovers-gift-keeps-giving",
+      "type": "保存参考"
+    }
+  ],
+  "scaleMode": "fixed",
+  "scaleNote": "香料包为定量包，以下固定 1–2 人份。3–4 人按官方使用 900 g 焯后排骨、1800 ml 水、25 瓣蒜，香料仍为 1 包；不要机械翻倍。"
+}

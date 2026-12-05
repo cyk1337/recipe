@@ -3,6 +3,8 @@ import { resolve, dirname, basename } from "node:path";
 import { fileURLToPath } from "node:url";
 import { recipeArt, tableArt } from "./menu-art.mjs";
 import { prepareCatalog, renderCatalog } from "./catalog.mjs";
+import { renderSop } from "./sop-page.mjs";
+import { titleOverlay, servingsControl } from "./presentation.mjs";
 const root = fileURLToPath(new URL("../", import.meta.url));
 const today = new Intl.DateTimeFormat("sv-SE", {
   timeZone: "Asia/Shanghai",
@@ -99,7 +101,7 @@ const latest = weeks.at(-1),
         })[c],
     );
 const url = "https://cyk1337.github.io/recipe/";
-const assetVersion = "20261205-navigation";
+const assetVersion = "20261206-sop";
 const guideline =
   "https://wjw.fj.gov.cn/ztzl/jkjy/jkzgxd/202206/t20220615_5930367.htm";
 const ext = (url, text, cls = "") =>
@@ -136,7 +138,7 @@ const shell = ({
         ? "shopping"
         : "menu",
 }) =>
-  `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f7f6ef"><meta name="description" content="${esc(description)}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${url + path}"><title>${esc(title)}</title><link rel="canonical" href="${url + path}"><link rel="icon" type="image/svg+xml" href="${prefix}icon.svg"><link rel="stylesheet" href="${prefix}style.css?v=${assetVersion}"><link rel="stylesheet" href="${prefix}catalog.css?v=${assetVersion}"><link rel="stylesheet" href="${prefix}navigation.css?v=${assetVersion}"><script src="${prefix}app.js?v=${assetVersion}" defer></script></head><body data-home="${path === "" && current === "menu"}"><a class="skip" href="#content">跳到内容</a><header class="site-header"><div class="mast wrap"><a class="brand" href="${prefix}">${mark}<span>周末上桌<small>THE WEEKEND TABLE</small></span></a>${navigation(prefix, current)}</div></header><main id="content" class="wrap">${content}</main><footer class="footer wrap"><a class="brand" href="${prefix}">${mark}<span>周末上桌<small>一餐一餐，好好吃饭。</small></span></a><div>${ext("https://github.com/cyk1337/recipe", "GitHub")}<span>更新于 ${pretty(latest.date)}</span></div></footer></body></html>`;
+  `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f7f6ef"><meta name="description" content="${esc(description)}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${url + path}"><title>${esc(title)}</title><link rel="canonical" href="${url + path}"><link rel="icon" type="image/svg+xml" href="${prefix}icon.svg"><link rel="stylesheet" href="${prefix}style.css?v=${assetVersion}"><link rel="stylesheet" href="${prefix}catalog.css?v=${assetVersion}"><link rel="stylesheet" href="${prefix}navigation.css?v=${assetVersion}"><link rel="stylesheet" href="${prefix}sop.css?v=${assetVersion}"><script src="${prefix}app.js?v=${assetVersion}" defer></script></head><body data-home="${path === "" && current === "menu"}"><a class="skip" href="#content">跳到内容</a><header class="site-header"><div class="mast wrap"><a class="brand" href="${prefix}">${mark}<span>周末上桌<small>THE WEEKEND TABLE</small></span></a>${navigation(prefix, current)}</div></header><main id="content" class="wrap">${content}</main><footer class="footer wrap"><a class="brand" href="${prefix}">${mark}<span>周末上桌<small>一餐一餐，好好吃饭。</small></span></a><div><span>更新于 ${pretty(latest.date)}</span></div></footer></body></html>`;
 const sectionHead = (en, title, aside = "") =>
   `<div class="section-head"><div><p class="eyebrow">${en}</p><h2>${title}</h2></div>${aside}</div>`;
 const photoSource = (r) => r.photoSource || r.source;
@@ -148,7 +150,7 @@ const popularity = (source) => {
   return parts.join(" · ") || "做法参考";
 };
 const image = (r, prefix = "./", eager = false) =>
-  `<div class="dish-image${photoSource(r).fit === "contain" ? " photo-contain" : ""}" data-image-view="photo"><img class="dish-art" src="${prefix}art/${r.art}.svg" alt="${esc(r.title)}原创手绘示意图" width="640" height="440"><img class="dish-photo" src="${prefix}photos/${r.photo || r.id + ".webp"}" alt="${esc(r.title)}" width="640" height="520" loading="${eager ? "eager" : "lazy"}" decoding="async" referrerpolicy="no-referrer"><span class="image-label"><span class="art-label">原创手绘</span><span class="fallback-label">实物图暂不可用 · 手绘示意</span></span></div>`;
+  `<div class="dish-image editorial-cover${photoSource(r).fit === "contain" ? " photo-contain" : ""}" data-image-view="photo"><img class="dish-art" src="${prefix}art/${r.art === "plate" ? "king-oyster" : r.art}.svg" alt="${esc(r.title)}原创手绘示意图" width="640" height="440"><img class="dish-photo" src="${prefix}photos/${r.photo || r.id + ".webp"}" alt="${esc(r.title)}" width="640" height="520" loading="${eager ? "eager" : "lazy"}" decoding="async" referrerpolicy="no-referrer">${titleOverlay(r)}<span class="image-label"><span class="art-label">原创手绘</span><span class="fallback-label">实物图暂不可用 · 手绘示意</span></span></div>`;
 const switcher = `<div class="segmented image-switch" role="group" aria-label="菜图展示方式"><button type="button" data-view="photo" aria-pressed="true">实物图</button><button type="button" data-view="art" aria-pressed="false">手绘图</button></div>`;
 const card = (r, i, prefix = "./") =>
   `<article class="recipe-card"><a class="image-link" href="${prefix}recipes/${r.id}/" aria-label="查看${r.title}做法">${image(r, prefix)}</a><div class="card-body"><div class="card-meta"><span>${r.category}</span><span>${r.minutes} 分钟 · ${r.serves}</span></div><h3><a href="${prefix}recipes/${r.id}/">${r.title}</a></h3><p>${esc(r.cardSummary || r.blurb)}</p><div class="card-foot"><a href="${prefix}recipes/${r.id}/">跟着做 <span aria-hidden="true">→</span></a><a class="credit" href="${esc(photoSource(r).url)}" target="_blank" rel="noopener noreferrer">图片出处</a></div></div></article>`;
@@ -206,7 +208,7 @@ function shopping(w) {
       ),
     ],
   ];
-  return `<section id="shopping" class="section shop-section">${sectionHead("BRING HOME SOMETHING GOOD", "买好这些，就能开饭", '<div class="people-control"><label for="people">用餐人数</label><select id="people" data-scale><option value="1">1 人</option><option value="2" selected>2 人</option><option value="3">3 人</option><option value="4">4 人</option></select></div>')}<div class="shop-layout"><div class="shopping-panel"><div class="shop-top"><p><strong data-progress>0</strong> / ${combined.size} 样已备齐</p><button type="button" class="text-button" data-reset-checks>重新勾选</button></div><div class="shopping-groups">${groups
+  return `<section id="shopping" class="section shop-section">${sectionHead("BRING HOME SOMETHING GOOD", "买好这些，就能开饭", servingsControl())}<div class="shop-layout"><div class="shopping-panel"><div class="shop-top"><p><strong data-progress>0</strong> / ${combined.size} 样已备齐</p><button type="button" class="text-button" data-reset-checks>重新勾选</button></div><div class="shopping-groups">${groups
     .map(
       ([name, items]) =>
         `<div><h3>${name}</h3>${items
@@ -239,7 +241,9 @@ const save = async (file, content) => {
   await writeFile(target, content);
 };
 await Promise.all(
-  recipes.map((r) => save(`art/${r.art}.svg`, recipeArt(r.art))),
+  recipes
+    .filter((r) => r.art !== "plate")
+    .map((r) => save(`art/${r.art}.svg`, recipeArt(r.art))),
 );
 await save("art/table.svg", tableArt());
 await save(
@@ -311,15 +315,17 @@ for (const w of weeks) {
 for (const r of recipes) {
   const prefix = "../../",
     path = `recipes/${r.id}/`;
-  const content = `<a class="back" href="${prefix}#menu">← 回到本周菜单</a><article class="recipe-detail"><header class="detail-hero"><div><p class="eyebrow">THE RECIPE / ${r.category} / ${r.minutes} MIN</p><h1>${r.title}</h1><p class="detail-blurb">${r.blurb}</p><p class="detail-meta">${r.serves} · 家常调整版</p><div class="detail-health">${r.health}</div>${switcher}</div><figure>${image(r, prefix, true)}<figcaption><a href="${esc(photoSource(r).url)}" target="_blank" rel="noopener noreferrer">图片出处</a></figcaption></figure></header>${reference(r)}<div class="recipe-content"><section class="ingredients"><div class="ingredients-head"><h2>准备食材</h2><label>人数 <select data-scale aria-label="食材份量人数"><option value="1">1 人</option><option value="2" selected>2 人</option><option value="3">3 人</option><option value="4">4 人</option></select></label></div><p class="fine">基础配方为两人共享；与其他菜一起吃。</p>${r.ingredients.map((i) => `<label class="check-row"><input type="checkbox" data-check="recipe-${r.id}-${esc(i.name)}"><span>${i.name}</span><b data-amount="${i.amount}" data-unit="${i.unit}">${i.amount} ${i.unit}</b></label>`).join("")}<p class="fine">${r.ingredients.some((i) => i.name === "鸡蛋") ? "鸡蛋出现半个时先打散取用。" : ""}按人数线性换算，锅小请分批炒；步骤不随份量自动改变。</p></section><section class="instructions"><p class="eyebrow">STEP BY STEP</p><h2>下锅，慢慢来</h2><ol>${r.steps.map((s) => `<li>${s}</li>`).join("")}</ol><aside class="tip"><h3>上桌小记</h3><p>${r.tip}</p></aside><button class="outline-button print-button" type="button" data-print>打印这份食谱</button></section></div></article>${inspirations([r], prefix)}`;
+  const sop = JSON.parse(
+    await readFile(resolve(root, `data/sop/${r.id}.json`), "utf8"),
+  );
   await save(
     path + "index.html",
     shell({
-      title: r.title + " · 周末上桌",
+      title: r.title + " · 料理 SOP",
       description: r.blurb,
       prefix,
       path,
-      content,
+      content: renderSop(r, sop, { prefix }),
     }),
   );
 }

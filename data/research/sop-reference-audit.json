@@ -1,0 +1,36 @@
+{
+  "checked": "2026-12-06",
+  "method": "Original paraphrased household SOPs grounded in linked source techniques; cut sizes, fixed quantities, troubleshooting and conservative doneness checkpoints are editorial additions, not tested results.",
+  "recipeCount": 10,
+  "sourceCorrections": [
+    "nono mushroom recipe uses minced meat and follows author corrected comment image",
+    "Song Fa 1–2 pax uses 450 g blanched ribs, 1200 ml water and one pack/two sachets; no linear spice scaling"
+  ],
+  "safety": "USDA/FoodSafety.gov: ground pork 71 C, poultry 74 C, leftovers 74 C; conservative 74 C used for household thin meat pieces, not claimed as universal minimum.",
+  "references": [
+    {
+      "title": "Cook to a Safe Minimum Internal Temperature",
+      "url": "https://foodsafety.gov/food-safety-charts/safe-minimum-cooking-temperature",
+      "published_date": "2019-04-12T20:27:05Z",
+      "snippet": "| Ground meat and sausage | 160°F (71°C) | |\n| Casseroles | Meat and meatless | 165°F (74°C) |\n| Chicken, turkey, and other poultry | All: whole bird, breasts, legs, thighs, wings, ground poultry, giblets, sausage, and [stuffing](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/poultry/stuffing-and-food-safety) inside poultry. See USDA's [Turkey Thawing Calculator](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/poultry/happy-thanksgiving#Thawing_Calculator) and [Turkey Cooking Calculator](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/poultry/happy-thanksgiving#Cooking_Calculator). | 165°F (74°C) |\n| Eggs | Raw eggs | Cook until yolk and white are firm |\n| Egg dishes (such as frittata, quiche) | 160°F (71°C) | |\n\n| Leftovers | Any type | 165°F (74°C) |\n| Pork | Steaks, roasts, chops | 145°F (63°C) **Rest time: 3 minutes** |\n| Ground meat and sausage | 160°F (71°C) | |"
+    },
+    {
+      "title": "Salmonella and Food",
+      "url": "https://foodsafety.gov/blog/salmonella-and-food",
+      "published_date": "2017-08-08T20:22:08Z",
+      "snippet": "- Use a food thermometer to ensure that foods are cooked to a safe internal temperature:\n- 145°F for beef, pork, ham, veal, and lamb (then let the meat rest for 3 minutes before carving or eating)\n- 145°F for fish with fins (or cook until flesh is opaque and separates easily with a fork)\n- 160°F for ground beef, ground pork, ground veal, and ground lamb\n- 160°F for egg dishes that do not contain meat or poultry\n- 165°F for egg dishes that contain meat or poultry\n- 165°F for poultry (chicken, turkey, duck), including ground chicken and ground turkey\n- 165°F for leftovers and casseroles"
+    },
+    {
+      "title": "Prevent Illness from C. perfringens",
+      "url": "https://foodsafety.gov/blog/prevent-illness-c-perfringens",
+      "published_date": "2017-11-22T21:40:06Z",
+      "snippet": "- After food is cooked, [keep it at 140°F (60°C) or warmer or 40°F (4°C) or colder](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/danger-zone-40f-140f) if it will not be served and eaten soon. Bacteria can multiply rapidly if food is left at room temperature or in the “danger zone” between 40°F (4°C) and 140°F (60°C). Never leave perishable food, such as meat, poultry, eggs, and casseroles, in the danger zone for longer than 2 hours (or 1 hour if exposed to temperatures above 90°F (32°C), like a hot car or picnic).\n- **Refrigerate leftovers at 40°F (4°C) or colder** within 2 hours after cooking the food or within 2 hours after removing it from an appliance that’s keeping it at a safe temperature. Refrigerate within 1 hour if exposed to temperatures above 90°F (32°C).\n- It is OK to put hot foods directly into the refrigerator.\n- Divide large pots of food, such as soups and stews, and large cuts of meats, such as roasts, into small quantities for refrigeration. This helps food cool quickly enough to prevent bacteria from growing.\n- Leftovers should be used within three to four days, if refrigerated. If you want to keep them longer, freeze within that four-day period.\n- **Reheat leftovers to at least 165°F (74°C)** before serving."
+    },
+    {
+      "title": "Leftovers: The Gift that Keeps on Giving",
+      "url": "https://foodsafety.gov/blog/leftovers-gift-keeps-giving",
+      "published_date": "2020-11-24T22:21:44Z",
+      "snippet": "- **Remember the Two-Hour Rule:** All perishable items should be refrigerated within two hours of coming out of the oven or refrigerator. After two hours, perishable food enters the Danger Zone (between 40°F to 140°F (4°C to 60°C)) where bacteria can multiply quickly and cause the food to become unsafe. If foods have been left out for more than two hours, discard items to prevent foodborne illness. **Exception to the two-hour rule**, if the food is exposed to temperatures above 90°F (32°C) (like a hot car or summer picnic), refrigerate it within 1 hour.\n- **Use Small and Shallow Containers:** Store leftover food in small, shallow containers in the refrigerator until the Monday after Thanksgiving Day or in the freezer for later use. Shallow containers help cool leftovers more quickly than storing them in large containers.\n- **Freeze or Consume Within Four Days:** Use the Monday after Thanksgiving as a reminder that it is the last day you can safely eat leftovers. If you want to keep leftovers longer, freeze them within that four-day period to enjoy later. Frozen food stays safe indefinitely, though the quality may decrease over time. If you store leftovers in the freezer, they will be of best quality within two to six months. Reheat leftovers to an internal temperature of 165°F (74°C)."
+    }
+  ]
+}

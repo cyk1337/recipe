@@ -1,0 +1,129 @@
+{
+  "version": "1.0",
+  "kicker": "PEPPERS & PORK",
+  "equipment": ["28 cm 炒锅", "锅铲", "生熟分开的刀板"],
+  "prepTime": 12,
+  "cookTime": 8,
+  "variant": "本站保留 100 g 瘦肉、200 g 青椒的两人小份控油版。村驴原视频使用五花肉与梅花肉；本 SOP 不冒称原视频原量或费大厨官方配方。",
+  "preps": [
+    {
+      "name": "猪肉",
+      "glyph": "pork",
+      "cut": "2–3 mm 薄片，约 3 cm 长",
+      "why": "切片均匀，便于快速炒熟。"
+    },
+    {
+      "name": "青椒",
+      "glyph": "pepper",
+      "cut": "2–3 cm 滚刀块",
+      "why": "尖部起刀、转动辣椒，得到大小近似的斜块。"
+    },
+    {
+      "name": "蒜",
+      "glyph": "garlic",
+      "cut": "拍裂后切 2 mm 片",
+      "why": "片状比细末更耐煸炒，减少焦苦。"
+    }
+  ],
+  "steps": [
+    {
+      "title": "青椒沥干，肉片分碗",
+      "time": "4 分钟",
+      "heat": "不开火",
+      "before": "青椒 + 猪肉",
+      "after": "滚刀块 + 薄片",
+      "shape": "slices",
+      "detail": "先洗切青椒和蒜；用另一刀板切肉。青椒充分沥水；6 g 油与 5 g 生抽分别称好。",
+      "check": "椒块大小接近，表面无明显挂水。",
+      "fix": "辣椒太辣可换甜椒，仍保持 200 g。"
+    },
+    {
+      "title": "腌瘦肉，等调味吸收",
+      "time": "10 分钟",
+      "heat": "冷藏",
+      "before": "生肉片",
+      "after": "薄浆肉片",
+      "shape": "marinate",
+      "detail": "用 2.5 g 生抽、10 ml 水和 2 g 淀粉抓匀肉片，盖好冷藏。",
+      "check": "碗底无游离酱水，淀粉只薄薄附着。",
+      "fix": "不要额外加盐，另一半生抽留在最后。"
+    },
+    {
+      "title": "单独煸椒，做出香气",
+      "time": "2–3 分钟",
+      "heat": "中火",
+      "before": "椒块",
+      "after": "微软起皱",
+      "shape": "pepper-pan",
+      "detail": "锅预热后先下青椒，翻炒与轻压交替，煸出少量浅色焦斑后盛出。不要把不粘锅空烧到冒烟。",
+      "check": "辣椒香味出现，表皮起皱，仍有支撑。",
+      "fix": "发黑太快就降火；没变软前不要加很多酱汁。"
+    },
+    {
+      "title": "蒜香出来，肉片摊开",
+      "time": "2–3 分钟参考",
+      "heat": "中大火",
+      "before": "蒜片 + 腌肉",
+      "after": "熟肉片",
+      "shape": "pan",
+      "detail": "倒入 6 g 油，蒜片炒出香气即放肉片，摊开后炒散。做到完全熟透。",
+      "check": "肉片无生肉黏连；细探针检查厚片，本站保守目标 74°C。",
+      "fix": "锅小就分批；轻微粘锅可沿边补 1 汤匙水，继续加热至安全熟度。"
+    },
+    {
+      "title": "回椒，薄薄收味",
+      "time": "30–60 秒",
+      "heat": "大火",
+      "before": "熟肉 + 熟椒",
+      "after": "椒肉融合",
+      "shape": "plate",
+      "detail": "青椒回锅，沿锅边加入余下 2.5 g 生抽，翻匀立即出锅。",
+      "check": "锅底没有大量水汤，椒肉都均匀挂味。",
+      "fix": "别再叠加蚝油、豆豉和盐；若照原视频做，应另记用量。"
+    }
+  ],
+  "lanes": [
+    {
+      "name": "青椒支路",
+      "input": "青椒 200 g",
+      "prep": "滚刀块，沥干",
+      "cook": "单独煸香",
+      "join": "步骤 05 回锅"
+    },
+    {
+      "name": "瘦肉支路",
+      "input": "瘦肉 100 g",
+      "prep": "薄片 → 腌 10 min",
+      "cook": "蒜香油中炒熟",
+      "join": "步骤 05 合炒"
+    }
+  ],
+  "finish": [
+    "椒块微软，肉片干香不发硬。",
+    "香气来自煸椒、蒜和短时合炒，不靠大量咸味酱。"
+  ],
+  "troubles": [
+    "水汪汪：青椒未沥干，或肉片下锅太拥挤。",
+    "蒜发苦：蒜片在肉下锅前已炒到深褐色。"
+  ],
+  "storage": "熟食两小时内分装浅盒并冷藏至 4°C 或以下；环境高于 32°C 时缩短为一小时。冷藏 3–4 天内吃完，复热中心达到 74°C。",
+  "references": [
+    {
+      "title": "无敌下饭神菜‼️辣椒炒肉‼️",
+      "url": "https://xhslink.cn/o/8R1rqFNdbJN",
+      "type": "做法参考"
+    },
+    {
+      "title": "FoodSafety.gov：熟度与复热温度",
+      "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-cooking-temperature",
+      "type": "食品安全"
+    },
+    {
+      "title": "FoodSafety.gov：剩菜冷藏与复热",
+      "url": "https://www.foodsafety.gov/blog/leftovers-gift-keeps-giving",
+      "type": "保存参考"
+    }
+  ],
+  "scaleMode": "linear",
+  "scaleNote": "按人数换算食材；火候、尺寸与每批装锅量保持不变，人数增加时分批做。"
+}

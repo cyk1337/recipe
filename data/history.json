@@ -4,17 +4,17 @@
     "title": "地三鲜",
     "cookedOn": null,
     "category": "素菜",
-    "photo": "history-di-san-xian.webp",
+    "photo": "di-san-xian-editorial.webp",
     "photoWidth": 640,
     "photoHeight": 520,
     "photoSource": {
+      "url": "https://m.xiachufang.com/recipe/106047349/",
+      "image": "https://i2.chuimg.com/e85ff1e674834149b971c751a60cf75b_1000w_667h.jpg",
+      "author": "孔老师教做菜",
       "platform": "下厨房",
-      "author": "失去梦想变成兔兔烤鸡",
-      "title": "地三鲜",
-      "url": "https://m.xiachufang.com/recipe/103751828/",
-      "image": "https://i2.chuimg.com/4b6ac10d28ac443281459d6ac15cab85_1242w_1242h.jpg?imageView2/1/w/640/h/520/q/75/format/jpg",
-      "label": "菜谱实物参考",
-      "checked": "2026-12-05"
+      "title": "经典地三鲜",
+      "checked": "2026-12-05",
+      "label": "成品参考"
     }
   },
   {
@@ -58,35 +58,35 @@
     "title": "辣椒炒鸡",
     "cookedOn": null,
     "category": "荤菜",
-    "photo": "history-pepper-chicken.webp",
+    "photo": "pepper-chicken-editorial.webp",
     "photoWidth": 640,
     "photoHeight": 520,
     "photoSource": {
+      "url": "https://m.xiachufang.com/recipe/104589363/",
+      "image": "https://i2.chuimg.com/71daf66926504d3fb7a843f93a1e0976_3024w_3024h.jpg",
+      "author": "雪雪是小猴",
       "platform": "下厨房",
-      "author": "接骨木花花",
-      "title": "青花椒炒鸡",
-      "url": "https://m.xiachufang.com/recipe/107266649/",
-      "image": "https://i2.chuimg.com/6f407745be9946c2a53d40133b2270f2_1920w_2560h.jpg?imageView2/1/w/640/h/520/q/75/format/jpg",
-      "label": "青花椒版参考",
-      "checked": "2026-12-05"
+      "title": "小炒鸡腿肉",
+      "checked": "2026-12-05",
+      "label": "成品参考"
     }
   },
   {
     "id": "stir-fried-carrot",
-    "title": "炒胡萝卜丝",
+    "title": "蒜香胡萝卜",
     "cookedOn": null,
     "category": "素菜",
-    "photo": "history-stir-fried-carrot.webp",
+    "photo": "garlic-carrots-editorial.webp",
     "photoWidth": 640,
     "photoHeight": 520,
     "photoSource": {
-      "platform": "下厨房",
-      "author": "zhy_123",
-      "title": "清炒胡萝卜丝",
-      "url": "https://m.xiachufang.com/recipe/107060272/",
-      "image": "https://i2.chuimg.com/63868972b5f2439e9b41a3477c756d6b_1280w_1280h.jpg?imageView2/1/w/640/h/520/q/75/format/jpg",
-      "label": "菜谱实物参考",
-      "checked": "2026-12-05"
+      "url": "https://thecookstreat.com/garlic-butter-sauteed-carrots/",
+      "image": "https://i0.wp.com/thecookstreat.com/wp-content/uploads/2018/06/Garlic-butter-sauteed-carrots2.jpg?ssl=1",
+      "author": "The Cook’s Treat",
+      "platform": "The Cook’s Treat",
+      "title": "Garlic Butter Sautéed Carrots",
+      "checked": "2026-12-05",
+      "label": "成品参考"
     }
   },
   {
@@ -94,17 +94,17 @@
     "title": "干煸辣肉丝",
     "cookedOn": null,
     "category": "荤菜",
-    "photo": "history-dry-fried-spicy-pork.webp",
+    "photo": "dry-fried-pork-editorial.webp",
     "photoWidth": 400,
     "photoHeight": 300,
     "photoSource": {
-      "platform": "下厨房",
-      "author": "灯芯绒",
+      "platform": "美食天下",
+      "author": "好吃嘴y",
       "title": "干煸肉丝",
-      "url": "https://m.xiachufang.com/recipe/77440/",
-      "image": "https://i2.chuimg.com/b6dfbdac86f911e6a9a10242ac110002_400w_300h.jpg?imageView2/1/w/640/h/520/q/75/format/jpg",
-      "label": "菜谱实物参考",
-      "checked": "2026-12-05"
+      "url": "https://m.meishichina.com/recipe/257079/",
+      "image": "https://i3r.meishitx.com/atta/recipe/2016/03/19/2016031914583939897919149426.jpg?x-oss-process=style/p800",
+      "checked": "2026-12-06",
+      "label": "成品参考"
     }
   }
 ]

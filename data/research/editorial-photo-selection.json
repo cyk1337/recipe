@@ -1,0 +1,62 @@
+[
+  {
+    "recipe": "di-san-xian",
+    "source": {
+      "url": "https://m.xiachufang.com/recipe/106047349/",
+      "image": "https://i2.chuimg.com/e85ff1e674834149b971c751a60cf75b_1000w_667h.jpg",
+      "author": "孔老师教做菜",
+      "platform": "下厨房",
+      "title": "经典地三鲜",
+      "checked": "2026-12-05",
+      "label": "成品参考"
+    },
+    "local": "photos/di-san-xian-editorial.webp",
+    "selection": "Inspected for clear dish identity, lighting, appetizing texture and uncluttered composition.",
+    "treatment": "Resized and encoded as WebP; no watermark removal."
+  },
+  {
+    "recipe": "stir-fried-carrot",
+    "source": {
+      "url": "https://thecookstreat.com/garlic-butter-sauteed-carrots/",
+      "image": "https://i0.wp.com/thecookstreat.com/wp-content/uploads/2018/06/Garlic-butter-sauteed-carrots2.jpg?ssl=1",
+      "author": "The Cook’s Treat",
+      "platform": "The Cook’s Treat",
+      "title": "Garlic Butter Sautéed Carrots",
+      "checked": "2026-12-05",
+      "label": "成品参考"
+    },
+    "local": "photos/garlic-carrots-editorial.webp",
+    "selection": "Inspected for clear dish identity, lighting, appetizing texture and uncluttered composition.",
+    "treatment": "Resized and encoded as WebP; no watermark removal."
+  },
+  {
+    "recipe": "pepper-chicken",
+    "source": {
+      "url": "https://m.xiachufang.com/recipe/104589363/",
+      "image": "https://i2.chuimg.com/71daf66926504d3fb7a843f93a1e0976_3024w_3024h.jpg",
+      "author": "雪雪是小猴",
+      "platform": "下厨房",
+      "title": "小炒鸡腿肉",
+      "checked": "2026-12-05",
+      "label": "成品参考"
+    },
+    "local": "photos/pepper-chicken-editorial.webp",
+    "selection": "Inspected for clear dish identity, lighting, appetizing texture and uncluttered composition.",
+    "treatment": "Resized and encoded as WebP; no watermark removal."
+  },
+  {
+    "recipe": "dry-fried-spicy-pork",
+    "source": {
+      "platform": "美食天下",
+      "author": "好吃嘴y",
+      "title": "干煸肉丝",
+      "url": "https://m.meishichina.com/recipe/257079/",
+      "image": "https://i3r.meishitx.com/atta/recipe/2016/03/19/2016031914583939897919149426.jpg?x-oss-process=style/p800",
+      "checked": "2026-12-06",
+      "label": "成品参考"
+    },
+    "local": "photos/dry-fried-pork-editorial.webp",
+    "selection": "Selected a real fresh-chili dry-fried pork dish with visible meat strips. Retains original watermark. Rejected AI-generated and commercial condiment photos.",
+    "treatment": "Resized and encoded as WebP; no watermark removal."
+  }
+]
