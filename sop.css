@@ -1,0 +1,1128 @@
+:root {
+  --blueprint-ink: #315b65;
+  --blueprint-muted: #69898e;
+  --blueprint-bg: #f3f6ed;
+  --blueprint-line: #cfddd8;
+}
+.servings-control {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.servings-segments {
+  display: inline-flex;
+  gap: 3px;
+  padding: 4px;
+  background: #e8eddf;
+  border-radius: 25px;
+}
+.servings-segments button {
+  min-width: 42px;
+  padding: 7px 10px;
+  border-radius: 20px;
+  background: transparent;
+  color: #64745b;
+  font-size: 14px;
+  line-height: 1.4;
+}
+.servings-segments button small {
+  font-size: 10px;
+}
+.servings-segments button[aria-pressed="true"] {
+  background: var(--green);
+  color: #fffdf5;
+  box-shadow: 0 2px 5px #2b432820;
+}
+.servings-static {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.servings-static b {
+  padding: 8px 14px;
+  border-radius: 22px;
+  background: #e8eddf;
+  color: var(--green);
+  font-weight: 500;
+}
+.editorial-cover {
+  position: relative;
+  isolation: isolate;
+}
+.editorial-cover .photo-editorial-title {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  pointer-events: none;
+  padding: 32px 20px 15px;
+  width: 100%;
+  color: #fffdf3;
+  background: linear-gradient(0deg, #122d24e8, #122d2400);
+  text-shadow: 0 1px 5px #16241b55;
+}
+.photo-editorial-title small {
+  font-size: 7px;
+  font-family: var(--sans);
+  letter-spacing: 0.18em;
+  line-height: 1.4;
+  font-weight: 500;
+}
+.photo-editorial-title strong {
+  font-family: var(--serif);
+  font-size: 29px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1.2;
+}
+.photo-editorial-title em {
+  font-style: normal;
+  font-size: 10px;
+  font-family: var(--sans);
+  letter-spacing: 0.08em;
+  line-height: 1.5;
+}
+.collection-photo {
+  aspect-ratio: 1.45;
+}
+.collection-photo .photo-editorial-title strong {
+  font-size: 25px;
+}
+.collection-photo .photo-editorial-title {
+  padding: 35px 16px 14px;
+}
+.sop-recipe {
+  padding-bottom: 10px;
+}
+.sop-hero {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 48px;
+  align-items: center;
+  margin-bottom: 25px;
+}
+.sop-hero h1 {
+  font-size: 48px;
+  line-height: 1.25;
+}
+.sop-intro {
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.9;
+  max-width: 480px;
+}
+.sop-facts {
+  display: flex;
+  gap: 30px;
+  padding: 0;
+  margin: 25px 0 0;
+}
+.sop-facts div + div {
+  padding-left: 25px;
+  border-left: 1px solid var(--line);
+}
+.sop-facts dt {
+  font-size: 11px;
+  color: var(--muted);
+}
+.sop-facts dd {
+  margin: 6px 0 0;
+  font-family: Georgia, serif;
+  font-size: 27px;
+  line-height: 1.1;
+}
+.sop-facts dd small {
+  font-family: var(--sans);
+  font-size: 11px;
+  color: var(--muted);
+}
+.sop-version {
+  color: var(--blueprint-muted);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  margin-top: 20px;
+}
+.sop-cover {
+  border-radius: 8px;
+  overflow: hidden;
+  aspect-ratio: 1.45;
+  background: #e5e9dd;
+}
+.sop-cover > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.sop-cover .photo-editorial-title {
+  padding: 40px 24px 20px;
+}
+.sop-cover .photo-editorial-title strong {
+  font-size: 36px;
+}
+.sop-cover .photo-editorial-title em {
+  font-size: 11px;
+}
+.sop-hero figcaption {
+  text-align: right;
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 7px;
+}
+.sop-jump {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 12px 0;
+  border-block: 1px solid var(--line);
+  background: var(--paper);
+  position: sticky;
+  top: var(--header-height);
+  z-index: 15;
+}
+.sop-jump a {
+  font-size: 12px;
+  color: var(--blueprint-ink);
+  padding: 5px 0;
+  white-space: nowrap;
+}
+.sop-jump a:hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.sop-jump button {
+  margin-left: auto;
+  padding: 7px 12px;
+  border: 1px solid #b9c7b5;
+  border-radius: 4px;
+  background: transparent;
+  font-size: 11px;
+  color: var(--green);
+  white-space: nowrap;
+}
+.sop-scope {
+  padding: 18px 20px;
+  margin-top: 20px;
+  border-left: 2px solid #8aa49c;
+  background: #edf1e6;
+}
+.blueprint-code {
+  display: block;
+  color: var(--blueprint-muted);
+  font:
+    10px/1.6 "SFMono-Regular",
+    Consolas,
+    monospace;
+  letter-spacing: 0.1em;
+}
+.sop-scope p {
+  font-size: 12px;
+  color: #5c6e5d;
+  line-height: 1.9;
+  margin-top: 5px;
+}
+.sop-section {
+  margin-top: 38px;
+  scroll-margin-top: calc(var(--header-height) + 75px);
+}
+.sop-section-head {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 25px;
+  margin-bottom: 18px;
+}
+.sop-section-head h2 {
+  font-size: 28px;
+  line-height: 1.4;
+}
+.sop-section-head .eyebrow {
+  color: var(--blueprint-muted);
+  font-size: 9px;
+}
+.sop-prep-layout {
+  display: grid;
+  grid-template-columns: 0.85fr 1.6fr;
+  gap: 27px;
+  align-items: start;
+}
+.sop-ingredients-panel {
+  padding: 23px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--white);
+}
+.sop-ingredients-panel > h3 {
+  font-family: var(--serif);
+  font-size: 23px;
+}
+.sop-scale-note {
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.85;
+  margin-top: 10px;
+  margin-bottom: 12px;
+}
+.sop-ingredient {
+  display: flex;
+  gap: 8px;
+  align-items: start;
+  padding: 9px 0;
+  border-bottom: 1px solid #e8e9de;
+  font-size: 12px;
+  cursor: pointer;
+}
+.sop-ingredient input {
+  margin: 4px 0 0;
+  accent-color: var(--green);
+}
+.sop-ingredient > span {
+  flex: 1;
+}
+.sop-ingredient b {
+  font-weight: 500;
+  white-space: nowrap;
+}
+.sop-ingredient:has(:checked) > span {
+  text-decoration: line-through;
+  color: #8c9584;
+}
+.sop-equipment {
+  margin-top: 19px;
+}
+.sop-equipment strong {
+  font-size: 11px;
+  color: var(--blueprint-ink);
+  font-weight: 600;
+}
+.sop-equipment p {
+  margin-top: 5px;
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.9;
+}
+.prep-drawing-grid {
+  display: grid;
+  gap: 16px;
+}
+.prep-drawing-card {
+  display: grid;
+  grid-template-columns: 0.95fr 1fr;
+  gap: 18px;
+  align-items: center;
+}
+.prep-drawing {
+  background: var(--blueprint-bg);
+  border: 1px solid var(--blueprint-line);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.prep-drawing img {
+  width: 100%;
+}
+.prep-drawing-card h3 {
+  font-size: 18px;
+  font-family: var(--serif);
+  margin: 4px 0 8px;
+}
+.prep-drawing-card p {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.8;
+}
+.prep-drawing-card .cut-spec {
+  color: var(--blueprint-ink);
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+.sop-progress {
+  display: flex;
+  gap: 13px;
+  align-items: center;
+  white-space: nowrap;
+  font-size: 12px;
+  color: var(--blueprint-ink);
+}
+.sop-progress .text-button {
+  font-size: 10px;
+}
+.sop-time-note {
+  color: var(--muted);
+  font-size: 11px;
+  margin-bottom: 18px;
+}
+.sop-steps {
+  display: grid;
+  gap: 25px;
+}
+.sop-step {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 28px;
+  border: 1px solid var(--blueprint-line);
+  border-radius: 5px;
+  overflow: hidden;
+  background: var(--white);
+  position: relative;
+}
+.sop-step-drawing {
+  align-self: stretch;
+  background: var(--blueprint-bg);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-right: 1px solid var(--blueprint-line);
+}
+.sop-step-drawing > img {
+  width: 100%;
+  height: auto;
+}
+.shape-transition {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin: 0 22px 20px;
+  padding-top: 12px;
+  border-top: 1px solid var(--blueprint-line);
+  font-size: 11px;
+  color: var(--blueprint-ink);
+}
+.shape-transition b {
+  font-weight: 400;
+  color: var(--blueprint-muted);
+}
+.sop-step-copy {
+  padding: 23px 24px 23px 0;
+}
+.sop-step-heading {
+  display: flex;
+  gap: 14px;
+  align-items: start;
+}
+.sop-step-number {
+  font:
+    30px/1 Georgia,
+    serif;
+  color: #7a999b;
+}
+.sop-step-heading h3 {
+  font-size: 22px;
+  line-height: 1.4;
+  font-family: var(--serif);
+}
+.sop-step-metrics {
+  display: flex;
+  gap: 16px;
+  font-size: 11px;
+  color: var(--blueprint-muted);
+  margin-top: 6px;
+}
+.step-operation {
+  margin-top: 17px;
+  font-size: 13px;
+  color: #50614e;
+  line-height: 1.95;
+}
+.step-checkpoint {
+  margin-top: 15px;
+  padding: 12px 15px;
+  background: #edf2e6;
+  border-left: 2px solid #8ba27c;
+}
+.step-checkpoint strong {
+  font-size: 11px;
+  color: var(--green);
+}
+.step-checkpoint p {
+  font-size: 12px;
+  color: #5d6d52;
+  line-height: 1.8;
+  margin-top: 3px;
+}
+.step-rescue {
+  margin-top: 13px;
+  font-size: 11px;
+  color: var(--muted);
+}
+.step-rescue summary {
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+  list-style: none;
+}
+.step-rescue summary::-webkit-details-marker {
+  display: none;
+}
+.step-rescue p {
+  margin-top: 8px;
+  line-height: 1.85;
+}
+.sop-completed {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 17px;
+  font-size: 11px;
+  color: var(--blueprint-ink);
+  cursor: pointer;
+}
+.sop-completed input {
+  accent-color: var(--green);
+}
+.step-is-complete {
+  border-color: #94aa85;
+}
+.step-is-complete .sop-step-number {
+  color: var(--green);
+}
+.sop-final-check {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  padding: 25px 0;
+  border-bottom: 1px solid var(--line);
+}
+.sop-final-check h3 {
+  font-family: var(--serif);
+  font-size: 23px;
+}
+.sop-final-check ul {
+  margin: 13px 0 0;
+  padding-left: 18px;
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.9;
+}
+.sop-final-check > div > p:last-child {
+  margin-top: 13px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+}
+.sop-map-preview {
+  border: 1px solid var(--blueprint-line);
+  border-radius: 5px;
+  overflow: hidden;
+  background: var(--blueprint-bg);
+}
+.sop-map-preview img {
+  width: 100%;
+  height: auto;
+}
+.blueprint-tools {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  font-size: 11px;
+  margin-top: 11px;
+  color: var(--blueprint-ink);
+}
+.blueprint-tools > span {
+  color: var(--muted);
+  font-size: 10px;
+}
+.sop-troubleshooting {
+  margin-top: 22px;
+  border-block: 1px solid var(--line);
+  padding: 15px 0;
+  font-size: 12px;
+}
+.sop-troubleshooting summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  color: var(--green);
+}
+.sop-troubleshooting summary::-webkit-details-marker {
+  display: none;
+}
+.sop-troubleshooting ul {
+  margin: 15px 0 3px;
+  padding-left: 19px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+}
+.references-section {
+  padding-top: 15px;
+  border-top: 1px solid var(--line);
+}
+.references-section h2 {
+  font-size: 26px;
+}
+.references-section > p:not(.eyebrow) {
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 12px;
+  line-height: 1.9;
+}
+.references-section ol {
+  padding: 0;
+  list-style: none;
+  margin: 17px 0;
+  display: grid;
+  gap: 10px;
+}
+.references-section li {
+  display: flex;
+  gap: 20px;
+  align-items: baseline;
+  font-size: 12px;
+}
+.references-section li > span {
+  min-width: 65px;
+  font-size: 10px;
+  color: var(--muted);
+}
+.references-section a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.blueprint-dialog {
+  padding: 0;
+  border: 1px solid var(--blueprint-line);
+  border-radius: 8px;
+  background: var(--blueprint-bg);
+  color: var(--ink);
+  width: calc(100% - 40px);
+  max-width: 1600px;
+  max-height: calc(100% - 40px);
+}
+.blueprint-dialog::backdrop {
+  background: #1e33297a;
+  backdrop-filter: blur(3px);
+}
+.blueprint-dialog header {
+  position: sticky;
+  top: 0;
+  background: var(--blueprint-bg);
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 13px 18px;
+  border-bottom: 1px solid var(--blueprint-line);
+}
+.blueprint-dialog h2 {
+  font-size: 20px;
+}
+.blueprint-dialog header > div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.blueprint-dialog button {
+  width: 33px;
+  height: 33px;
+  background: #e5ece1;
+  border-radius: 4px;
+  color: var(--blueprint-ink);
+  font-size: 20px;
+}
+.blueprint-dialog output {
+  font-size: 11px;
+  min-width: 42px;
+  text-align: center;
+}
+.blueprint-canvas {
+  overflow: auto;
+  max-height: calc(100vh - 120px);
+  padding: 15px;
+}
+.blueprint-canvas img {
+  max-width: none;
+  height: auto;
+}
+@media (max-width: 1000px) {
+  .sop-hero {
+    gap: 30px;
+  }
+  .sop-hero h1 {
+    font-size: 40px;
+  }
+  .sop-facts {
+    gap: 20px;
+  }
+  .sop-facts div + div {
+    padding-left: 20px;
+  }
+  .sop-prep-layout {
+    grid-template-columns: 0.9fr 1.4fr;
+    gap: 22px;
+  }
+  .prep-drawing-card {
+    grid-template-columns: 0.9fr 1fr;
+    gap: 13px;
+  }
+  .sop-step {
+    gap: 22px;
+  }
+  .sop-step-copy {
+    padding: 20px 20px 20px 0;
+  }
+  .sop-step-heading h3 {
+    font-size: 20px;
+  }
+  .sop-jump {
+    gap: 19px;
+  }
+}
+@media (max-width: 760px) {
+  .sop-hero {
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+  }
+  .sop-hero h1 {
+    font-size: 34px;
+  }
+  .sop-intro {
+    font-size: 12px;
+  }
+  .sop-facts {
+    gap: 14px;
+  }
+  .sop-facts div + div {
+    padding-left: 14px;
+  }
+  .sop-facts dd {
+    font-size: 22px;
+  }
+  .sop-cover .photo-editorial-title strong {
+    font-size: 28px;
+  }
+  .sop-section-head h2 {
+    font-size: 25px;
+  }
+  .sop-prep-layout {
+    grid-template-columns: 1fr;
+  }
+  .prep-drawing-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+  }
+  .prep-drawing-card {
+    display: block;
+  }
+  .prep-drawing-card > div:last-child {
+    padding-top: 13px;
+  }
+  .prep-drawing-card h3 {
+    font-size: 18px;
+  }
+  .sop-step {
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 19px;
+  }
+  .sop-step-copy {
+    padding: 19px 18px 19px 0;
+  }
+  .sop-step-heading {
+    gap: 10px;
+  }
+  .sop-step-number {
+    font-size: 25px;
+  }
+  .step-operation {
+    font-size: 12px;
+  }
+  .step-checkpoint p {
+    font-size: 11px;
+  }
+  .sop-jump {
+    gap: 14px;
+  }
+  .sop-jump a {
+    font-size: 11px;
+  }
+  .sop-jump button {
+    font-size: 10px;
+  }
+  .photo-editorial-title strong {
+    font-size: 24px;
+  }
+}
+@media (max-width: 560px) {
+  .servings-control {
+    gap: 8px;
+    font-size: 11px;
+  }
+  .servings-control > span {
+    display: block;
+  }
+  .servings-segments {
+    padding: 3px;
+    gap: 2px;
+  }
+  .servings-segments button {
+    min-width: 32px;
+    padding: 6px 8px;
+    font-size: 13px;
+  }
+  .servings-segments button small {
+    display: none;
+  }
+  .sop-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 22px;
+  }
+  .sop-hero h1 {
+    font-size: 36px;
+  }
+  .sop-intro {
+    font-size: 13px;
+    margin-top: 14px;
+  }
+  .sop-facts {
+    gap: 24px;
+    margin-top: 18px;
+  }
+  .sop-facts div + div {
+    padding-left: 24px;
+  }
+  .sop-facts dd {
+    font-size: 25px;
+  }
+  .sop-version {
+    margin-top: 15px;
+  }
+  .sop-cover {
+    aspect-ratio: 1.3;
+  }
+  .sop-cover .photo-editorial-title {
+    padding: 30px 19px 18px;
+  }
+  .sop-cover .photo-editorial-title strong {
+    font-size: 30px;
+  }
+  .sop-cover .photo-editorial-title em {
+    font-size: 10px;
+  }
+  .sop-jump {
+    gap: 17px;
+    overflow-x: auto;
+    padding-block: 10px;
+    scrollbar-width: none;
+  }
+  .sop-jump a {
+    font-size: 11px;
+    flex-shrink: 0;
+  }
+  .sop-jump button {
+    display: none;
+  }
+  .sop-scope {
+    padding: 14px 16px;
+  }
+  .sop-scope p {
+    font-size: 11px;
+  }
+  .sop-section {
+    margin-top: 29px;
+  }
+  .sop-section-head {
+    align-items: start;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+  .sop-section-head h2 {
+    font-size: 24px;
+  }
+  .sop-section-head .eyebrow {
+    font-size: 8px;
+  }
+  .sop-section-head .servings-control {
+    margin-left: auto;
+  }
+  .sop-ingredients-panel {
+    padding: 20px;
+  }
+  .sop-ingredient {
+    font-size: 12px;
+  }
+  .prep-drawing-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .prep-drawing-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  .prep-drawing-card > div:last-child {
+    padding: 0;
+  }
+  .prep-drawing-card h3 {
+    font-size: 18px;
+  }
+  .prep-drawing-card p {
+    font-size: 10px;
+  }
+  .prep-drawing-card .cut-spec {
+    font-size: 11px;
+  }
+  .blueprint-code {
+    font-size: 8px;
+  }
+  .sop-step {
+    display: block;
+  }
+  .sop-step-drawing {
+    border-right: 0;
+    border-bottom: 1px solid var(--blueprint-line);
+  }
+  .sop-step-drawing > img {
+    max-height: 218px;
+    object-fit: contain;
+  }
+  .shape-transition {
+    margin: 0 17px 14px;
+    font-size: 10px;
+  }
+  .sop-step-copy {
+    padding: 19px;
+  }
+  .sop-step-heading h3 {
+    font-size: 22px;
+  }
+  .sop-step-metrics {
+    font-size: 10px;
+  }
+  .step-operation {
+    font-size: 13px;
+  }
+  .step-checkpoint p {
+    font-size: 12px;
+  }
+  .step-rescue {
+    font-size: 11px;
+  }
+  .sop-completed {
+    font-size: 12px;
+  }
+  .sop-time-note {
+    font-size: 10px;
+    line-height: 1.85;
+  }
+  .sop-progress {
+    font-size: 11px;
+  }
+  .sop-final-check {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .sop-final-check h3 {
+    font-size: 22px;
+  }
+  .blueprint-tools {
+    flex-direction: column;
+    gap: 7px;
+  }
+  .blueprint-tools > span {
+    font-size: 9px;
+  }
+  .references-section li {
+    gap: 10px;
+    font-size: 11px;
+  }
+  .references-section li > span {
+    min-width: 55px;
+    font-size: 9px;
+  }
+  .blueprint-dialog {
+    width: calc(100% - 16px);
+    max-height: calc(100% - 16px);
+  }
+  .blueprint-dialog header {
+    padding: 10px;
+    gap: 10px;
+  }
+  .blueprint-dialog h2 {
+    font-size: 15px;
+  }
+  .blueprint-dialog button {
+    width: 28px;
+    height: 28px;
+    font-size: 18px;
+  }
+  .blueprint-dialog header > div {
+    gap: 3px;
+  }
+  .blueprint-dialog output {
+    font-size: 9px;
+    min-width: 33px;
+  }
+  .blueprint-canvas {
+    padding: 5px;
+    max-height: calc(100vh - 80px);
+  }
+  .collection-photo .photo-editorial-title,
+  .recipe-card .photo-editorial-title {
+    padding: 14px 5px 5px;
+    gap: 2px;
+  }
+  .collection-photo .photo-editorial-title small,
+  .collection-photo .photo-editorial-title em,
+  .recipe-card .photo-editorial-title small,
+  .recipe-card .photo-editorial-title em {
+    display: none;
+  }
+  .collection-photo .photo-editorial-title strong,
+  .recipe-card .photo-editorial-title strong {
+    font-size: 12px;
+    line-height: 1.2;
+    letter-spacing: 0;
+  }
+}
+@media (max-width: 370px) {
+  .sop-hero h1 {
+    font-size: 32px;
+  }
+  .sop-jump {
+    gap: 13px;
+  }
+  .sop-jump a {
+    font-size: 10px;
+  }
+  .prep-drawing-card {
+    grid-template-columns: 0.95fr 1fr;
+    gap: 11px;
+  }
+  .servings-segments button {
+    min-width: 29px;
+  }
+  .sop-facts {
+    gap: 18px;
+  }
+  .sop-facts div + div {
+    padding-left: 18px;
+  }
+}
+@media print {
+  .site-header,
+  .footer,
+  .sop-jump,
+  .back,
+  .servings-control,
+  .sop-progress,
+  .sop-completed,
+  .sop-section-head button,
+  .blueprint-tools,
+  .blueprint-dialog {
+    display: none !important;
+  }
+  .sop-hero {
+    display: block;
+  }
+  .sop-hero figure {
+    display: none;
+  }
+  .sop-hero h1 {
+    font-size: 26pt;
+  }
+  .sop-section {
+    margin-top: 20px;
+  }
+  .sop-section-head h2 {
+    font-size: 19pt;
+  }
+  .sop-prep-layout {
+    display: block;
+  }
+  .sop-ingredients-panel {
+    margin-bottom: 15px;
+  }
+  .prep-drawing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .prep-drawing-card {
+    display: block;
+  }
+  .sop-step {
+    break-inside: avoid;
+    grid-template-columns: 0.7fr 1.3fr;
+    display: grid;
+  }
+  .sop-step-copy {
+    padding: 15px;
+  }
+  .sop-step-drawing {
+    border: 0;
+  }
+  .step-rescue {
+    display: none;
+  }
+  .step-operation {
+    font-size: 10pt;
+  }
+  .sop-map-preview {
+    break-before: page;
+  }
+  .references-section {
+    break-inside: avoid;
+  }
+  .photo-editorial-title {
+    display: none;
+  }
+}
+.editorial-cover .photo-editorial-title.title-top {
+  top: 0;
+  bottom: auto;
+  padding-top: 18px;
+  padding-bottom: 35px;
+  background: linear-gradient(180deg, #122d24cc, #122d2400);
+}
+@media (max-width: 560px) {
+  .collection-photo .photo-editorial-title.title-top,
+  .recipe-card .photo-editorial-title.title-top {
+    padding: 5px 5px 15px;
+  }
+}
+.sop-cover.sop-cover-contain > img {
+  object-fit: contain;
+}
+@media print {
+  .sop-map-preview {
+    break-before: auto;
+  }
+  #sop-blueprint {
+    break-before: page;
+  }
+  #sop-blueprint > .sop-section-head {
+    break-after: avoid;
+  }
+  .sop-map-preview {
+    break-inside: avoid;
+  }
+  .sop-ingredients-panel {
+    break-inside: avoid;
+  }
+  .sop-steps {
+    display: block;
+  }
+  .sop-step {
+    margin-bottom: 14px;
+    break-inside: avoid;
+  }
+  .sop-step-copy {
+    min-width: 0;
+  }
+  .sop-troubleshooting {
+    display: none;
+  }
+  .sop-hero .eyebrow {
+    font-size: 8pt;
+  }
+}

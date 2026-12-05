@@ -46,8 +46,11 @@
   function scale(value) {
     const people = Number(value);
     if (![1, 2, 3, 4].includes(people)) return;
-    all("[data-scale]").forEach((el) => {
-      el.value = String(people);
+    all("[data-servings]").forEach((button) => {
+      button.setAttribute(
+        "aria-pressed",
+        String(Number(button.dataset.servings) === people),
+      );
     });
     all("[data-amount]").forEach((el) => {
       el.textContent =
@@ -55,12 +58,18 @@
         " " +
         el.dataset.unit;
     });
+    all("[data-step-base-note]").forEach((el) => {
+      el.textContent =
+        people === 2
+          ? "步骤与图纸按两人基准展示；时间是观察窗口，完成标准才是下一步的依据。"
+          : `清单已换算为 ${people} 人；步骤中的克数仍为两人基准，请按比例分配用量，增加份量时分批做。尺寸与熟度标准不变。`;
+    });
     all("[data-scale-note]").forEach((el) => {
       el.textContent = `按 ${people} 人计算；搭配分析使用两人配方。`;
     });
   }
-  all("[data-scale]").forEach((el) =>
-    el.addEventListener("change", () => scale(el.value)),
+  all("[data-servings]").forEach((button) =>
+    button.addEventListener("click", () => scale(button.dataset.servings)),
   );
   const checkboxes = all("[data-check]");
   function progress() {
@@ -89,7 +98,9 @@
   );
   all("[data-copy-list]").forEach((button) =>
     button.addEventListener("click", async () => {
-      const people = document.querySelector("[data-scale]")?.value || "2";
+      const people =
+        document.querySelector('[data-servings][aria-pressed="true"]')?.dataset
+          .servings || "2";
       const text =
         `周末上桌 · ${people} 人采购清单\n` +
         all(".shopping-groups .check-row")
@@ -116,6 +127,65 @@
   all("[data-print]").forEach((el) =>
     el.addEventListener("click", () => window.print()),
   );
+  all("[data-sop-id]").forEach((root) => {
+    const checks = [...root.querySelectorAll("[data-step-check]")];
+    const progress = root.querySelector("[data-sop-progress]");
+    function updateProgress() {
+      progress.textContent = `${checks.filter((c) => c.checked).length} / ${checks.length} 步`;
+      checks.forEach((c) =>
+        c.closest(".sop-step").classList.toggle("step-is-complete", c.checked),
+      );
+    }
+    checks.forEach((c) => {
+      c.checked = read("step:" + c.dataset.stepCheck) === "yes";
+      c.addEventListener("change", () => {
+        write("step:" + c.dataset.stepCheck, c.checked ? "yes" : "no");
+        updateProgress();
+      });
+    });
+    root.querySelector("[data-sop-reset]").addEventListener("click", () => {
+      checks.forEach((c) => {
+        c.checked = false;
+        write("step:" + c.dataset.stepCheck, "no");
+      });
+      updateProgress();
+    });
+    updateProgress();
+    const dialog = root.querySelector("[data-blueprint-dialog]"),
+      image = root.querySelector("[data-blueprint-image]");
+    let zoom = 1;
+    const redraw = () => {
+      image.style.width = `${1600 * zoom}px`;
+      root.querySelector("[data-blueprint-percent]").textContent =
+        `${Math.round(zoom * 100)}%`;
+    };
+    root
+      .querySelector("[data-blueprint-open]")
+      .addEventListener("click", () => {
+        zoom = Math.max(0.35, Math.min(1, (innerWidth - 70) / 1600));
+        redraw();
+        dialog.showModal();
+        document.body.classList.add("modal-open");
+      });
+    root
+      .querySelector("[data-blueprint-close]")
+      .addEventListener("click", () => dialog.close());
+    root.querySelectorAll("[data-blueprint-zoom]").forEach((b) =>
+      b.addEventListener("click", () => {
+        zoom = Math.max(
+          0.25,
+          Math.min(2, zoom + (b.dataset.blueprintZoom === "in" ? 0.25 : -0.25)),
+        );
+        redraw();
+      }),
+    );
+    dialog.addEventListener("close", () => {
+      document.body.classList.remove("modal-open");
+      root
+        .querySelector("[data-blueprint-open]")
+        .focus({ preventScroll: true });
+    });
+  });
   all("[data-catalog-root]").forEach((root) => {
     const { entries, axes, choices, pageSize } = JSON.parse(
       root.querySelector("[data-catalog-data]").textContent,
