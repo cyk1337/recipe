@@ -51,11 +51,20 @@ const routes = {
     ["chicken:pan", "chicken:plate"],
   ],
   "stir-fried-carrot": [
-    ["carrot:whole", "carrot:batons"],
-    ["carrot:batons", "carrot:pan"],
-    ["carrot:pan", "carrot:covered-pan"],
-    ["carrot:covered-pan", "carrot:brown"],
-    ["carrot:brown", "carrot:plate"],
+    ["carrot:whole", "carrot:strips"],
+    ["garlic:pieces", "garlic:pan"],
+    ["carrot:strips", "carrot:julienne-pan"],
+    ["carrot:julienne-pan", "carrot:julienne-pan"],
+    ["carrot:julienne-pan", "carrot:julienne-plate"],
+  ],
+  "huang-men-ji": [
+    ["shiitake:dried", "shiitake:soaked"],
+    ["chicken:whole", "chicken:chunks"],
+    ["chicken:chunks", "chicken:coat"],
+    ["chicken:coat", "chicken:pan"],
+    ["chicken:pieces", "chicken:simmer"],
+    ["pepper:pieces", "pepper:pot"],
+    ["chicken:simmer", "chicken:plate"],
   ],
   "dry-fried-spicy-pork": [
     ["pork:whole", "pork:strips"],
@@ -88,13 +97,19 @@ const routes = {
 };
 export function processVisual(id, index, phase) {
   const [food, form] = routes[id][index][phase].split(":");
-  const vessel = ["pan", "fold", "brown", "covered-pan"].includes(form)
+  const vessel = [
+    "pan",
+    "fold",
+    "brown",
+    "covered-pan",
+    "julienne-pan",
+  ].includes(form)
     ? "pan"
-    : ["pot", "simmer", "bowl", "liquid", "coat"].includes(form)
+    : ["pot", "simmer", "bowl", "liquid", "coat", "soaked"].includes(form)
       ? "bowl"
       : ["oven", "covered-oven"].includes(form)
         ? "oven"
-        : form === "plate"
+        : ["plate", "julienne-plate"].includes(form)
           ? "plate"
           : form === "steam"
             ? "steamer"

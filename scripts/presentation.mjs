@@ -9,6 +9,7 @@ export const esc = (value) =>
 const captions = {
   "egg-ham-pepper": "椒香蛋软 · 火腿提味",
   "egg-fried-rice": "葱香饭粒 · 五彩入锅",
+  "huang-men-ji": "干菇慢泡 · 鸡块焖香",
   "beef-eggs": "嫩牛肉 · 软滑蛋",
   "pepper-pork": "煸椒香 · 薄肉片",
   "garlic-lettuce": "蒜与豆酱 · 脆叶菜",
@@ -17,12 +18,12 @@ const captions = {
   "song-fa-bak-kut-teh": "胡椒清汤 · 蒜香排骨",
   "garlic-ribs": "烤出金边 · 蒜香入骨",
   "pepper-chicken": "鲜椒香 · 嫩鸡腿",
-  "stir-fried-carrot": "蒜香黄油 · 轻煎清甜",
+  "stir-fried-carrot": "细丝轻炒 · 蒜香清甜",
   "dry-fried-spicy-pork": "干香肉丝 · 辣而有味",
 };
 export const coverCaption = (id) => captions[id] || "好好做一餐";
 export function titleOverlay(r) {
-  return `<span class="photo-editorial-title${["pepper-pork", "dry-fried-spicy-pork"].includes(r.id) ? " title-top" : ""}" aria-hidden="true"><small>THE WEEKEND TABLE</small><strong>${esc(r.title)}</strong><em>${esc(coverCaption(r.id))}</em></span>`;
+  return `<span class="photo-editorial-title${["pepper-pork", "dry-fried-spicy-pork", "huang-men-ji"].includes(r.id) ? " title-top" : ""}" aria-hidden="true"><small>THE WEEKEND TABLE</small><strong>${esc(r.title)}</strong><em>${esc(coverCaption(r.id))}</em></span>`;
 }
 export function servingsControl({ fixed = false, note = "" } = {}) {
   if (fixed)

@@ -1,0 +1,104 @@
+{
+  "checked": "2026-12-06",
+  "carrot": {
+    "correction": "Restore julienned stir-fry; keep garlic naming, remove butter/batons",
+    "primary": {
+      "title": "清炒胡萝卜丝",
+      "url": "https://m.xiachufang.com/recipe/107060272/",
+      "image": "https://i2.chuimg.com/63868972b5f2439e9b41a3477c756d6b_1280w_1280h.jpg",
+      "author": "zhy_123",
+      "platform": "下厨房",
+      "checked": "2026-12-06",
+      "saves": "7504",
+      "cooks": "87",
+      "reason": "切丝粗细、蒜香快炒和锅中状态清楚；本站不采用预先盐腌出水与鸡汁叠加。"
+    }
+  },
+  "pork": {
+    "photo": {
+      "title": "辣椒小炒肉",
+      "url": "https://m.xiachufang.com/recipe/105963808/",
+      "image": "https://i2.chuimg.com/43679896b6ea46e1b40d511be2ebf9ac_3649w_2816h.jpg",
+      "author": "nopayy",
+      "platform": "下厨房",
+      "checked": "2026-12-06"
+    }
+  },
+  "chicken": {
+    "primary": {
+      "title": "家常黄焖鸡",
+      "url": "https://m.xiachufang.com/recipe/100586945/",
+      "image": "https://i2.chuimg.com/1eb44b4289ba11e6a9a10242ac110002_1280w_960h.jpg",
+      "author": "tangtang瑭瑭",
+      "platform": "下厨房",
+      "checked": "2026-12-06",
+      "saves": "19.8 万",
+      "cooks": "3602",
+      "reason": "干香菇、鸡块与青椒分阶段处理，配有下锅与水位步骤图。"
+    },
+    "secondary": "https://m.douguo.com/cookbook/3256992.html",
+    "soakSafety": "https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fsf_200_04.html"
+  },
+  "stepImages": [
+    {
+      "recipe": "stir-fried-carrot",
+      "step": 1,
+      "file": "steps/carrot-julienne-cut.webp",
+      "alt": "原菜谱中切成均匀细丝的胡萝卜",
+      "caption": "看丝的细度与均匀程度。原图作者已做盐腌；本站直接快炒，不照搬盐腌步骤。",
+      "sourceUrl": "https://m.xiachufang.com/recipe/107060272/",
+      "sourceTitle": "胡萝卜细丝与快炒状态",
+      "width": 1000,
+      "height": 1000,
+      "imageUrl": "https://i2.chuimg.com/a0380b5689114726aec2511cd9826765_1280w_1280h.jpg"
+    },
+    {
+      "recipe": "stir-fried-carrot",
+      "step": 3,
+      "file": "steps/carrot-julienne-pan.webp",
+      "alt": "胡萝卜细丝在锅中翻炒",
+      "caption": "看细丝入锅后的铺开状态；本站不照搬原方的半分钟时长，以软硬状态判断。",
+      "sourceUrl": "https://m.xiachufang.com/recipe/107060272/",
+      "sourceTitle": "胡萝卜细丝与快炒状态",
+      "width": 1000,
+      "height": 1000,
+      "imageUrl": "https://i2.chuimg.com/d2d11f99e15f419781f98c8aea5194a4_1280w_1280h.jpg"
+    },
+    {
+      "recipe": "pepper-pork",
+      "step": 3,
+      "file": "steps/pepper-pork-sear.webp",
+      "alt": "青红椒在锅中按压煸炒",
+      "caption": "看椒片的摊开与按压动作。原图含红椒；本站可只用螺丝椒，煸到微软略起皱即可。",
+      "sourceUrl": "https://m.xiachufang.com/recipe/105963808/",
+      "sourceTitle": "煸椒实拍参考",
+      "width": 1000,
+      "height": 809,
+      "imageUrl": "https://i2.chuimg.com/0b56939570dc495d9821aa30a572249a_3324w_2689h.jpg"
+    },
+    {
+      "recipe": "huang-men-ji",
+      "step": 2,
+      "file": "steps/huang-men-ji-prep.webp",
+      "alt": "原菜谱切好的泡发香菇、胡萝卜和青椒",
+      "caption": "原方备菜实拍：泡软菇切块，青椒另放。本站胡萝卜切更小块，方便与去骨鸡肉同时焖熟。",
+      "sourceUrl": "https://m.xiachufang.com/recipe/100586945/",
+      "sourceTitle": "黄焖鸡切配与焖煮实拍",
+      "width": 1000,
+      "height": 999,
+      "imageUrl": "https://i2.chuimg.com/3b9c97d497d711e69ce70242ac110002_2096w_2095h.jpg"
+    },
+    {
+      "recipe": "huang-men-ji",
+      "step": 5,
+      "file": "steps/huang-men-ji-braise.webp",
+      "alt": "原菜谱中鸡块与香菇加水焖煮的水位",
+      "caption": "看半浸入的水位，液体不必灌满整锅。原图为带骨鸡块，本站去骨版以74°C和蔬菜软硬验收。",
+      "sourceUrl": "https://m.xiachufang.com/recipe/100586945/",
+      "sourceTitle": "黄焖鸡切配与焖煮实拍",
+      "width": 1000,
+      "height": 999,
+      "imageUrl": "https://i2.chuimg.com/3579e1fe97d711e69ce70242ac110002_2052w_2051h.jpg"
+    }
+  ]
+}

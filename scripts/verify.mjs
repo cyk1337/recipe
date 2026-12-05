@@ -6,10 +6,10 @@ import { prepareCatalog } from "./catalog.mjs";
 const root = resolve(import.meta.dirname, ".."),
   out = resolve(root, "_site");
 const recipes = JSON.parse(await readFile(resolve(root, "data/recipes.json")));
-assert.equal(recipes.length, 12, "Every archived dish has a local recipe");
+assert.equal(recipes.length, 13, "Every archived dish has a local recipe");
 assert.equal(
   recipes.find((r) => r.id === "stir-fried-carrot").title,
-  "蒜香胡萝卜",
+  "蒜香胡萝卜丝",
 );
 for (const recipe of recipes) {
   const sop = JSON.parse(
@@ -65,14 +65,14 @@ const catalog = prepareCatalog(
   history,
   weeks,
 );
-assert.equal(catalog.length, 12);
+assert.equal(catalog.length, 13);
 assert.equal(catalog.filter((entry) => entry.cooked).length, 10);
 assert.equal(catalog.filter((entry) => entry.planned).length, 3);
 assert.deepEqual(
   ["荤菜", "素菜", "汤羹", "主食"].map(
     (kind) => catalog.filter((entry) => entry.kind === kind).length,
   ),
-  [7, 3, 1, 1],
+  [8, 3, 1, 1],
 );
 assert.equal(catalog.find((entry) => entry.id === "king-oyster").kind, "荤菜");
 assert(
@@ -94,11 +94,54 @@ const collection = await readFile(
   resolve(out, "collection/index.html"),
   "utf8",
 );
-assert.equal([...collection.matchAll(/data-catalog-card=/g)].length, 12);
-assert(collection.includes("<h1>我的家常菜谱</h1>"));
+assert.equal([...collection.matchAll(/data-catalog-card=/g)].length, 10);
+assert(collection.includes("<h1>做过的家常菜</h1>"));
 assert(collection.includes("data-filter-dialog"));
 assert(!collection.includes("<select"), "Catalog filters use choice buttons");
 assert(collection.includes('role="tablist"'));
+const recommended = JSON.parse(
+  await readFile(resolve(root, "data/recommendations.json")),
+);
+assert.deepEqual(
+  new Set(recommended.map((r) => r.id)),
+  new Set(catalog.filter((r) => !r.cooked).map((r) => r.id)),
+);
+const recommendationPage = await readFile(
+  resolve(out, "recommendations/index.html"),
+  "utf8",
+);
+assert.equal([...recommendationPage.matchAll(/data-catalog-card=/g)].length, 3);
+assert(recommendationPage.includes('data-catalog-card="huang-men-ji"'));
+assert(!collection.includes('data-catalog-card="huang-men-ji"'));
+assert(!collection.includes('data-catalog-card="beef-eggs"'));
+assert(!recommendationPage.includes('data-catalog-card="pepper-pork"'));
+const carrot = recipes.find((r) => r.id === "stir-fried-carrot");
+assert(carrot.ingredients.every((i) => i.name !== "无盐黄油"));
+assert(carrot.steps.some((s) => s.includes("2 mm")));
+assert(!carrot.steps.some((s) => s.includes("8 mm")));
+const chickenSop = JSON.parse(
+  await readFile(resolve(root, "data/sop/huang-men-ji.json")),
+);
+assert.equal(chickenSop.steps.length, 7);
+assert(chickenSop.steps[0].detail.includes("冷藏"));
+assert(chickenSop.steps[0].fix.includes("2小时"));
+assert.equal(chickenSop.soakTime, "4–8 小时");
+let stepMedia = 0;
+for (const r of recipes) {
+  const sop = JSON.parse(
+    await readFile(resolve(root, `data/sop/${r.id}.json`)),
+  );
+  for (const st of sop.steps)
+    if (st.media) {
+      await stat(resolve(out, "photos", st.media.file));
+      assert(st.media.sourceUrl.startsWith("https://"));
+      assert(st.media.imageUrl.startsWith("https://"));
+      assert(st.media.width > 0 && st.media.height > 0);
+      assert(st.media.caption);
+      stepMedia++;
+    }
+}
+assert.equal(stepMedia, 5);
 const home = await readFile(resolve(out, "index.html"), "utf8");
 assert(
   !home.includes("data-catalog-root"),
@@ -117,6 +160,7 @@ assert(home.includes('id="nutrition"'));
 for (const [page, active] of [
   ["index.html", "./"],
   ["collection/index.html", "../collection/"],
+  ["recommendations/index.html", "../recommendations/"],
 ]) {
   const html = await readFile(resolve(out, page), "utf8");
   assert(
@@ -193,6 +237,10 @@ const rice = model([{ name: "熟米饭", amount: 300, unit: "克" }]);
 assert.equal(rice.rows[0].ndb, "20445");
 assert.equal(rice.nutrients.energy.total, 390);
 assert.equal(rice.nutrients.folate.total, 9);
+const driedMushroom = model([{ name: "干香菇", amount: 15, unit: "克" }]);
+assert.equal(driedMushroom.rows[0].grams, 15);
+assert.equal(driedMushroom.rows[0].ndb, "11268");
+assert(Math.abs(driedMushroom.nutrients.energy.total - 44.4) < 0.001);
 const unknown = model([{ name: "火腿肠", amount: 60, unit: "克" }]);
 assert.equal(unknown.unknown.length, 1);
 assert.equal(

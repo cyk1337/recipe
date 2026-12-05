@@ -61,7 +61,17 @@
       "shape": "pepper-pan",
       "detail": "锅预热后先下青椒，翻炒与轻压交替，煸出少量浅色焦斑后盛出。不要把不粘锅空烧到冒烟。",
       "check": "辣椒香味出现，表皮起皱，仍有支撑。",
-      "fix": "发黑太快就降火；没变软前不要加很多酱汁。"
+      "fix": "发黑太快就降火；没变软前不要加很多酱汁。",
+      "media": {
+        "file": "steps/pepper-pork-sear.webp",
+        "alt": "青红椒在锅中按压煸炒",
+        "caption": "看椒片的摊开与按压动作。原图含红椒；本站可只用螺丝椒，煸到微软略起皱即可。",
+        "sourceUrl": "https://m.xiachufang.com/recipe/105963808/",
+        "sourceTitle": "煸椒实拍参考",
+        "width": 1000,
+        "height": 809,
+        "imageUrl": "https://i2.chuimg.com/0b56939570dc495d9821aa30a572249a_3324w_2689h.jpg"
+      }
     },
     {
       "title": "蒜香出来，肉片摊开",
@@ -116,6 +126,11 @@
       "title": "无敌下饭神菜‼️辣椒炒肉‼️",
       "url": "https://xhslink.cn/o/8R1rqFNdbJN",
       "type": "做法参考"
+    },
+    {
+      "title": "辣椒小炒肉：先煸椒后合锅",
+      "url": "https://m.xiachufang.com/recipe/105963808/",
+      "type": "步骤图参考"
     },
     {
       "title": "辣椒炒肉 · 35.2万收藏 / 6047做过",

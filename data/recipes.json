@@ -153,7 +153,7 @@
       "倒入 6 g 油，蒜片炒出香气即放肉片，摊开后炒散。做到完全熟透。",
       "青椒回锅，沿锅边加入余下 2.5 g 生抽，翻匀立即出锅。"
     ],
-    "tip": "视频原方含肥肉、豆豉和多种调味，适合学习煸椒与合炒顺序。本站建议配方是单独的瘦肉控油版本；费大厨图片为门店实拍，均不冒称品牌官方配方。",
+    "tip": "参考多种先煸椒、再合炒的家庭做法。本站为定量瘦肉版本，成品参考图含五花肉与豆豉，不代表费大厨官方配方。",
     "source": {
       "platform": "小红书",
       "author": "村驴",
@@ -165,13 +165,13 @@
       "checked": "2026-12-05",
       "reason": "比较村驴视频与奚姥姥高收藏菜谱，保留先煸椒、肉片薄切的思路；按本站小份配方定量油盐。"
     },
-    "photo": "pepper-pork-closeup.webp",
+    "photo": "pepper-pork-plated.webp",
     "photoSource": {
-      "title": "辣椒炒肉",
+      "title": "辣椒小炒肉",
+      "url": "https://m.xiachufang.com/recipe/105963808/",
+      "image": "https://i2.chuimg.com/43679896b6ea46e1b40d511be2ebf9ac_3649w_2816h.jpg",
+      "author": "nopayy",
       "platform": "下厨房",
-      "author": "奚姥姥",
-      "url": "https://m.xiachufang.com/recipe/100379142/",
-      "image": "https://i2.chuimg.com/81db76d6888511e6b87c0242ac110003_640w_640h.jpg",
       "checked": "2026-12-06"
     },
     "video": {
@@ -188,7 +188,7 @@
         "肥肉先煸出油脂，炒香豆豉、蒜和小米辣。",
         "放回辣椒与腌好的瘦肉，大火炒熟，加入调好的酱汁翻匀。"
       ],
-      "adaptation": "下方为本站两人建议配方：缩小肉量，选瘦肉，固定用油和生抽用量。与视频原方分开计算；门店配图不代表该配方成品。",
+      "adaptation": "本站使用瘦肉定量油盐版本；成品参考图来自另一份家庭菜谱，食材比例与本站不同。",
       "image": "pepper-pork-xhs-reference.webp",
       "imageAlt": "村驴辣椒炒肉视频封面"
     },
@@ -762,23 +762,23 @@
   },
   {
     "id": "stir-fried-carrot",
-    "title": "蒜香胡萝卜",
+    "title": "蒜香胡萝卜丝",
     "category": "素菜",
-    "minutes": 22,
+    "minutes": 15,
     "serves": "2 人共享",
     "art": "plate",
     "color": "green",
-    "tag": "少水焖煎",
-    "blurb": "胡萝卜切成均匀短条，先焖软再煎出浅金焦边，蒜末最后加入。",
-    "cardSummary": "胡萝卜切成均匀短条，先焖软再煎出浅金焦边，蒜末最后加入。",
+    "tag": "细丝快炒",
+    "blurb": "胡萝卜切成约2 mm细丝，蒜末炒香后快速翻炒，保留清甜与轻脆。",
+    "cardSummary": "细丝快炒，蒜香清甜；柔软但仍有一点脆。",
     "role": "本站复做建议配方；历史实际用量未记录。",
-    "health": "本站两人复做建议，不代表历史实际用量。",
+    "health": "少量油帮助传热并提香；不为胡萝卜素吸收额外大量加油。",
     "vegetables": 350,
     "animal": 0,
     "oil": 8,
     "spice": 0,
-    "difficulty": 2,
-    "notes": "少水焖煎",
+    "difficulty": 1,
+    "notes": "丝细而均匀；蒜浅黄就下菜，不追求焦边。",
     "ingredients": [
       {
         "name": "胡萝卜",
@@ -791,13 +791,8 @@
         "unit": "克"
       },
       {
-        "name": "橄榄油或中性油",
+        "name": "食用油",
         "amount": 8,
-        "unit": "克"
-      },
-      {
-        "name": "无盐黄油",
-        "amount": 5,
         "unit": "克"
       },
       {
@@ -806,46 +801,46 @@
         "unit": "克"
       },
       {
-        "name": "黑胡椒",
-        "amount": 0.2,
+        "name": "小葱",
+        "amount": 5,
         "unit": "克"
       },
       {
         "name": "清水",
-        "amount": 30,
+        "amount": 15,
         "unit": "毫升"
-      },
-      {
-        "name": "欧芹或小葱（可省）",
-        "amount": 3,
-        "unit": "克"
       }
     ],
     "steps": [
-      "去头尾，刷洗去皮。先纵切出平面，平面朝下，再切成约 8 mm 粗条，长度 4–5 cm。",
-      "锅热放 8 g 油，胡萝卜单层铺开，煎到一面浅黄再翻动。",
-      "沿锅边加 30 ml 清水，盖上盖子。中途检查一次水量，水将干且仍硬时补一小勺。",
-      "揭盖蒸发余水，转小火，放 5 g 黄油和蒜末拌炒约 30–60 秒，再加盐和黑胡椒。",
-      "可撒少量欧芹或葱花，翻匀装盘。不额外加糖，尝胡萝卜本身的甜味。"
+      "胡萝卜刷洗、去头尾，削去老皮。先切一片形成平底，再斜切约2 mm薄片，少量叠齐切成细丝；蒜切末，葱切碎。",
+      "锅内加8 g油，中小火放入约8 g蒜末，轻推炒出香气；蒜仍浅色时就准备下胡萝卜，余下4 g蒜末留到收尾。",
+      "放入胡萝卜丝，用铲子从底部翻起并抖散，让丝均匀接触锅面。先不加盐，不压成一团。",
+      "加入剩余4 g蒜末和0.8 g盐，翻炒均匀。夹一根尝软硬：没有生硬芯、仍略有咬感即可。",
+      "撒5 g葱花拌匀装盘。喜欢更清爽可不放葱；不额外加糖，也不盖着久放。"
     ],
-    "tip": "本站复做版，时长受锅具与份量影响。",
-    "photo": "garlic-carrots-editorial.webp",
+    "tip": "细丝与粗条做法不同：这里不加黄油、不长时间煎焖。",
+    "photo": "history-stir-fried-carrot.webp",
     "photoSource": {
-      "url": "https://thecookstreat.com/garlic-butter-sauteed-carrots/",
-      "image": "https://i0.wp.com/thecookstreat.com/wp-content/uploads/2018/06/Garlic-butter-sauteed-carrots2.jpg?ssl=1",
-      "author": "The Cook’s Treat",
-      "platform": "The Cook’s Treat",
-      "title": "Garlic Butter Sautéed Carrots",
-      "checked": "2026-12-05",
-      "label": "成品参考"
+      "title": "清炒胡萝卜丝",
+      "url": "https://m.xiachufang.com/recipe/107060272/",
+      "image": "https://i2.chuimg.com/63868972b5f2439e9b41a3477c756d6b_1280w_1280h.jpg",
+      "author": "zhy_123",
+      "platform": "下厨房",
+      "checked": "2026-12-06",
+      "saves": "7504",
+      "cooks": "87",
+      "reason": "切丝粗细、蒜香快炒和锅中状态清楚；本站不采用预先盐腌出水与鸡汁叠加。"
     },
     "source": {
-      "platform": "The Cook’s Treat",
-      "author": "The Cook’s Treat",
-      "title": "Garlic Butter Sautéed Carrots",
-      "url": "https://thecookstreat.com/garlic-butter-sauteed-carrots/",
-      "image": "https://i0.wp.com/thecookstreat.com/wp-content/uploads/2018/06/Garlic-butter-sauteed-carrots2.jpg?ssl=1",
-      "checked": "2026-12-06"
+      "title": "清炒胡萝卜丝",
+      "url": "https://m.xiachufang.com/recipe/107060272/",
+      "image": "https://i2.chuimg.com/63868972b5f2439e9b41a3477c756d6b_1280w_1280h.jpg",
+      "author": "zhy_123",
+      "platform": "下厨房",
+      "checked": "2026-12-06",
+      "saves": "7504",
+      "cooks": "87",
+      "reason": "切丝粗细、蒜香快炒和锅中状态清楚；本站不采用预先盐腌出水与鸡汁叠加。"
     }
   },
   {
@@ -1115,5 +1110,110 @@
       "image": "https://i2.chuimg.com/23c96d15f4ec4d0bab93aa4bcdadbd56_797w_522h.jpg",
       "checked": "2026-12-06"
     }
+  },
+  {
+    "id": "huang-men-ji",
+    "title": "黄焖鸡",
+    "category": "荤菜",
+    "minutes": 40,
+    "serves": "2 人共享",
+    "art": "plate",
+    "color": "clay",
+    "tag": "干菇先泡",
+    "blurb": "从冷藏泡干香菇开始，鸡块先煎后焖，青椒最后入锅，留一层薄汁。",
+    "cardSummary": "干香菇提前泡，鸡块先煎后焖；青椒收尾，菌香与酱香一起入味。",
+    "role": "一盘荤菜，另配一大盘叶菜和适量主食。",
+    "health": "去皮去骨鸡腿肉便于定量；黄豆酱与生抽均含钠，不再默认加盐。",
+    "vegetables": 250,
+    "animal": 250,
+    "oil": 10,
+    "spice": 1,
+    "difficulty": 3,
+    "notes": "提前4–8小时冷藏泡菇；鸡肉与青椒分时下锅。",
+    "ingredients": [
+      {
+        "name": "去骨鸡腿肉",
+        "amount": 250,
+        "unit": "克"
+      },
+      {
+        "name": "干香菇",
+        "amount": 15,
+        "unit": "克"
+      },
+      {
+        "name": "青椒",
+        "amount": 150,
+        "unit": "克"
+      },
+      {
+        "name": "胡萝卜",
+        "amount": 100,
+        "unit": "克"
+      },
+      {
+        "name": "姜",
+        "amount": 10,
+        "unit": "克"
+      },
+      {
+        "name": "蒜",
+        "amount": 12,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 10,
+        "unit": "克"
+      },
+      {
+        "name": "生抽",
+        "amount": 10,
+        "unit": "克"
+      },
+      {
+        "name": "黄豆酱",
+        "amount": 8,
+        "unit": "克"
+      },
+      {
+        "name": "清水",
+        "amount": 750,
+        "unit": "毫升"
+      }
+    ],
+    "tip": "40分钟为备菜和开火估计，不包含4–8小时冷藏泡菇。本站用去骨鸡腿肉，来源实拍含带骨鸡块，火候与份量按本站步骤。",
+    "photo": "huang-men-ji.webp",
+    "photoSource": {
+      "title": "家常黄焖鸡",
+      "url": "https://m.xiachufang.com/recipe/100586945/",
+      "image": "https://i2.chuimg.com/1eb44b4289ba11e6a9a10242ac110002_1280w_960h.jpg",
+      "author": "tangtang瑭瑭",
+      "platform": "下厨房",
+      "checked": "2026-12-06",
+      "saves": "19.8 万",
+      "cooks": "3602",
+      "reason": "干香菇、鸡块与青椒分阶段处理，配有下锅与水位步骤图。"
+    },
+    "source": {
+      "title": "家常黄焖鸡",
+      "url": "https://m.xiachufang.com/recipe/100586945/",
+      "image": "https://i2.chuimg.com/1eb44b4289ba11e6a9a10242ac110002_1280w_960h.jpg",
+      "author": "tangtang瑭瑭",
+      "platform": "下厨房",
+      "checked": "2026-12-06",
+      "saves": "19.8 万",
+      "cooks": "3602",
+      "reason": "干香菇、鸡块与青椒分阶段处理，配有下锅与水位步骤图。"
+    },
+    "steps": [
+      "先用流动清水快速冲掉15 g干香菇的灰尘，放入干净有盖容器，加约500 ml冷水没过。放冰箱冷藏泡发，建议提前4–8小时安排；按包装与菇厚调整，泡软即用。",
+      "香菇捞出轻挤、去硬蒂，大朵切半；胡萝卜切约1.5 cm块、青椒切3 cm块，姜蒜切片。另用生肉刀板将去皮去骨鸡腿切3 cm块，用厨房纸吸去表面水分；处理后清洁手与刀板。",
+      "鸡块与5 g生抽、半份姜片拌匀，冷藏约10分钟。另把余下5 g生抽、8 g黄豆酱和约250 ml清水备好。泡菇水弃去，改用清水，避免把沉砂带进菜里。",
+      "锅内加10 g油，鸡块单层放入，中火煎到一面浅金再翻面。加入余姜与蒜片短炒出香，把8 g黄豆酱推入有油的位置炒约15秒再拌匀。",
+      "加入香菇、胡萝卜和余5 g生抽，倒约250 ml清水，水位接近鸡块一半至三分之二。煮沸后加盖转微沸焖，中途翻一次。开始检查较厚鸡块中心温度及胡萝卜软硬。",
+      "确认鸡与胡萝卜熟后再加入青椒，开盖翻煮到椒片略软、有香气。喜欢微辣用螺丝椒，怕辣用甜椒，份量不变。",
+      "锅里汁多时开盖短时收汁，留能裹住食材的一层薄汁。尝味后即出锅，配一大盘叶菜和适量米饭。此配方不含主食，米饭另按食量准备。"
+    ]
   }
 ]

@@ -91,6 +91,21 @@ const catalog = prepareCatalog(
   history,
   weeks,
 );
+const recommendationMeta = JSON.parse(
+  await readFile(resolve(root, "data/recommendations.json"), "utf8"),
+);
+const recommendations = recommendationMeta.map((meta) => {
+  const entry = catalog.find((e) => e.id === meta.id);
+  if (!entry || entry.cooked)
+    throw Error("Recommendations must be uncooked dishes: " + meta.id);
+  return { ...entry, recommendation: meta };
+});
+if (
+  catalog
+    .filter((e) => !e.cooked)
+    .some((e) => !recommendations.some((r) => r.id === e.id))
+)
+  throw Error("Uncooked dish missing recommendation");
 const latest = weeks.at(-1),
   esc = (s) =>
     String(s).replace(
@@ -105,7 +120,7 @@ const latest = weeks.at(-1),
         })[c],
     );
 const url = "https://cyk1337.github.io/recipe/";
-const assetVersion = "20261206-tutorial-1";
+const assetVersion = "20261206-recommend-1";
 const guideline =
   "https://wjw.fj.gov.cn/ztzl/jkjy/jkzgxd/202206/t20220615_5930367.htm";
 const ext = (url, text, cls = "") =>
@@ -117,7 +132,8 @@ const mark =
 const navigation = (prefix, current) =>
   `<nav class="primary-nav" aria-label="主导航">${[
     ["menu", "", "本周餐桌"],
-    ["collection", "collection/", "历史与菜谱"],
+    ["collection", "collection/", "做过的菜"],
+    ["recommendations", "recommendations/", "推荐菜谱"],
   ]
     .map(
       ([key, target, label]) =>
@@ -130,15 +146,17 @@ const shell = ({
   prefix = "./",
   path = "",
   content,
-  current = path.startsWith("collection/") ||
-  path.startsWith("recipes/") ||
-  path.startsWith("weeks/")
-    ? "collection"
-    : path.startsWith("insights/")
-      ? "insights"
-      : path.startsWith("shopping/")
-        ? "shopping"
-        : "menu",
+  current = path.startsWith("recommendations/")
+    ? "recommendations"
+    : path.startsWith("collection/") ||
+        path.startsWith("recipes/") ||
+        path.startsWith("weeks/")
+      ? "collection"
+      : path.startsWith("insights/")
+        ? "insights"
+        : path.startsWith("shopping/")
+          ? "shopping"
+          : "menu",
 }) =>
   `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f7f6ef"><meta name="description" content="${esc(description)}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${url + path}"><title>${esc(title)}</title><link rel="canonical" href="${url + path}"><link rel="icon" type="image/svg+xml" href="${prefix}icon.svg"><link rel="stylesheet" href="${prefix}style.css?v=${assetVersion}"><link rel="stylesheet" href="${prefix}catalog.css?v=${assetVersion}"><link rel="stylesheet" href="${prefix}navigation.css?v=${assetVersion}"><link rel="stylesheet" href="${prefix}sop.css?v=${assetVersion}"><link rel="stylesheet" href="${prefix}tutorial.css?v=${assetVersion}"><script src="${prefix}app.js?v=${assetVersion}" defer></script><script src="${prefix}tutorial.js?v=${assetVersion}" defer></script></head><body data-home="${path === "" && current === "menu"}"><a class="skip" href="#content">跳到内容</a><header class="site-header"><div class="mast wrap"><a class="brand" href="${prefix}">${mark}<span>周末上桌<small>THE WEEKEND TABLE</small></span></a>${navigation(prefix, current)}</div></header><main id="content" class="wrap">${content}</main><footer class="footer wrap"><a class="brand" href="${prefix}">${mark}<span>周末上桌<small>一餐一餐，好好吃饭。</small></span></a><div><span>更新于 ${pretty(latest.date)}</span></div></footer></body></html>`;
 const sectionHead = (en, title, aside = "") =>
@@ -263,12 +281,29 @@ await save(
 await save(
   "collection/index.html",
   shell({
-    title: "我的家常菜谱 · 周末上桌",
+    title: "做过的家常菜 · 周末上桌",
     description:
       "按菜品类别、食材、技法和菜系风味整理家常菜，查看做过的菜与本周计划。",
     prefix: "../",
     path: "collection/",
-    content: renderCatalog(catalog, weeks, { prefix: "../", standalone: true }),
+    content: renderCatalog(
+      catalog.filter((e) => e.cooked),
+      weeks,
+      { prefix: "../", standalone: true },
+    ),
+  }),
+);
+await save(
+  "recommendations/index.html",
+  shell({
+    title: "推荐菜谱 · 周末上桌",
+    description: "还没做过的菜谱，从泡菇和备料开始安排下一餐。",
+    prefix: "../",
+    path: "recommendations/",
+    content: renderCatalog(recommendations, weeks, {
+      prefix: "../",
+      recommended: true,
+    }),
   }),
 );
 for (const [path, anchor, label] of [
@@ -309,8 +344,12 @@ for (const r of recipes) {
       description: r.blurb,
       prefix,
       path,
+      current: catalog.find((e) => e.id === r.id).cooked
+        ? "collection"
+        : "recommendations",
       content: renderTutorial(r, sop, calculateNutrition([r], composition), {
         prefix,
+        cooked: catalog.find((e) => e.id === r.id).cooked,
       }),
     }),
   );
@@ -330,6 +369,7 @@ const paths = weeks
   .concat(
     recipes.map((r) => `recipes/${r.id}/`),
     "collection/",
+    "recommendations/",
     "insights/",
     "shopping/",
   );

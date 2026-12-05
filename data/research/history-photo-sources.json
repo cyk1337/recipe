@@ -56,16 +56,19 @@
     },
     {
       "dish": "stir-fried-carrot",
-      "url": "https://thecookstreat.com/garlic-butter-sauteed-carrots/",
-      "image": "https://i0.wp.com/thecookstreat.com/wp-content/uploads/2018/06/Garlic-butter-sauteed-carrots2.jpg?ssl=1",
-      "author": "The Cook’s Treat",
-      "platform": "The Cook’s Treat",
-      "title": "Garlic Butter Sautéed Carrots",
-      "checked": "2026-12-05",
+      "url": "https://m.xiachufang.com/recipe/107060272/",
+      "image": "https://i2.chuimg.com/63868972b5f2439e9b41a3477c756d6b_1280w_1280h.jpg",
+      "author": "zhy_123",
+      "platform": "下厨房",
+      "title": "清炒胡萝卜丝",
+      "checked": "2026-12-06",
       "label": "成品参考",
-      "local": "photos/garlic-carrots-editorial.webp",
-      "bytes": 92636,
-      "imageTreatment": "Preserve original image and any watermark; resize/encode as WebP. Editorial title is a separate HTML layer."
+      "local": "photos/history-stir-fried-carrot.webp",
+      "bytes": 37970,
+      "imageTreatment": "Preserve original image and any watermark; resize/encode as WebP. Editorial title is a separate HTML layer.",
+      "saves": "7504",
+      "cooks": "87",
+      "reason": "切丝粗细、蒜香快炒和锅中状态清楚；本站不采用预先盐腌出水与鸡汁叠加。"
     },
     {
       "dish": "dry-fried-spicy-pork",

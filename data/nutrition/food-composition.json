@@ -1084,6 +1084,37 @@
         "zinc": 0.87,
         "selenium": 0.5
       }
+    },
+    "11268": {
+      "ndb": "11268",
+      "description": "MUSHROOMS,SHIITAKE,DRIED",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 296.0,
+        "protein": 9.58,
+        "fat": 0.99,
+        "carbs": 75.37,
+        "fiber": 11.5,
+        "saturated": 0.225,
+        "vitamin_a": 0.0,
+        "vitamin_c": 3.5,
+        "vitamin_d": 3.9,
+        "vitamin_e": 0.0,
+        "vitamin_k": 0.0,
+        "b1": 0.3,
+        "b2": 1.27,
+        "b6": 0.965,
+        "folate": 163.0,
+        "b12": 0.0,
+        "calcium": 11.0,
+        "iron": 1.72,
+        "magnesium": 132.0,
+        "phosphorus": 294.0,
+        "potassium": 1534.0,
+        "sodium": 13.0,
+        "zinc": 7.66,
+        "selenium": 46.1
+      }
     }
   },
   "mapping": {
@@ -1245,6 +1276,10 @@
     "欧芹或小葱（可省）": {
       "ndb": "11297",
       "note": "若加入，按欧芹计算；不加可忽略。"
+    },
+    "干香菇": {
+      "ndb": "11268",
+      "note": "按干重计算，不用泡发后的吸水重量套干菇成分；未校正泡水弃液与烹调损失。"
     }
   },
   "unknown": {

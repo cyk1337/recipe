@@ -1,146 +1,161 @@
 {
-  "version": "1.0",
-  "kicker": "GARLIC CARROTS",
+  "version": "3.0",
+  "kicker": "GARLIC CARROT JULIENNE",
   "equipment": [
-    "24–26 cm 带盖平底锅",
-    "刀板",
-    "量勺"
+    "24–26 cm炒锅",
+    "刀板或带护手器的擦丝器",
+    "厨房秤"
   ],
-  "prepTime": 7,
-  "cookTime": 15,
-  "variant": "由蒜香煎胡萝卜思路整理的本站短条版。保留少量黄油提香，使用少水加盖先软化，蒜末最后加以减少焦苦。",
+  "prepTime": 9,
+  "cookTime": 6,
+  "variant": "按细丝快炒重新整理：胡萝卜约2 mm粗、4–5 cm长，蒜末爆香后下菜。主参考用盐腌出水后快炒；本站采用直接炒的路线，定量少盐，保留胡萝卜的清甜。",
   "preps": [
     {
       "name": "胡萝卜",
       "glyph": "carrot",
-      "cut": "长 4–5 cm、厚约 8 mm 的短条",
-      "why": "先削出平面再放稳，切同样粗细，避免细条焦、粗条硬。"
+      "cut": "先切约2 mm薄片，再叠片切约2 mm细丝",
+      "why": "先切出平面放稳；粗细接近才能同时炒软，擦丝器需用护手器。"
     },
     {
-      "name": "蒜",
+      "name": "蒜与葱",
       "glyph": "garlic",
-      "cut": "切 2–3 mm 蒜末",
-      "why": "分开留到最后一段，不与胡萝卜一起长时间煎。"
+      "cut": "蒜切2 mm末；葱切2 mm葱花",
+      "why": "蒜入锅短炒出香，葱留到最后；不把蒜煎到深褐色。"
     },
     {
-      "name": "油与黄油",
-      "glyph": "butter",
-      "cut": "油 8 g；黄油 5 g",
-      "why": "油用于前段煎焖，黄油用于最后蒜香。"
+      "name": "油、盐与水",
+      "glyph": "sauce",
+      "cut": "油8 g、盐0.8 g；清水15 ml备用",
+      "why": "水只在锅干而丝仍硬时少量加入，不焖成软烂。"
     }
   ],
   "steps": [
     {
-      "title": "切平面，再切均匀短条",
-      "time": "5–7 分钟",
+      "title": "切薄片，再切细丝",
+      "time": "6–8 分钟",
       "heat": "不开火",
       "before": "整根胡萝卜",
-      "after": "8 mm 短条",
-      "shape": "carrot-batons",
-      "detail": "去头尾，刷洗去皮。先纵切出平面，平面朝下，再切成约 8 mm 粗条，长度 4–5 cm。",
-      "check": "条粗相近，能平稳放在锅面。",
-      "fix": "别用圆滚的胡萝卜悬空切，先切平面保证稳定。"
+      "after": "约2 mm细丝",
+      "shape": "carrot-strips",
+      "detail": "胡萝卜刷洗、去头尾，削去老皮。先切一片形成平底，再斜切约2 mm薄片，少量叠齐切成细丝；蒜切末，葱切碎。",
+      "check": "细丝约2 mm粗、4–5 cm长，没有明显粗硬条。",
+      "fix": "过粗的挑出再切；使用擦丝器时用护手器，不徒手把小块推到刀口。",
+      "media": {
+        "file": "steps/carrot-julienne-cut.webp",
+        "alt": "原菜谱中切成均匀细丝的胡萝卜",
+        "caption": "看丝的细度与均匀程度。原图作者已做盐腌；本站直接快炒，不照搬盐腌步骤。",
+        "sourceUrl": "https://m.xiachufang.com/recipe/107060272/",
+        "sourceTitle": "胡萝卜细丝与快炒状态",
+        "width": 1000,
+        "height": 1000,
+        "imageUrl": "https://i2.chuimg.com/a0380b5689114726aec2511cd9826765_1280w_1280h.jpg"
+      }
     },
     {
-      "title": "铺开煎一面",
-      "time": "3–4 分钟",
-      "heat": "中火",
-      "before": "生短条",
-      "after": "表面微黄",
-      "shape": "carrot-pan",
-      "detail": "锅热放 8 g 油，胡萝卜单层铺开，煎到一面浅黄再翻动。",
-      "check": "浅金色斑点出现，没有焦黑。",
-      "fix": "锅太挤容易焖软不上色，可分批或换大锅。"
-    },
-    {
-      "title": "少水加盖软化",
-      "time": "5–7 分钟",
+      "title": "温油短炒蒜末",
+      "time": "15–30 秒",
       "heat": "中小火",
-      "before": "微黄短条",
-      "after": "内芯软化",
-      "shape": "covered-pan",
-      "detail": "沿锅边加 30 ml 清水，盖上盖子。中途检查一次水量，水将干且仍硬时补一小勺。",
-      "check": "叉子能插进最粗条中心，仍略有咬感。",
-      "fix": "时间不保证熟度，粗条要多焖；不要让锅完全干烧。"
+      "before": "蒜末 + 油",
+      "after": "蒜香刚起",
+      "shape": "aromatics-pan",
+      "detail": "锅内加8 g油，中小火放入约8 g蒜末，轻推炒出香气；蒜仍浅色时就准备下胡萝卜，余下4 g蒜末留到收尾。",
+      "check": "有蒜香，蒜末没有变深褐色，油不冒烟。",
+      "fix": "蒜变深色就离火降温；明显发黑的蒜挑出，避免整盘发苦。"
     },
     {
-      "title": "揭盖收水，最后炒蒜",
+      "title": "细丝入锅，翻散炒软",
       "time": "2–3 分钟",
-      "heat": "中火 → 小火",
-      "before": "软短条 + 蒜",
-      "after": "焦边蒜香",
-      "shape": "garlic-pan",
-      "detail": "揭盖蒸发余水，转小火，放 5 g 黄油和蒜末拌炒约 30–60 秒，再加盐和黑胡椒。",
-      "check": "蒜香出来，蒜末仍浅色；胡萝卜表面有光泽。",
-      "fix": "蒜焦得快就马上离火，余温足以继续释放香气。"
+      "heat": "中大火",
+      "before": "挺直生细丝",
+      "after": "柔韧鲜亮",
+      "shape": "carrot-pan",
+      "detail": "放入胡萝卜丝，用铲子从底部翻起并抖散，让丝均匀接触锅面。先不加盐，不压成一团。",
+      "check": "丝开始弯曲、颜色鲜亮，锅底没有一摊水。",
+      "fix": "锅干而丝还硬时沿锅边加入备用水，每次5–10 ml；不要一次大量倒水。",
+      "media": {
+        "file": "steps/carrot-julienne-pan.webp",
+        "alt": "胡萝卜细丝在锅中翻炒",
+        "caption": "看细丝入锅后的铺开状态；本站不照搬原方的半分钟时长，以软硬状态判断。",
+        "sourceUrl": "https://m.xiachufang.com/recipe/107060272/",
+        "sourceTitle": "胡萝卜细丝与快炒状态",
+        "width": 1000,
+        "height": 1000,
+        "imageUrl": "https://i2.chuimg.com/d2d11f99e15f419781f98c8aea5194a4_1280w_1280h.jpg"
+      }
     },
     {
-      "title": "翻匀出锅",
-      "time": "30 秒",
+      "title": "余蒜和盐最后调味",
+      "time": "1–2 分钟",
+      "heat": "中火",
+      "before": "略软细丝",
+      "after": "蒜香均匀",
+      "shape": "garlic-pan",
+      "detail": "加入剩余4 g蒜末和0.8 g盐，翻炒均匀。夹一根尝软硬：没有生硬芯、仍略有咬感即可。",
+      "check": "没有蒜的刺鼻生味，细丝轻软但不糊成团。",
+      "fix": "偏硬就少量补水继续短炒；盐已称好，不再叠加酱油和鸡汁。"
+    },
+    {
+      "title": "撒葱，立即装盘",
+      "time": "20–30 秒",
       "heat": "关火",
-      "before": "蒜香短条",
-      "after": "上桌成品",
+      "before": "蒜香细丝",
+      "after": "清甜轻脆",
       "shape": "plate",
-      "detail": "可撒少量欧芹或葱花，翻匀装盘。不额外加糖，尝胡萝卜本身的甜味。",
-      "check": "胡萝卜柔软但不碎，边缘浅金。",
-      "fix": "不要盖着放很久，蒸汽会让焦边回软。"
+      "detail": "撒5 g葱花拌匀装盘。喜欢更清爽可不放葱；不额外加糖，也不盖着久放。",
+      "check": "丝细而完整、表面有薄薄油光，盘底少汁。",
+      "fix": "若锅里还有明显水分，先中火翻炒散汽再出锅，避免装盘后泡软。"
     }
   ],
   "lanes": [
     {
       "name": "胡萝卜支路",
-      "input": "胡萝卜 350 g",
-      "prep": "4–5 cm × 8 mm 条",
-      "cook": "煎 → 少水焖 → 收水",
-      "join": "步骤 04 蒜香收尾"
+      "input": "胡萝卜350 g",
+      "prep": "2 mm薄片 → 细丝",
+      "cook": "翻散快炒 → 调味",
+      "join": "步骤05装盘"
     },
     {
       "name": "蒜香支路",
-      "input": "蒜 + 黄油",
-      "prep": "切末，分开放",
-      "cook": "最后小火加入",
-      "join": "步骤 05 出锅"
+      "input": "蒜12 g + 葱5 g",
+      "prep": "蒜末分8 g / 4 g",
+      "cook": "前段出香 + 后段补香",
+      "join": "步骤04–05加入"
     }
   ],
   "finish": [
-    "均匀短条，内芯柔软，外缘浅金。",
-    "蒜香不焦苦，盐味轻，清甜明显。"
+    "约2 mm细丝，轻软有一点脆。",
+    "蒜香清楚，没有黄油味、粗条或深褐焦边。"
   ],
   "troubles": [
-    "外焦内硬：切太粗且没加盖软化。",
-    "油腻：没称量油和黄油，或起锅前重复加油。"
+    "粗细不齐：粗丝有硬芯、细丝过软；先修正切配。",
+    "出水多：锅过满、提前盐腌或一次加水太多。"
   ],
   "storage": "熟食两小时内分装浅盒并冷藏至 4°C 或以下；环境高于 32°C 时缩短为一小时。冷藏 3–4 天内吃完，复热中心达到 74°C。",
   "references": [
     {
-      "title": "The Cook’s Treat：Garlic Butter Sautéed Carrots",
-      "url": "https://thecookstreat.com/garlic-butter-sauteed-carrots/",
-      "type": "技法参考"
+      "title": "清炒胡萝卜丝",
+      "url": "https://m.xiachufang.com/recipe/107060272/",
+      "type": "做法与步骤图"
     },
     {
-      "title": "Garlic Carrots：少水加盖路线",
-      "url": "https://www.tasteofhome.com/recipes/garlic-carrots/",
+      "title": "蒜香胡萝卜丝：直接炒路线",
+      "url": "https://m.meishichina.com/recipe/577667/",
       "type": "交叉参考"
     },
     {
-      "title": "FoodSafety.gov：熟度与复热温度",
-      "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-cooking-temperature",
-      "type": "食品安全"
-    },
-    {
-      "title": "FoodSafety.gov：剩菜冷藏与复热",
+      "title": "FoodSafety.gov：剩菜保存",
       "url": "https://www.foodsafety.gov/blog/leftovers-gift-keeps-giving",
-      "type": "保存参考"
+      "type": "食品安全"
     }
   ],
   "scaleMode": "linear",
   "scaleNote": "按人数换算食材；火候、尺寸与每批装锅量保持不变，人数增加时分批做。",
   "synthesis": {
-    "title": "胡萝卜先软化，蒜香留到后段",
+    "title": "细丝快炒，保留蒜香与清甜",
     "points": [
-      "The Cook’s Treat用短条煎出焦香。",
-      "Taste of Home用少水加盖，让胡萝卜更容易软化。",
-      "本站把两种处理拆成前后阶段：先软化再收水，蒜末后下，避免长煎焦苦。"
+      "原记录是炒胡萝卜丝，本站名称整理为“蒜香胡萝卜丝”。",
+      "参考一采用盐腌后短炒，参考二直接下锅；本站选择直接炒，避免预腌和后调味重复加盐。",
+      "切丝细度比固定时间更重要，先炒到柔韧再尝口感。"
     ]
   }
 }

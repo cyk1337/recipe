@@ -11,13 +11,13 @@
   },
   {
     "recipe": "pepper-pork",
-    "source": "https://m.xiachufang.com/recipe/100379142/",
-    "image": "https://i2.chuimg.com/81db76d6888511e6b87c0242ac110003_640w_640h.jpg",
-    "author": "奚姥姥",
+    "source": "https://m.xiachufang.com/recipe/105963808/",
+    "image": "https://i2.chuimg.com/43679896b6ea46e1b40d511be2ebf9ac_3649w_2816h.jpg",
+    "author": "nopayy",
     "platform": "下厨房",
     "retrieved": "2026-12-06",
-    "local": "photos/pepper-pork-closeup.webp",
-    "bytes": 68264
+    "local": "photos/pepper-pork-plated.webp",
+    "bytes": 165466
   },
   {
     "recipe": "garlic-lettuce",
@@ -81,13 +81,13 @@
   },
   {
     "recipe": "stir-fried-carrot",
-    "source": "https://thecookstreat.com/garlic-butter-sauteed-carrots/",
-    "image": "https://i0.wp.com/thecookstreat.com/wp-content/uploads/2018/06/Garlic-butter-sauteed-carrots2.jpg?ssl=1",
-    "author": "The Cook’s Treat",
-    "platform": "The Cook’s Treat",
-    "retrieved": "2026-12-05",
-    "local": "photos/garlic-carrots-editorial.webp",
-    "bytes": 92636
+    "source": "https://m.xiachufang.com/recipe/107060272/",
+    "image": "https://i2.chuimg.com/63868972b5f2439e9b41a3477c756d6b_1280w_1280h.jpg",
+    "author": "zhy_123",
+    "platform": "下厨房",
+    "retrieved": "2026-12-06",
+    "local": "photos/history-stir-fried-carrot.webp",
+    "bytes": 37970
   },
   {
     "recipe": "dry-fried-spicy-pork",
@@ -118,5 +118,15 @@
     "retrieved": "2026-12-06",
     "local": "photos/egg-fried-rice.webp",
     "bytes": 59580
+  },
+  {
+    "recipe": "huang-men-ji",
+    "source": "https://m.xiachufang.com/recipe/100586945/",
+    "image": "https://i2.chuimg.com/1eb44b4289ba11e6a9a10242ac110002_1280w_960h.jpg",
+    "author": "tangtang瑭瑭",
+    "platform": "下厨房",
+    "retrieved": "2026-12-06",
+    "local": "photos/huang-men-ji.webp",
+    "bytes": 162292
   }
 ]

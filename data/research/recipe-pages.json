@@ -89,12 +89,15 @@
     },
     {
       "recipe": "stir-fried-carrot",
-      "platform": "The Cook’s Treat",
-      "author": "The Cook’s Treat",
-      "title": "Garlic Butter Sautéed Carrots",
-      "url": "https://thecookstreat.com/garlic-butter-sauteed-carrots/",
-      "image": "https://i0.wp.com/thecookstreat.com/wp-content/uploads/2018/06/Garlic-butter-sauteed-carrots2.jpg?ssl=1",
-      "checked": "2026-12-06"
+      "title": "清炒胡萝卜丝",
+      "url": "https://m.xiachufang.com/recipe/107060272/",
+      "image": "https://i2.chuimg.com/63868972b5f2439e9b41a3477c756d6b_1280w_1280h.jpg",
+      "author": "zhy_123",
+      "platform": "下厨房",
+      "checked": "2026-12-06",
+      "saves": "7504",
+      "cooks": "87",
+      "reason": "切丝粗细、蒜香快炒和锅中状态清楚；本站不采用预先盐腌出水与鸡汁叠加。"
     },
     {
       "recipe": "dry-fried-spicy-pork",
@@ -123,6 +126,18 @@
       "url": "https://m.xiachufang.com/recipe/105971404/",
       "image": "https://i2.chuimg.com/23c96d15f4ec4d0bab93aa4bcdadbd56_797w_522h.jpg",
       "checked": "2026-12-06"
+    },
+    {
+      "recipe": "huang-men-ji",
+      "title": "家常黄焖鸡",
+      "url": "https://m.xiachufang.com/recipe/100586945/",
+      "image": "https://i2.chuimg.com/1eb44b4289ba11e6a9a10242ac110002_1280w_960h.jpg",
+      "author": "tangtang瑭瑭",
+      "platform": "下厨房",
+      "checked": "2026-12-06",
+      "saves": "19.8 万",
+      "cooks": "3602",
+      "reason": "干香菇、鸡块与青椒分阶段处理，配有下锅与水位步骤图。"
     }
   ]
 }
