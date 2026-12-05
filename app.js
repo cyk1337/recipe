@@ -56,7 +56,7 @@
         el.dataset.unit;
     });
     all("[data-scale-note]").forEach((el) => {
-      el.textContent = `按 ${people} 人计算；上方分析固定为两人配方。`;
+      el.textContent = `按 ${people} 人计算；搭配分析使用两人配方。`;
     });
   }
   all("[data-scale]").forEach((el) =>
@@ -117,9 +117,12 @@
     el.addEventListener("click", () => window.print()),
   );
   all("[data-catalog-root]").forEach((root) => {
-    const { entries, axes } = JSON.parse(
+    const { entries, axes, choices, pageSize } = JSON.parse(
       root.querySelector("[data-catalog-data]").textContent,
     );
+    const $ = (selector) => root.querySelector(selector);
+    const $$ = (selector) => [...root.querySelectorAll(selector)];
+    const filterKeys = ["foods", "style", "method", "status"];
     const state = {
       kind: "",
       foods: "",
@@ -127,140 +130,388 @@
       method: "",
       status: "",
       query: "",
+      view: "browse",
+      axis: "kind",
+      page: 1,
     };
-    const cards = [...root.querySelectorAll("[data-catalog-card]")];
-    const result = root.querySelector("[data-catalog-result]");
-    const axisControl = root.querySelector("[data-catalog-axis]");
-    const distribution = root.querySelector("[data-catalog-distribution]");
-    const matches = (e) => {
-      if (state.kind && e.kind !== state.kind) return false;
-      if (state.foods && !e.foods.includes(state.foods)) return false;
-      if (state.style && e.style !== state.style) return false;
-      if (state.method && e.method !== state.method) return false;
-      if (state.status === "做过" && !e.cooked) return false;
-      if (state.status === "本周计划" && !e.planned) return false;
-      const haystack = [
-        e.title,
-        ...e.ingredients,
-        ...e.foods,
-        e.style,
-        e.method,
-        e.taste,
+    const cards = $$("[data-catalog-card]");
+    const dialog = $("[data-filter-dialog]");
+    const opener = $("[data-filter-open]");
+    let draft = {};
+    function readURL() {
+      const params = new URL(location.href).searchParams;
+      state.kind = axes.kind.labels.includes(params.get("kind"))
+        ? params.get("kind")
+        : "";
+      for (const key of filterKeys)
+        state[key] = choices[key].values.includes(params.get(key))
+          ? params.get(key)
+          : "";
+      state.query = params.get("q") || "";
+      state.view = params.get("view") === "stats" ? "stats" : "browse";
+      state.axis = Object.hasOwn(axes, params.get("axis"))
+        ? params.get("axis")
+        : "kind";
+      state.page = Math.max(1, parseInt(params.get("page"), 10) || 1);
+      $("[data-catalog-search]").value = state.query;
+    }
+    function saveURL() {
+      const url = new URL(location.href);
+      for (const key of ["kind", ...filterKeys])
+        state[key]
+          ? url.searchParams.set(key, state[key])
+          : url.searchParams.delete(key);
+      state.query
+        ? url.searchParams.set("q", state.query)
+        : url.searchParams.delete("q");
+      state.view === "stats"
+        ? url.searchParams.set("view", "stats")
+        : url.searchParams.delete("view");
+      state.axis !== "kind"
+        ? url.searchParams.set("axis", state.axis)
+        : url.searchParams.delete("axis");
+      state.page > 1
+        ? url.searchParams.set("page", state.page)
+        : url.searchParams.delete("page");
+      history.replaceState(null, "", url);
+    }
+    function matches(entry, filters = state) {
+      if (filters.kind && entry.kind !== filters.kind) return false;
+      if (filters.foods && !entry.foods.includes(filters.foods)) return false;
+      if (filters.style && entry.style !== filters.style) return false;
+      if (filters.method && entry.method !== filters.method) return false;
+      if (filters.status === "做过" && !entry.cooked) return false;
+      if (filters.status === "本周计划" && !entry.planned) return false;
+      const text = [
+        entry.title,
+        ...entry.ingredients,
+        ...entry.foods,
+        entry.style,
+        entry.method,
+        entry.taste,
       ]
         .join(" ")
         .toLocaleLowerCase();
-      return state.query
+      return filters.query
         .trim()
         .toLocaleLowerCase()
         .split(/\s+/)
-        .every((part) => haystack.includes(part));
-    };
-    function drawDistribution(visible) {
-      const axis = axisControl.value,
-        def = axes[axis],
-        total = visible.length;
-      distribution.replaceChildren();
-      if (!total) {
-        const empty = document.createElement("p");
-        empty.className = "distribution-no-data";
-        empty.textContent = "当前筛选暂无菜谱";
-        distribution.append(empty);
-      } else {
-        for (const label of def.labels) {
-          const count = visible.filter((e) =>
-            axis === "foods" ? e.foods.includes(label) : e[axis] === label,
-          ).length;
-          const row = document.createElement("div");
-          row.className = "distribution-row";
-          const name = document.createElement("span");
-          name.textContent = label;
-          const meter = document.createElement("span");
-          meter.className = "catalog-meter";
-          meter.setAttribute("role", "img");
-          meter.setAttribute(
-            "aria-label",
-            `${label}：${count} 道，共 ${total} 道`,
-          );
-          for (let i = 0; i < total; i++) {
-            const cell = document.createElement("i");
-            cell.className = i < count ? "filled" : "";
-            cell.setAttribute("aria-hidden", "true");
-            meter.append(cell);
-          }
-          const value = document.createElement("b");
-          value.textContent = String(count);
-          const denominator = document.createElement("small");
-          denominator.textContent = ` / ${total}`;
-          value.append(denominator);
-          row.append(name, meter, value);
-          distribution.append(row);
-        }
-      }
-      root.querySelector("[data-distribution-unit]").textContent = def.unit;
-      root.querySelector("[data-distribution-caption]").textContent = def.note;
+        .every((term) => text.includes(term));
     }
-    function update() {
-      const visible = entries.filter(matches),
-        ids = new Set(visible.map((e) => e.id));
+    function drawDistribution(filtered) {
+      const def = axes[state.axis],
+        total = filtered.length;
+      const region = $("[data-catalog-distribution]");
+      region.replaceChildren();
+      $("[data-distribution-title]").textContent = def.title;
+      $("[data-distribution-unit]").textContent = def.unit;
+      $("[data-distribution-caption]").textContent = def.note;
+      $("[data-stats-scope]").textContent = `当前统计 ${total} 道菜谱`;
+      $$("[data-catalog-axis]").forEach((button) =>
+        button.setAttribute(
+          "aria-pressed",
+          String(button.dataset.catalogAxis === state.axis),
+        ),
+      );
+      if (!total) {
+        const p = document.createElement("p");
+        p.className = "distribution-no-data";
+        p.textContent = "当前筛选暂无菜谱";
+        region.append(p);
+        return;
+      }
+      for (const label of def.labels) {
+        const count = filtered.filter((e) =>
+          state.axis === "foods"
+            ? e.foods.includes(label)
+            : e[state.axis] === label,
+        ).length;
+        const row = document.createElement("div");
+        row.className = "distribution-row";
+        const name = document.createElement("span");
+        name.textContent = label;
+        const meter = document.createElement("span");
+        meter.className = "catalog-meter";
+        meter.setAttribute("role", "img");
+        meter.setAttribute(
+          "aria-label",
+          `${label}：${count} 道，共 ${total} 道`,
+        );
+        for (let i = 0; i < total; i++) {
+          const mark = document.createElement("i");
+          mark.className = i < count ? "filled" : "";
+          mark.setAttribute("aria-hidden", "true");
+          meter.append(mark);
+        }
+        const value = document.createElement("b");
+        value.textContent = String(count);
+        const denominator = document.createElement("small");
+        denominator.textContent = ` / ${total}`;
+        value.append(denominator);
+        row.append(name, meter, value);
+        region.append(row);
+      }
+    }
+    function drawActiveFilters() {
+      const region = $("[data-active-filters]");
+      region.replaceChildren();
+      const selected = filterKeys.filter((key) => state[key]);
+      for (const key of selected) {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "active-filter-chip";
+        button.textContent = state[key] + " ×";
+        button.setAttribute(
+          "aria-label",
+          `移除${choices[key].label}筛选：${state[key]}`,
+        );
+        button.addEventListener("click", () => {
+          state[key] = "";
+          state.page = 1;
+          update();
+        });
+        region.append(button);
+      }
+      if (selected.length) {
+        const reset = document.createElement("button");
+        reset.type = "button";
+        reset.className = "text-button";
+        reset.textContent = "清除";
+        reset.addEventListener("click", () => {
+          filterKeys.forEach((key) => (state[key] = ""));
+          state.page = 1;
+          update();
+        });
+        region.append(reset);
+      }
+      region.hidden = !selected.length;
+      const count = $("[data-filter-count]");
+      count.textContent = String(selected.length);
+      count.hidden = !selected.length;
+    }
+    function turnPage(page) {
+      state.page = page;
+      update();
+      $("[data-catalog-result]").scrollIntoView({
+        block: "start",
+        behavior: "auto",
+      });
+      const current = $('[data-catalog-pages] [aria-current="page"]');
+      if (current) current.focus({ preventScroll: true });
+    }
+    function update(persist = true) {
+      const filtered = entries.filter((e) => matches(e)),
+        pages = Math.max(1, Math.ceil(filtered.length / pageSize));
+      state.page = Math.min(state.page, pages);
+      const from = (state.page - 1) * pageSize,
+        slice = filtered.slice(from, from + pageSize),
+        ids = new Set(slice.map((e) => e.id));
       cards.forEach((card) => {
         card.hidden = !ids.has(card.dataset.catalogCard);
       });
-      root.querySelectorAll("[data-catalog-group]").forEach((group) => {
-        const count = visible.filter(
-          (e) => e.kind === group.dataset.catalogGroup,
-        ).length;
-        group.hidden = count === 0;
-        group.querySelector("[data-group-count]").textContent = `${count} 道`;
+      $("[data-catalog-result]").textContent = `${filtered.length} 道菜谱`;
+      $("[data-catalog-page-context]").textContent = filtered.length
+        ? `${from + 1}–${Math.min(from + pageSize, filtered.length)} / ${filtered.length}`
+        : "";
+      $("[data-catalog-empty]").hidden = filtered.length > 0;
+      $("[data-catalog-pagination]").hidden = pages < 2;
+      $("[data-catalog-prev]").disabled = state.page <= 1;
+      $("[data-catalog-next]").disabled = state.page >= pages;
+      const pageButtons = $("[data-catalog-pages]");
+      pageButtons.replaceChildren();
+      for (let page = 1; page <= pages; page++) {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = String(page);
+        button.setAttribute("aria-label", `第 ${page} 页`);
+        if (page === state.page) button.setAttribute("aria-current", "page");
+        button.addEventListener("click", () => turnPage(page));
+        pageButtons.append(button);
+      }
+      $$("[data-catalog-kind]").forEach((button) =>
+        button.setAttribute(
+          "aria-pressed",
+          String(button.dataset.catalogKind === state.kind),
+        ),
+      );
+      $$("[data-catalog-view]").forEach((button) => {
+        const active = button.dataset.catalogView === state.view;
+        button.setAttribute("aria-selected", String(active));
+        button.tabIndex = active ? 0 : -1;
       });
-      root
-        .querySelectorAll("[data-catalog-kind]")
-        .forEach((button) =>
-          button.setAttribute(
-            "aria-pressed",
-            String(button.dataset.catalogKind === state.kind),
-          ),
-        );
-      result.textContent =
-        visible.length === entries.length
-          ? `共 ${visible.length} 道菜 · 按类别整理`
-          : `找到 ${visible.length} / ${entries.length} 道菜`;
-      root.querySelector("[data-catalog-empty]").hidden = visible.length > 0;
-      const filterCount = ["foods", "style", "method", "status"].filter(
-        (key) => state[key],
-      ).length;
-      const filterLabel = root.querySelector("[data-filter-count]");
-      if (filterLabel)
-        filterLabel.textContent = filterCount ? `已选 ${filterCount} 项` : "";
-      drawDistribution(visible);
+      $$("[data-catalog-panel]").forEach((panel) => {
+        panel.hidden = panel.dataset.catalogPanel !== state.view;
+      });
+      drawActiveFilters();
+      drawDistribution(filtered);
+      if (persist) saveURL();
     }
-    root.querySelectorAll("[data-catalog-kind]").forEach((button) =>
+    function updateDraft() {
+      $$("[data-filter-option]").forEach((button) =>
+        button.setAttribute(
+          "aria-pressed",
+          String(
+            button.dataset.filterValue === draft[button.dataset.filterOption],
+          ),
+        ),
+      );
+      const count = entries.filter((e) =>
+        matches(e, { ...state, ...draft }),
+      ).length;
+      $("[data-filter-apply]").textContent = `查看 ${count} 道菜`;
+    }
+    function closeDialog() {
+      dialog.close();
+    }
+    opener.addEventListener("click", () => {
+      draft = Object.fromEntries(filterKeys.map((key) => [key, state[key]]));
+      updateDraft();
+      dialog.showModal();
+      document.body.classList.add("modal-open");
+    });
+    $("[data-filter-close]").addEventListener("click", closeDialog);
+    dialog.addEventListener("close", () => {
+      document.body.classList.remove("modal-open");
+      opener.focus({ preventScroll: true });
+    });
+    dialog.addEventListener("click", (event) => {
+      const bounds = dialog.getBoundingClientRect();
+      if (
+        event.target === dialog &&
+        (event.clientX < bounds.left ||
+          event.clientX > bounds.right ||
+          event.clientY < bounds.top ||
+          event.clientY > bounds.bottom)
+      )
+        closeDialog();
+    });
+    $$("[data-filter-option]").forEach((button) =>
+      button.addEventListener("click", () => {
+        draft[button.dataset.filterOption] = button.dataset.filterValue;
+        updateDraft();
+      }),
+    );
+    $("[data-filter-clear]").addEventListener("click", () => {
+      filterKeys.forEach((key) => (draft[key] = ""));
+      updateDraft();
+    });
+    $("[data-filter-apply]").addEventListener("click", () => {
+      Object.assign(state, draft);
+      state.page = 1;
+      update();
+      closeDialog();
+    });
+    $$("[data-catalog-kind]").forEach((button) =>
       button.addEventListener("click", () => {
         state.kind = button.dataset.catalogKind;
+        state.page = 1;
         update();
       }),
     );
-    root.querySelectorAll("[data-catalog-filter]").forEach((select) =>
-      select.addEventListener("change", () => {
-        state[select.dataset.catalogFilter] = select.value;
-        update();
-      }),
-    );
-    root
-      .querySelector("[data-catalog-search]")
-      .addEventListener("input", (event) => {
-        state.query = event.target.value;
+    $("[data-catalog-search]").addEventListener("input", (event) => {
+      state.query = event.target.value;
+      state.page = 1;
+      update();
+    });
+    const tabs = $$("[data-catalog-view]");
+    tabs.forEach((tab, index) => {
+      tab.addEventListener("click", () => {
+        state.view = tab.dataset.catalogView;
         update();
       });
-    axisControl.addEventListener("change", update);
-    root.querySelectorAll("[data-catalog-reset]").forEach((button) =>
+      tab.addEventListener("keydown", (event) => {
+        let next;
+        if (event.key === "ArrowRight") next = (index + 1) % tabs.length;
+        else if (event.key === "ArrowLeft")
+          next = (index + tabs.length - 1) % tabs.length;
+        else if (event.key === "Home") next = 0;
+        else if (event.key === "End") next = tabs.length - 1;
+        else return;
+        event.preventDefault();
+        tabs[next].click();
+        tabs[next].focus();
+      });
+    });
+    $$("[data-catalog-axis]").forEach((button) =>
       button.addEventListener("click", () => {
-        Object.keys(state).forEach((k) => (state[k] = ""));
-        root
-          .querySelectorAll("[data-catalog-filter]")
-          .forEach((select) => (select.value = ""));
-        root.querySelector("[data-catalog-search]").value = "";
+        state.axis = button.dataset.catalogAxis;
         update();
       }),
     );
+    $("[data-catalog-prev]").addEventListener("click", () =>
+      turnPage(state.page - 1),
+    );
+    $("[data-catalog-next]").addEventListener("click", () =>
+      turnPage(state.page + 1),
+    );
+    $$("[data-catalog-reset]").forEach((button) =>
+      button.addEventListener("click", () => {
+        ["kind", ...filterKeys, "query"].forEach((key) => (state[key] = ""));
+        state.page = 1;
+        $("[data-catalog-search]").value = "";
+        update();
+      }),
+    );
+    window.addEventListener("popstate", () => {
+      readURL();
+      update(false);
+    });
+    readURL();
+    update(false);
   });
+  all("[data-page-tabs]").forEach((root) => {
+    const tabs = [...root.querySelectorAll("[data-page-tab]")],
+      panels = [...root.querySelectorAll("[data-page-panel]")];
+    function activate(key, persist = true) {
+      tabs.forEach((tab) => {
+        const active = tab.dataset.pageTab === key;
+        tab.setAttribute("aria-selected", String(active));
+        tab.tabIndex = active ? 0 : -1;
+      });
+      panels.forEach(
+        (panel) => (panel.hidden = panel.dataset.pagePanel !== key),
+      );
+      if (persist) {
+        const url = new URL(location.href);
+        url.searchParams.set("tab", key);
+        history.replaceState(null, "", url);
+      }
+    }
+    tabs.forEach((tab, index) => {
+      tab.addEventListener("click", () => activate(tab.dataset.pageTab));
+      tab.addEventListener("keydown", (event) => {
+        let next;
+        if (event.key === "ArrowRight") next = (index + 1) % tabs.length;
+        else if (event.key === "ArrowLeft")
+          next = (index + tabs.length - 1) % tabs.length;
+        else if (event.key === "Home") next = 0;
+        else if (event.key === "End") next = tabs.length - 1;
+        else return;
+        event.preventDefault();
+        tabs[next].click();
+        tabs[next].focus();
+      });
+    });
+    const initial = new URL(location.href).searchParams.get("tab");
+    activate(
+      tabs.some((tab) => tab.dataset.pageTab === initial)
+        ? initial
+        : tabs[0].dataset.pageTab,
+      false,
+    );
+  });
+  if (document.body.dataset.home === "true") {
+    const aliases = {
+      "#balance": "insights/",
+      "#compare": "insights/?tab=compare",
+      "#shopping": "shopping/",
+      "#archive": "collection/",
+      "#undated-history": "collection/",
+    };
+    const redirect = () => {
+      if (aliases[location.hash]) location.replace(aliases[location.hash]);
+    };
+    window.addEventListener("hashchange", redirect);
+    redirect();
+  }
 })();
