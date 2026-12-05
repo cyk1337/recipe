@@ -35,9 +35,18 @@ for (const entry of history) {
     historyIds.has(entry.id) ||
     typeof entry.title !== "string" ||
     !entry.title.trim() ||
-    entry.cookedOn !== null
+    entry.cookedOn !== null ||
+    !/^[a-z-]+\.webp$/.test(entry.photo) ||
+    !entry.photoSource?.author ||
+    !entry.photoSource?.title ||
+    !["素菜", "荤菜", "汤羹"].includes(entry.category) ||
+    !Number.isInteger(entry.photoWidth) ||
+    !Number.isInteger(entry.photoHeight)
   )
     throw Error("Invalid undated history entry " + entry.id);
+  for (const url of [entry.photoSource.url, entry.photoSource.image])
+    if (new URL(url).protocol !== "https:")
+      throw Error("Require HTTPS photo source");
   historyIds.add(entry.id);
 }
 const ids = new Set();
@@ -185,10 +194,11 @@ const archive = () =>
       .reverse()
       .map(
         (w) =>
-          `<a class="archive-card" href="weeks/${w.date}/"><div class="archive-sketch"><img src="art/king-oyster.svg" alt="干煸杏鲍菇手绘" width="640" height="440" loading="lazy"></div><div><p class="eyebrow">上上周 · 已做过 <time>${pretty(w.date)}</time></p><h3>${w.recordedDishes.join(" + ")}</h3><p>一荤一素，都是下饭口味。下次补一盘叶菜，让颜色与食物种类更丰富。</p></div><span class="archive-arrow" aria-hidden="true">↗</span></a>`,
+          `<a class="archive-card" href="weeks/${w.date}/"><div class="archive-sketch archive-photo-pair">${w.recipes.map((r) => `<img src="photos/${r.photo || r.id + ".webp"}" alt="${esc(r.title)}参考配图" width="640" height="520" loading="lazy" decoding="async">`).join("")}</div><div><p class="eyebrow">上上周 · 已做过 <time>${pretty(w.date)}</time></p><h3>${w.recordedDishes.join(" + ")}</h3><p>一荤一素，都是下饭口味。下次补一盘叶菜，让颜色与食物种类更丰富。</p></div><span class="archive-arrow" aria-hidden="true">↗</span></a>`,
       )
       .join("") || "<p>确认做过的菜单会留在这里。</p>"
-  }<p class="section-caption">2026.11.28 暂无记录，不补写菜单。历史页里的配方是下次复做参考，不代表当时的实际用量。</p>${history.length ? `<section class="undated-history" id="undated-history" aria-labelledby="undated-title"><div class="history-heading"><h3 id="undated-title">还做过这些</h3><span>${history.length} 道独立记录</span></div><p class="history-description">有些日子记不清，做过的菜先留下。以下每道菜单独记录，日期未记，也不按同一餐归组。</p><ul class="history-dishes">${history.map((entry) => `<li data-history-id="${esc(entry.id)}"><span class="history-check" aria-hidden="true">✓</span><div><h4>${esc(entry.title)}</h4><p>已做过 · 日期未记录</p></div></li>`).join("")}</ul></section>` : ""}</section>`;
+  }<p class="section-caption">2026.11.28 暂无记录。配图为外部实物参考，点击上方菜单可查看图片来源与复做食谱。</p>${history.length ? `<section class="undated-history" id="undated-history" aria-labelledby="undated-title"><div class="history-heading"><h3 id="undated-title">还做过这些</h3><span>${history.length} 道独立记录</span></div><p class="history-description">做过的味道，一道道留下。日期未记录，各菜独立留档。</p><ul class="history-dishes">${history.map((entry) => `<li data-history-id="${esc(entry.id)}"><article class="history-dish"><a class="history-photo" href="${esc(entry.photoSource.url)}" target="_blank" rel="noopener noreferrer" aria-label="查看${esc(entry.title)}参考图片来源：${esc(entry.photoSource.author)}"><img src="photos/${esc(entry.photo)}" alt="${esc(entry.photoSource.title)}实物参考，来自${esc(entry.photoSource.platform)} ${esc(entry.photoSource.author)}" width="${entry.photoWidth}" height="${entry.photoHeight}" loading="lazy" decoding="async"><span class="history-image-label">${esc(entry.photoSource.label)}</span></a><div class="history-dish-body"><div class="history-dish-meta"><span class="history-category">${esc(entry.category)}</span><span>已做过 · 日期未记录</span></div><h4>${esc(entry.title)}</h4><div class="history-dish-source"><span>${esc(entry.photoSource.platform)} · ${esc(entry.photoSource.author)}</span>${ext(entry.photoSource.url, "图片出处")}</div></div></article></li>`).join("")}</ul><p class="section-caption">照片为对应菜品的参考图，非自家当次成品照；松发肉骨茶使用松发官网单品图，辣椒炒鸡使用青花椒版示意。配图不代表当时的具体配方或用量。</p></section>` : ""}</section>`;
+
 const hero = `<section class="hero"><div class="hero-copy"><p class="kicker"><span class="live-dot"></span>本周计划 <span class="kicker-line"></span><time datetime="${latest.date}">${pretty(latest.date)}</time></p><h1>有肉香，<br>也有一大盘<span>绿。</span></h1><p>${latest.intro}</p><div class="hero-actions"><a class="button" href="#menu">看看本周菜单 <span aria-hidden="true">↘</span></a><a class="quiet-link" href="#balance">为什么这样搭 <span aria-hidden="true">→</span></a></div><div class="hero-facts"><span><b>03</b> 道家常菜</span><span><b>02</b> 人共享</span><span><b>35–40</b> 分钟左右</span></div></div><figure class="hero-art"><img src="art/table.svg" width="640" height="490" alt="原创手绘：小盘滑蛋牛肉、小盘辣椒炒肉、大盘生菜和一碗杂粮饭"><figcaption><span>本周餐桌手记 / 01</span><span>少一点油，多一点绿。</span></figcaption></figure></section><div class="editor-note"><span class="note-mark" aria-hidden="true">✳</span><p><strong>这周的搭配主张</strong> 双荤做小份，蔬菜占大头；吃得满足，也给下一餐留些变化。</p><a href="#shopping">把食材带回家 <span aria-hidden="true">→</span></a></div>`;
 await rm(out, { recursive: true, force: true });
 await mkdir(out, { recursive: true });

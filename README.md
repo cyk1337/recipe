@@ -38,3 +38,5 @@ node scripts/deploy.mjs 2026-12-05
 修改菜谱或新一期菜单时，需同步更新对应配方分析、页面文案及验证断言，再构建并直接发布。旧版自动配菜库 `scripts/pantry.mjs` 和旧插图 `scripts/art.mjs` 保留作素材，当前构建不调用。
 
 本周生菜使用用户指定的[多咪厨房小红书视频](https://xhslink.cn/o/2bjlnMO40a)：蒜末与黄豆酱炒香后下生菜。原视频未标克数，本站仍单独提供两人建议用量。辣椒炒肉配图来自[大众点评 Samantha 的费大厨门店实拍](https://m.dianping.com/discovery/616998123)，图片来源与家常配方参考分别署名。
+
+历史菜区的六道未注明日期菜品均配有可追溯的实物参考图，松发肉骨茶使用品牌官网单品图。原作者、原图 URL 与本地文件对应记录见 `data/research/history-photo-sources.json`。这些图片不代表自家当次成品，不据此推断历史用量。
