@@ -1951,3 +1951,47 @@ body[data-home="true"] #shopping {
   clip-path: polygon(0 50%, 100% 0, 100% 100%);
   background: #9cab95;
 }
+.cut-beef-roll i {
+  width: 33px;
+  height: 28px;
+  border-radius: 45% 40% 35% 35%;
+  background: repeating-linear-gradient(
+    110deg,
+    #cb9883 0 5px,
+    #ede0c7 5px 9px,
+    #c7937d 9px 14px
+  );
+  border: 1px solid #986d5c;
+}
+.cut-beef-roll i::after {
+  content: "";
+  position: absolute;
+  inset: 6px 8px;
+  border: 1px solid #a57c65;
+  border-radius: 50%;
+  background: #e3c6ae;
+}
+.cut-cilantro i {
+  width: 29px;
+  height: 29px;
+  background: #9bbd82;
+  border: 1px solid #5d814b;
+  border-radius: 25% 48% 29% 50%;
+  box-shadow: 8px 10px 0 -5px #8eae72;
+}
+.cut-cilantro i::after {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 32px;
+  background: #6b8b50;
+  left: 13px;
+  top: 18px;
+  transform: rotate(-7deg);
+}
+.form-whole .cut-cilantro i:first-child {
+  width: 72px;
+  height: 45px;
+  background: repeating-linear-gradient(75deg, #9fbb80 0 9px, #adc790 9px 15px);
+  border-radius: 32% 45% 30% 45%;
+}
