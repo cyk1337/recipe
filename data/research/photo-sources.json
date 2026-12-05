@@ -168,5 +168,15 @@
     "retrieved": "2026-12-06",
     "local": "photos/steamed-sea-bass.webp",
     "bytes": 98766
+  },
+  {
+    "recipe": "cilantro-beef-rolls",
+    "source": "https://m.xiachufang.com/recipe/107394979/",
+    "image": "https://i2.chuimg.com/d0f10a005bdc4b1a93d23639ff7bb37e_1280w_1280h.jpg",
+    "author": "小小吃货的厨艺进阶",
+    "platform": "下厨房",
+    "retrieved": "2026-12-06",
+    "local": "photos/cilantro-beef-rolls.webp",
+    "bytes": 128470
   }
 ]

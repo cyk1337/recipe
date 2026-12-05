@@ -3,6 +3,18 @@
   "scope": "External reference photos for confirmed cooked dishes; not personal meal photos, no dates or ingredients inferred.",
   "photos": [
     {
+      "dish": "cilantro-beef-rolls",
+      "platform": "下厨房",
+      "author": "小小吃货的厨艺进阶",
+      "title": "香菜肥牛卷：同名菜谱成品参考",
+      "url": "https://m.xiachufang.com/recipe/107394979/",
+      "image": "https://i2.chuimg.com/d0f10a005bdc4b1a93d23639ff7bb37e_1280w_1280h.jpg",
+      "checked": "2026-12-06",
+      "local": "photos/cilantro-beef-rolls.webp",
+      "bytes": 128470,
+      "imageTreatment": "Original image retained; resized and encoded as WebP. Same-name reference, not user meal photo or inaccessible XHS image."
+    },
+    {
       "dish": "di-san-xian",
       "url": "https://m.xiachufang.com/recipe/106047349/",
       "image": "https://i2.chuimg.com/e85ff1e674834149b971c751a60cf75b_1000w_667h.jpg",

@@ -7,6 +7,7 @@ export const esc = (value) =>
       ],
   );
 const captions = {
+  "cilantro-beef-rolls": "肥牛薄片 · 香菜清香",
   "steamed-sea-bass": "葱姜清蒸 · 鱼鲜上桌",
   "broccoli-shrimp": "花球脆绿 · 虾仁鲜甜",
   "homestyle-tofu": "豆腐煎香 · 薄汁入味",

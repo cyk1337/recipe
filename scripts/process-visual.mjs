@@ -1,6 +1,13 @@
 import { esc } from "./presentation.mjs";
 // Each pair describes a real change of form or cooking state, independent of artwork files.
 const routes = {
+  "cilantro-beef-rolls": [
+    ["cilantro:whole", "cilantro:pieces"],
+    ["garlic:pieces", "sauce:bowl"],
+    ["beef-roll:pieces", "beef-roll:pot"],
+    ["beef-roll:drain", "cilantro:bowl"],
+    ["beef-roll:bowl", "beef-roll:plate"],
+  ],
   "steamed-sea-bass": [
     ["fish:whole", "fish:whole"],
     ["fish:whole", "fish:plate"],

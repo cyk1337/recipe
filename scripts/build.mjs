@@ -120,7 +120,7 @@ const latest = weeks.at(-1),
         })[c],
     );
 const url = "https://cyk1337.github.io/recipe/";
-const assetVersion = "20261206-discover-1";
+const assetVersion = "20261206-cilantro-1";
 const guideline =
   "https://wjw.fj.gov.cn/ztzl/jkjy/jkzgxd/202206/t20220615_5930367.htm";
 const ext = (url, text, cls = "") =>

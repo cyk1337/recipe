@@ -6,7 +6,7 @@ import { prepareCatalog } from "./catalog.mjs";
 const root = resolve(import.meta.dirname, ".."),
   out = resolve(root, "_site");
 const recipes = JSON.parse(await readFile(resolve(root, "data/recipes.json")));
-assert.equal(recipes.length, 17, "Every archived dish has a local recipe");
+assert.equal(recipes.length, 18, "Every archived dish has a local recipe");
 assert.equal(
   recipes.find((r) => r.id === "stir-fried-carrot").title,
   "蒜香胡萝卜丝",
@@ -65,14 +65,14 @@ const catalog = prepareCatalog(
   history,
   weeks,
 );
-assert.equal(catalog.length, 17);
-assert.equal(catalog.filter((entry) => entry.cooked).length, 10);
+assert.equal(catalog.length, 18);
+assert.equal(catalog.filter((entry) => entry.cooked).length, 11);
 assert.equal(catalog.filter((entry) => entry.planned).length, 3);
 assert.deepEqual(
   ["荤菜", "素菜", "汤羹", "主食"].map(
     (kind) => catalog.filter((entry) => entry.kind === kind).length,
   ),
-  [10, 5, 1, 1],
+  [11, 5, 1, 1],
 );
 assert.equal(catalog.find((entry) => entry.id === "king-oyster").kind, "荤菜");
 assert(
@@ -94,7 +94,7 @@ const collection = await readFile(
   resolve(out, "collection/index.html"),
   "utf8",
 );
-assert.equal([...collection.matchAll(/data-catalog-card=/g)].length, 10);
+assert.equal([...collection.matchAll(/data-catalog-card=/g)].length, 11);
 assert(collection.includes("<h1>做过的家常菜</h1>"));
 assert(collection.includes("data-filter-dialog"));
 assert(!collection.includes("<select"), "Catalog filters use choice buttons");
@@ -135,6 +135,14 @@ assert.equal(rated.rating, "8.1");
 assert(
   rated.ratingSource && rated.ratingEvidence.includes("/recipe/100481783/"),
 );
+const cilantro = recipes.find((r) => r.id === "cilantro-beef-rolls");
+assert.equal(cilantro.source.url, "https://xhslink.cn/o/AIc9PoRoxKK");
+assert.equal(history.find((r) => r.id === cilantro.id).cookedOn, null);
+assert(catalog.find((r) => r.id === cilantro.id).cooked);
+assert(!catalog.find((r) => r.id === cilantro.id).planned);
+assert(!recommended.some((r) => r.id === cilantro.id));
+assert(!weeks.some((w) => w.recipeIds.includes(cilantro.id)));
+assert(collection.includes('data-catalog-card="cilantro-beef-rolls"'));
 const carrot = recipes.find((r) => r.id === "stir-fried-carrot");
 assert(carrot.ingredients.every((i) => i.name !== "无盐黄油"));
 assert(carrot.steps.some((s) => s.includes("2 mm")));
@@ -291,6 +299,14 @@ assert.equal(fish.nutrients.protein.complete, false);
 const shrimp = model([{ name: "虾仁", amount: 200, unit: "克" }]);
 assert.equal(shrimp.rows[0].grams, 200);
 assert(shrimp.nutrients.protein.total > 20);
+const cilantroNutrition = calculateNutrition([cilantro], db);
+assert(cilantroNutrition.unknown.some((i) => i.name === "肥牛卷"));
+assert.equal(cilantroNutrition.nutrients.protein.complete, false);
+assert(
+  cilantroNutrition.rows.some(
+    (i) => i.name === "香菜" && i.grams === 50 && i.ndb === "11165",
+  ),
+);
 const altered = structuredClone(db);
 altered.foods["01123"].nutrients.vitamin_d = null;
 const missing = calculateNutrition(

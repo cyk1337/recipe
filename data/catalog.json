@@ -1,5 +1,22 @@
 [
   {
+    "id": "cilantro-beef-rolls",
+    "kind": "荤菜",
+    "style": "家常风味",
+    "method": "煮 / 拌",
+    "foods": [
+      "牛肉",
+      "蔬菜"
+    ],
+    "ingredients": [
+      "肥牛卷",
+      "香菜",
+      "蒜"
+    ],
+    "taste": "蒜香微酸",
+    "note": "用户确认做过，本站另列煮熟后温拌参考。"
+  },
+  {
     "id": "pepper-pork",
     "kind": "荤菜",
     "style": "湘味灵感",

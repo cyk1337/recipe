@@ -1,5 +1,22 @@
 [
   {
+    "id": "cilantro-beef-rolls",
+    "title": "香菜肥牛卷",
+    "cookedOn": null,
+    "category": "荤菜",
+    "photo": "cilantro-beef-rolls.webp",
+    "photoWidth": 1000,
+    "photoHeight": 1000,
+    "photoSource": {
+      "platform": "下厨房",
+      "author": "小小吃货的厨艺进阶",
+      "title": "香菜肥牛卷：同名菜谱成品参考",
+      "url": "https://m.xiachufang.com/recipe/107394979/",
+      "image": "https://i2.chuimg.com/d0f10a005bdc4b1a93d23639ff7bb37e_1280w_1280h.jpg",
+      "checked": "2026-12-06"
+    }
+  },
+  {
     "id": "di-san-xian",
     "title": "地三鲜",
     "cookedOn": null,
