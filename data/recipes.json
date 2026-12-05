@@ -45,7 +45,7 @@
       },
       {
         "name": "玉米淀粉",
-        "amount": 3,
+        "amount": 5,
         "unit": "克"
       },
       {
@@ -65,13 +65,13 @@
       }
     ],
     "steps": [
-      "先处理葱姜，另用生肉刀板把牛肉逆纹切薄。20 ml 清水分两份，油称好共 8 g。",
-      "牛肉拌生抽、姜汁和 10 ml 水，抓至吸收，再拌 3 g 淀粉。冷藏腌 10 分钟。另碗鸡蛋加盐、葱花和余下的水打匀。",
+      "牛肉逆纹切2–3 mm薄片。总淀粉5 g分为腌肉3 g、蛋液2 g；20 ml水各分10 ml，油共8 g。",
+      "牛肉先拌生抽、姜汁与10 ml水，吸收后拌3 g淀粉，冷藏10分钟。另一小碗用2 g淀粉加10 ml冷水搅匀成水淀粉，再与鸡蛋、盐、葱花充分打匀。",
       "用 4 g 油润锅，将牛肉单层铺开，轻轻翻面炒散。做到熟透后盛入干净碗。",
-      "余下 4 g 油入锅，倒入蛋液。边缘开始凝固时从外向内推，让流动蛋液接触锅底；加入熟牛肉。",
+      "熟牛肉暂放干净碗。把蛋液再次搅匀，锅内余油4 g，中小火倒入蛋液；边缘凝固后从外向内轻推，让流动蛋液接触锅底，再合入熟牛肉。",
       "轻推到蛋液全部凝固；含肉蛋菜中心达到 74°C 后立即离锅。"
     ],
-    "tip": "嫩滑靠切法和火候。普通鸡蛋也要完全做熟；不要为追求流心提前离火。",
+    "tip": "淀粉分两处：3 g 腌牛肉，2 g 与10 ml冷水混成水淀粉后加入蛋液。水淀粉入蛋前重新搅匀；少量即可，过多会变成糊口的厚浆。",
     "source": {
       "platform": "下厨房",
       "author": "阿李厨房",
@@ -100,7 +100,7 @@
     "art": "pepper-pork",
     "color": "clay",
     "tag": "香辣担当",
-    "blurb": "薄皮辣椒先煸香，肉片再合炒。做法参考村驴的小红书教程，保留费大厨门店实拍作为风味参考。",
+    "blurb": "先煸青椒，再合入薄肉片。综合指定视频与高收藏做法，保留椒香和清楚的火候判断。",
     "role": "一盘同时有肉和青椒；青椒计入蔬菜，但整桌仍要配大份叶菜。",
     "health": "以瘦猪肉替代大份五花肉；生抽定量，不再叠加蚝油、豆豉和额外盐。",
     "vegetables": 200,
@@ -163,18 +163,16 @@
       "likes": "9.41 万",
       "saves": "9.94 万",
       "checked": "2026-12-05",
-      "reason": "指定视频讲清先煸椒、肥瘦分开处理、瘦肉后下锅的顺序。原方含五花肉、梅花肉和豆豉；本站另列两人共享的瘦肉控油版。"
+      "reason": "比较村驴视频与奚姥姥高收藏菜谱，保留先煸椒、肉片薄切的思路；按本站小份配方定量油盐。"
     },
-    "photo": "pepper-pork-feidachu.webp",
+    "photo": "pepper-pork-closeup.webp",
     "photoSource": {
-      "platform": "大众点评",
-      "author": "Samantha",
-      "title": "费大厨招牌菜 | 超入味的辣椒炒肉",
-      "url": "https://m.dianping.com/discovery/616998123",
-      "image": "https://qcloud.dpfile.com/pc/HL-zq3H_TPqgF2slTFA_uGSthY5cYvHOF-WPKA_Gg1CyNl-Yq-8w14dGUfPcLfhuMSA7eJMy80BwuDqlQwqdglEuLYk00OmSS1IdNpm8K8sG4JN9RIm2mTKcbLtc2o2vmIU_8ZGOT1OjpJmLxG6urQ.jpg",
-      "label": "费大厨门店实拍",
-      "fit": "contain",
-      "checked": "2026-12-05"
+      "title": "辣椒炒肉",
+      "platform": "下厨房",
+      "author": "奚姥姥",
+      "url": "https://m.xiachufang.com/recipe/100379142/",
+      "image": "https://i2.chuimg.com/81db76d6888511e6b87c0242ac110003_640w_640h.jpg",
+      "checked": "2026-12-06"
     },
     "video": {
       "title": "辣椒炒肉完整教程",
@@ -952,6 +950,170 @@
       "image": "https://i2.chuimg.com/b6dfbdac86f911e6a9a10242ac110002_400w_300h.jpg?imageView2/1/w/640/h/520/q/75/format/jpg",
       "label": "菜谱实物参考",
       "checked": "2026-12-05"
+    }
+  },
+  {
+    "id": "egg-ham-pepper",
+    "title": "鸡蛋火腿辣椒",
+    "category": "荤菜",
+    "minutes": 15,
+    "serves": "2 人共享",
+    "art": "plate",
+    "color": "gold",
+    "tag": "做过",
+    "blurb": "鸡蛋先炒熟，火腿煎香，青椒后下。分开处理再合锅，蛋软、椒脆、咸味不过重。",
+    "cardSummary": "鸡蛋先炒熟，火腿煎香，青椒后下。分开处理再合锅，蛋软、椒脆、咸味不过重。",
+    "role": "按本站两人参考配方复做，原历史用量未记录。",
+    "health": "火腿肠属于加工肉，少量提味；营养与钠以实际包装为准。",
+    "vegetables": 150,
+    "animal": null,
+    "oil": 10,
+    "spice": 0,
+    "difficulty": 2,
+    "notes": "分开炒熟，再合锅。",
+    "ingredients": [
+      {
+        "name": "鸡蛋",
+        "amount": 2,
+        "unit": "个"
+      },
+      {
+        "name": "火腿肠",
+        "amount": 60,
+        "unit": "克"
+      },
+      {
+        "name": "青椒",
+        "amount": 150,
+        "unit": "克"
+      },
+      {
+        "name": "蒜",
+        "amount": 8,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 10,
+        "unit": "克"
+      },
+      {
+        "name": "生抽",
+        "amount": 3,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "先将青椒切块并沥干，火腿去包装切片，蒜切片；鸡蛋另碗打散。10 g油分成炒蛋6 g、炒菜4 g。",
+      "锅内加6 g油，倒入蛋液，推成大块，完全凝固后盛进干净碗。",
+      "余4 g油下火腿，翻面微煎，再放蒜片短炒。",
+      "青椒入锅翻炒，表皮稍软但仍有支撑；觉得干只补一小勺水。",
+      "放回鸡蛋，加入3 g生抽翻匀，整盘热透后出锅。用温度计抽查蛋与火腿组合达到74°C。"
+    ],
+    "tip": "锅小分批，时间不能替代熟度判断。",
+    "photo": "egg-ham-pepper.webp",
+    "source": {
+      "title": "香肠炒鸡蛋",
+      "platform": "下厨房",
+      "author": "管我叫小谁",
+      "url": "https://m.xiachufang.com/recipe/107067112/",
+      "image": "https://i2.chuimg.com/0b4b5b07e6f342bbbb5471be6989587b_596w_596h.jpg",
+      "checked": "2026-12-06"
+    },
+    "photoSource": {
+      "title": "香肠炒鸡蛋",
+      "platform": "下厨房",
+      "author": "管我叫小谁",
+      "url": "https://m.xiachufang.com/recipe/107067112/",
+      "image": "https://i2.chuimg.com/0b4b5b07e6f342bbbb5471be6989587b_596w_596h.jpg",
+      "checked": "2026-12-06"
+    }
+  },
+  {
+    "id": "egg-fried-rice",
+    "title": "蛋炒饭",
+    "category": "主食",
+    "minutes": 20,
+    "serves": "2 人共享",
+    "art": "plate",
+    "color": "gold",
+    "tag": "做过",
+    "blurb": "葱花、火腿肠、胡萝卜和黄瓜切小丁。米饭先拨散，蛋与菜分次炒，最后合锅收香。",
+    "cardSummary": "葱花、火腿肠、胡萝卜和黄瓜切小丁。米饭先拨散，蛋与菜分次炒，最后合锅收香。",
+    "role": "按本站两人参考配方复做，原历史用量未记录。",
+    "health": "火腿肠属于加工肉，少量提味；营养与钠以实际包装为准。",
+    "vegetables": 140,
+    "animal": null,
+    "oil": 12,
+    "spice": 0,
+    "difficulty": 2,
+    "notes": "分开炒熟，再合锅。",
+    "ingredients": [
+      {
+        "name": "熟米饭",
+        "amount": 300,
+        "unit": "克"
+      },
+      {
+        "name": "鸡蛋",
+        "amount": 2,
+        "unit": "个"
+      },
+      {
+        "name": "火腿肠",
+        "amount": 50,
+        "unit": "克"
+      },
+      {
+        "name": "胡萝卜",
+        "amount": 70,
+        "unit": "克"
+      },
+      {
+        "name": "黄瓜",
+        "amount": 70,
+        "unit": "克"
+      },
+      {
+        "name": "小葱",
+        "amount": 10,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 12,
+        "unit": "克"
+      },
+      {
+        "name": "生抽",
+        "amount": 5,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "使用刚煮好及时炒的米饭，或煮好后尽快分浅盒、理想一小时内冷藏的米饭；冷藏不超过24小时。把300 g米饭轻拨散。",
+      "胡萝卜黄瓜火腿切5 mm丁，葱切碎。总油12 g，先用5 g炒蛋至完全凝固后盛出。",
+      "余7 g油炒胡萝卜丁，必要时加一小勺水；略软后放火腿丁翻炒。",
+      "米饭入锅，用铲背轻压饭团再翻炒，摊开散汽。锅小分两批，避免炒成湿团。",
+      "放回熟蛋和黄瓜丁，淋5 g生抽翻匀，最后20–30秒放葱花。充分加热至整份至少74°C并立即上桌。"
+    ],
+    "tip": "锅小分批，时间不能替代熟度判断。",
+    "photo": "egg-fried-rice.webp",
+    "source": {
+      "title": "炒米饭蛋炒饭二十分钟快手家常",
+      "platform": "下厨房",
+      "author": "一只猪猪羽",
+      "url": "https://m.xiachufang.com/recipe/105971404/",
+      "image": "https://i2.chuimg.com/23c96d15f4ec4d0bab93aa4bcdadbd56_797w_522h.jpg",
+      "checked": "2026-12-06"
+    },
+    "photoSource": {
+      "title": "炒米饭蛋炒饭二十分钟快手家常",
+      "platform": "下厨房",
+      "author": "一只猪猪羽",
+      "url": "https://m.xiachufang.com/recipe/105971404/",
+      "image": "https://i2.chuimg.com/23c96d15f4ec4d0bab93aa4bcdadbd56_797w_522h.jpg",
+      "checked": "2026-12-06"
     }
   }
 ]

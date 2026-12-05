@@ -1,7 +1,11 @@
 {
   "version": "1.0",
   "kicker": "PEPPERS & PORK",
-  "equipment": ["28 cm 炒锅", "锅铲", "生熟分开的刀板"],
+  "equipment": [
+    "28 cm 炒锅",
+    "锅铲",
+    "生熟分开的刀板"
+  ],
   "prepTime": 12,
   "cookTime": 8,
   "variant": "本站保留 100 g 瘦肉、200 g 青椒的两人小份控油版。村驴原视频使用五花肉与梅花肉；本 SOP 不冒称原视频原量或费大厨官方配方。",
@@ -114,6 +118,11 @@
       "type": "做法参考"
     },
     {
+      "title": "辣椒炒肉 · 35.2万收藏 / 6047做过",
+      "url": "https://m.xiachufang.com/recipe/100379142/",
+      "type": "交叉参考"
+    },
+    {
       "title": "FoodSafety.gov：熟度与复热温度",
       "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-cooking-temperature",
       "type": "食品安全"
@@ -125,5 +134,13 @@
     }
   ],
   "scaleMode": "linear",
-  "scaleNote": "按人数换算食材；火候、尺寸与每批装锅量保持不变，人数增加时分批做。"
+  "scaleNote": "按人数换算食材；火候、尺寸与每批装锅量保持不变，人数增加时分批做。",
+  "synthesis": {
+    "title": "两种下锅顺序，选适合家庭火力的一种",
+    "points": [
+      "村驴视频先煸青椒，再合入肉。",
+      "奚姥姥版先滑熟肉，再下辣椒同炒。",
+      "本站保留先煸椒路线；不把两种顺序拼成重复炒制。"
+    ]
+  }
 }

@@ -106,5 +106,39 @@
       "checked": "2026-12-06",
       "label": "成品参考"
     }
+  },
+  {
+    "id": "egg-ham-pepper",
+    "title": "鸡蛋火腿辣椒",
+    "cookedOn": null,
+    "category": "荤菜",
+    "photo": "egg-ham-pepper.webp",
+    "photoWidth": 596,
+    "photoHeight": 596,
+    "photoSource": {
+      "title": "香肠炒鸡蛋",
+      "platform": "下厨房",
+      "author": "管我叫小谁",
+      "url": "https://m.xiachufang.com/recipe/107067112/",
+      "image": "https://i2.chuimg.com/0b4b5b07e6f342bbbb5471be6989587b_596w_596h.jpg",
+      "checked": "2026-12-06"
+    }
+  },
+  {
+    "id": "egg-fried-rice",
+    "title": "蛋炒饭",
+    "cookedOn": null,
+    "category": "主食",
+    "photo": "egg-fried-rice.webp",
+    "photoWidth": 797,
+    "photoHeight": 522,
+    "photoSource": {
+      "title": "炒米饭蛋炒饭二十分钟快手家常",
+      "platform": "下厨房",
+      "author": "一只猪猪羽",
+      "url": "https://m.xiachufang.com/recipe/105971404/",
+      "image": "https://i2.chuimg.com/23c96d15f4ec4d0bab93aa4bcdadbd56_797w_522h.jpg",
+      "checked": "2026-12-06"
+    }
   }
 ]

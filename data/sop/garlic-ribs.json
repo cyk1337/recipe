@@ -1,7 +1,12 @@
 {
   "version": "1.0",
   "kicker": "GARLIC RIBS · OVEN",
-  "equipment": ["烤箱", "带边烤盘", "铝箔", "细探针温度计"],
+  "equipment": [
+    "烤箱",
+    "带边烤盘",
+    "铝箔",
+    "细探针温度计"
+  ],
   "prepTime": 35,
   "cookTime": 50,
   "variant": "参考蒜香排骨的蒜汁腌制思路，本站选择烤箱版，避免把油炸原方当作少油版。历史烹饪技法仍未知，此为明确的复做选项。",
@@ -114,6 +119,11 @@
       "type": "做法参考"
     },
     {
+      "title": "烤蒜香排骨 · 4.4万收藏 / 47做过",
+      "url": "https://m.xiachufang.com/recipe/106850376/",
+      "type": "交叉参考"
+    },
+    {
       "title": "FoodSafety.gov：熟度与复热温度",
       "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-cooking-temperature",
       "type": "食品安全"
@@ -125,5 +135,13 @@
     }
   ],
   "scaleMode": "linear",
-  "scaleNote": "按人数换算食材；火候、尺寸与每批装锅量保持不变，人数增加时分批做。"
+  "scaleNote": "按人数换算食材；火候、尺寸与每批装锅量保持不变，人数增加时分批做。",
+  "synthesis": {
+    "title": "蒜香保留，烤制与油炸不混用",
+    "points": [
+      "原蒜香排骨采用腌制后油炸。",
+      "4.4万收藏的烤版强调加盖烤后揭盖排水汽。",
+      "本站明确采用烤箱版，蒜末收尾炒香，熟度优先于固定时间。"
+    ]
+  }
 }

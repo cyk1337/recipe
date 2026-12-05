@@ -7,6 +7,8 @@ export const esc = (value) =>
       ],
   );
 const captions = {
+  "egg-ham-pepper": "椒香蛋软 · 火腿提味",
+  "egg-fried-rice": "葱香饭粒 · 五彩入锅",
   "beef-eggs": "嫩牛肉 · 软滑蛋",
   "pepper-pork": "煸椒香 · 薄肉片",
   "garlic-lettuce": "蒜与豆酱 · 脆叶菜",

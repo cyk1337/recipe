@@ -23,7 +23,7 @@
       "likes": "9.41 万",
       "saves": "9.94 万",
       "checked": "2026-12-05",
-      "reason": "指定视频讲清先煸椒、肥瘦分开处理、瘦肉后下锅的顺序。原方含五花肉、梅花肉和豆豉；本站另列两人共享的瘦肉控油版。"
+      "reason": "比较村驴视频与奚姥姥高收藏菜谱，保留先煸椒、肉片薄切的思路；按本站小份配方定量油盐。"
     },
     {
       "recipe": "garlic-lettuce",
@@ -105,6 +105,24 @@
       "image": "https://i2.chuimg.com/b6dfbdac86f911e6a9a10242ac110002_400w_300h.jpg?imageView2/1/w/640/h/520/q/75/format/jpg",
       "label": "菜谱实物参考",
       "checked": "2026-12-05"
+    },
+    {
+      "recipe": "egg-ham-pepper",
+      "title": "香肠炒鸡蛋",
+      "platform": "下厨房",
+      "author": "管我叫小谁",
+      "url": "https://m.xiachufang.com/recipe/107067112/",
+      "image": "https://i2.chuimg.com/0b4b5b07e6f342bbbb5471be6989587b_596w_596h.jpg",
+      "checked": "2026-12-06"
+    },
+    {
+      "recipe": "egg-fried-rice",
+      "title": "炒米饭蛋炒饭二十分钟快手家常",
+      "platform": "下厨房",
+      "author": "一只猪猪羽",
+      "url": "https://m.xiachufang.com/recipe/105971404/",
+      "image": "https://i2.chuimg.com/23c96d15f4ec4d0bab93aa4bcdadbd56_797w_522h.jpg",
+      "checked": "2026-12-06"
     }
   ]
 }

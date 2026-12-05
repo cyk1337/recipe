@@ -1,0 +1,1266 @@
+{
+  "source": {
+    "name": "USDA Standard Reference 28 abbreviated archive",
+    "release": "SR28 (2015, May 2016 revision documentation)",
+    "url": "https://fdc.nal.usda.gov/fdc-datasets/SR-Legacy-Archive/sr28abbr.zip",
+    "documentation": "https://fdc.nal.usda.gov/fdc-datasets/SR-Legacy-Archive/sr28_doc.pdf",
+    "retrieved": "2026-12-06",
+    "sha256": "289acf4a3f1e019f318e46c5558944a77add116e985b9f31fe17637542c40777",
+    "note": "Historical composition reference, not presented as the latest database. Values are for matched raw ingredients except cooked rice."
+  },
+  "metrics": [
+    {
+      "key": "energy",
+      "label": "能量",
+      "unit": "kcal",
+      "group": "macro"
+    },
+    {
+      "key": "protein",
+      "label": "蛋白质",
+      "unit": "g",
+      "group": "macro"
+    },
+    {
+      "key": "fat",
+      "label": "总脂肪",
+      "unit": "g",
+      "group": "macro"
+    },
+    {
+      "key": "carbs",
+      "label": "碳水化合物",
+      "unit": "g",
+      "group": "macro"
+    },
+    {
+      "key": "fiber",
+      "label": "膳食纤维",
+      "unit": "g",
+      "group": "macro"
+    },
+    {
+      "key": "saturated",
+      "label": "饱和脂肪",
+      "unit": "g",
+      "group": "macro"
+    },
+    {
+      "key": "vitamin_a",
+      "label": "维生素 A",
+      "unit": "µg RAE",
+      "group": "vitamin"
+    },
+    {
+      "key": "vitamin_c",
+      "label": "维生素 C",
+      "unit": "mg",
+      "group": "vitamin"
+    },
+    {
+      "key": "vitamin_d",
+      "label": "维生素 D",
+      "unit": "µg",
+      "group": "vitamin"
+    },
+    {
+      "key": "vitamin_e",
+      "label": "维生素 E",
+      "unit": "mg",
+      "group": "vitamin"
+    },
+    {
+      "key": "vitamin_k",
+      "label": "维生素 K",
+      "unit": "µg",
+      "group": "vitamin"
+    },
+    {
+      "key": "b1",
+      "label": "维生素 B1",
+      "unit": "mg",
+      "group": "vitamin"
+    },
+    {
+      "key": "b2",
+      "label": "维生素 B2",
+      "unit": "mg",
+      "group": "vitamin"
+    },
+    {
+      "key": "b6",
+      "label": "维生素 B6",
+      "unit": "mg",
+      "group": "vitamin"
+    },
+    {
+      "key": "folate",
+      "label": "叶酸",
+      "unit": "µg DFE",
+      "group": "vitamin"
+    },
+    {
+      "key": "b12",
+      "label": "维生素 B12",
+      "unit": "µg",
+      "group": "vitamin"
+    },
+    {
+      "key": "calcium",
+      "label": "钙 Ca",
+      "unit": "mg",
+      "group": "mineral"
+    },
+    {
+      "key": "iron",
+      "label": "铁 Fe",
+      "unit": "mg",
+      "group": "mineral"
+    },
+    {
+      "key": "magnesium",
+      "label": "镁 Mg",
+      "unit": "mg",
+      "group": "mineral"
+    },
+    {
+      "key": "phosphorus",
+      "label": "磷 P",
+      "unit": "mg",
+      "group": "mineral"
+    },
+    {
+      "key": "potassium",
+      "label": "钾 K",
+      "unit": "mg",
+      "group": "mineral"
+    },
+    {
+      "key": "sodium",
+      "label": "钠 Na",
+      "unit": "mg",
+      "group": "mineral"
+    },
+    {
+      "key": "zinc",
+      "label": "锌 Zn",
+      "unit": "mg",
+      "group": "mineral"
+    },
+    {
+      "key": "selenium",
+      "label": "硒 Se",
+      "unit": "µg",
+      "group": "mineral"
+    }
+  ],
+  "foods": {
+    "01123": {
+      "ndb": "01123",
+      "description": "EGG,WHL,RAW,FRSH",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 143.0,
+        "protein": 12.56,
+        "fat": 9.51,
+        "carbs": 0.72,
+        "fiber": 0.0,
+        "saturated": 3.126,
+        "vitamin_a": 160.0,
+        "vitamin_c": 0.0,
+        "vitamin_d": 2.0,
+        "vitamin_e": 1.05,
+        "vitamin_k": 0.3,
+        "b1": 0.04,
+        "b2": 0.457,
+        "b6": 0.17,
+        "folate": 47.0,
+        "b12": 0.89,
+        "calcium": 56.0,
+        "iron": 1.75,
+        "magnesium": 12.0,
+        "phosphorus": 198.0,
+        "potassium": 138.0,
+        "sodium": 142.0,
+        "zinc": 1.29,
+        "selenium": 30.7
+      }
+    },
+    "11251": {
+      "ndb": "11251",
+      "description": "LETTUCE,COS OR ROMAINE,RAW",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 17.0,
+        "protein": 1.23,
+        "fat": 0.3,
+        "carbs": 3.29,
+        "fiber": 2.1,
+        "saturated": 0.039,
+        "vitamin_a": 436.0,
+        "vitamin_c": 4.0,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.13,
+        "vitamin_k": 102.5,
+        "b1": 0.072,
+        "b2": 0.067,
+        "b6": 0.074,
+        "folate": 136.0,
+        "b12": 0.0,
+        "calcium": 33.0,
+        "iron": 0.97,
+        "magnesium": 14.0,
+        "phosphorus": 30.0,
+        "potassium": 247.0,
+        "sodium": 8.0,
+        "zinc": 0.23,
+        "selenium": 0.4
+      }
+    },
+    "11333": {
+      "ndb": "11333",
+      "description": "PEPPERS,SWT,GRN,RAW",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 20.0,
+        "protein": 0.86,
+        "fat": 0.17,
+        "carbs": 4.64,
+        "fiber": 1.7,
+        "saturated": 0.058,
+        "vitamin_a": 18.0,
+        "vitamin_c": 80.4,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.37,
+        "vitamin_k": 7.4,
+        "b1": 0.057,
+        "b2": 0.028,
+        "b6": 0.224,
+        "folate": 10.0,
+        "b12": 0.0,
+        "calcium": 10.0,
+        "iron": 0.34,
+        "magnesium": 10.0,
+        "phosphorus": 20.0,
+        "potassium": 175.0,
+        "sodium": 3.0,
+        "zinc": 0.13,
+        "selenium": 0.0
+      }
+    },
+    "10060": {
+      "ndb": "10060",
+      "description": "PORK  FRSH  LOIN  TENDERLOIN   LN ONLY  RAW",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 109.0,
+        "protein": 20.95,
+        "fat": 2.17,
+        "carbs": 0.0,
+        "fiber": 0.0,
+        "saturated": 0.698,
+        "vitamin_a": 0.0,
+        "vitamin_c": 0.0,
+        "vitamin_d": 0.2,
+        "vitamin_e": 0.22,
+        "vitamin_k": 0.0,
+        "b1": 0.998,
+        "b2": 0.342,
+        "b6": 0.777,
+        "folate": 0.0,
+        "b12": 0.51,
+        "calcium": 5.0,
+        "iron": 0.98,
+        "magnesium": 27.0,
+        "phosphorus": 247.0,
+        "potassium": 399.0,
+        "sodium": 53.0,
+        "zinc": 1.89,
+        "selenium": 30.8
+      }
+    },
+    "23372": {
+      "ndb": "23372",
+      "description": "BEEF,LOIN,TENDERLOIN STEAK,BNLESS,LN,0\" FAT,ALL GRDS,RAW",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 139.0,
+        "protein": 21.94,
+        "fat": 5.74,
+        "carbs": 0.0,
+        "fiber": 0.0,
+        "saturated": 1.956,
+        "vitamin_a": 2.0,
+        "vitamin_c": 0.0,
+        "vitamin_d": 0.1,
+        "vitamin_e": 0.23,
+        "vitamin_k": 1.5,
+        "b1": 0.053,
+        "b2": 0.318,
+        "b6": 0.615,
+        "folate": 4.0,
+        "b12": 3.53,
+        "calcium": 13.0,
+        "iron": 2.5,
+        "magnesium": 12.0,
+        "phosphorus": 215.0,
+        "potassium": 289.0,
+        "sodium": 44.0,
+        "zinc": 3.26,
+        "selenium": 20.4
+      }
+    },
+    "05096": {
+      "ndb": "05096",
+      "description": "CHICKEN,BROILERS OR FRYERS,DK MEAT,THIGH,MEAT ONLY,RAW",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 121.0,
+        "protein": 19.66,
+        "fat": 4.12,
+        "carbs": 0.0,
+        "fiber": 0.0,
+        "saturated": 1.097,
+        "vitamin_a": 7.0,
+        "vitamin_c": 0.0,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.18,
+        "vitamin_k": 2.9,
+        "b1": 0.088,
+        "b2": 0.196,
+        "b6": 0.451,
+        "folate": 4.0,
+        "b12": 0.61,
+        "calcium": 7.0,
+        "iron": 0.81,
+        "magnesium": 23.0,
+        "phosphorus": 185.0,
+        "potassium": 242.0,
+        "sodium": 95.0,
+        "zinc": 1.58,
+        "selenium": 22.9
+      }
+    },
+    "20444": {
+      "ndb": "20444",
+      "description": "RICE,WHITE,LONG-GRAIN,REG,RAW,UNENR",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 365.0,
+        "protein": 7.13,
+        "fat": 0.66,
+        "carbs": 79.95,
+        "fiber": 1.3,
+        "saturated": 0.18,
+        "vitamin_a": 0.0,
+        "vitamin_c": 0.0,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.11,
+        "vitamin_k": 0.1,
+        "b1": 0.07,
+        "b2": 0.049,
+        "b6": 0.164,
+        "folate": 8.0,
+        "b12": 0.0,
+        "calcium": 28.0,
+        "iron": 0.8,
+        "magnesium": 25.0,
+        "phosphorus": 115.0,
+        "potassium": 115.0,
+        "sodium": 5.0,
+        "zinc": 1.09,
+        "selenium": 15.1
+      }
+    },
+    "20036": {
+      "ndb": "20036",
+      "description": "RICE,BROWN,LONG-GRAIN,RAW",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 367.0,
+        "protein": 7.54,
+        "fat": 3.2,
+        "carbs": 76.25,
+        "fiber": 3.6,
+        "saturated": 0.591,
+        "vitamin_a": 0.0,
+        "vitamin_c": 0.0,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.6,
+        "vitamin_k": 0.6,
+        "b1": 0.541,
+        "b2": 0.095,
+        "b6": 0.477,
+        "folate": 23.0,
+        "b12": 0.0,
+        "calcium": 9.0,
+        "iron": 1.29,
+        "magnesium": 116.0,
+        "phosphorus": 311.0,
+        "potassium": 250.0,
+        "sodium": 5.0,
+        "zinc": 2.13,
+        "selenium": 17.1
+      }
+    },
+    "20445": {
+      "ndb": "20445",
+      "description": "RICE,WHITE,LONG-GRAIN,REG,UNENR,CKD WO/ SALT",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 130.0,
+        "protein": 2.69,
+        "fat": 0.28,
+        "carbs": 28.17,
+        "fiber": 0.4,
+        "saturated": 0.077,
+        "vitamin_a": 0.0,
+        "vitamin_c": 0.0,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.04,
+        "vitamin_k": 0.0,
+        "b1": 0.02,
+        "b2": 0.013,
+        "b6": 0.093,
+        "folate": 3.0,
+        "b12": 0.0,
+        "calcium": 10.0,
+        "iron": 0.2,
+        "magnesium": 12.0,
+        "phosphorus": 43.0,
+        "potassium": 35.0,
+        "sodium": 1.0,
+        "zinc": 0.49,
+        "selenium": 7.5
+      }
+    },
+    "11291": {
+      "ndb": "11291",
+      "description": "ONIONS,SPRING OR SCALLIONS (INCL TOPS&BULB),RAW",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 32.0,
+        "protein": 1.83,
+        "fat": 0.19,
+        "carbs": 7.34,
+        "fiber": 2.6,
+        "saturated": 0.032,
+        "vitamin_a": 50.0,
+        "vitamin_c": 18.8,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.55,
+        "vitamin_k": 207.0,
+        "b1": 0.055,
+        "b2": 0.08,
+        "b6": 0.061,
+        "folate": 64.0,
+        "b12": 0.0,
+        "calcium": 72.0,
+        "iron": 1.48,
+        "magnesium": 20.0,
+        "phosphorus": 37.0,
+        "potassium": 276.0,
+        "sodium": 16.0,
+        "zinc": 0.39,
+        "selenium": 0.6
+      }
+    },
+    "04582": {
+      "ndb": "04582",
+      "description": "OIL,CANOLA",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 884.0,
+        "protein": 0.0,
+        "fat": 100.0,
+        "carbs": 0.0,
+        "fiber": 0.0,
+        "saturated": 7.365,
+        "vitamin_a": 0.0,
+        "vitamin_c": 0.0,
+        "vitamin_d": 0.0,
+        "vitamin_e": 17.46,
+        "vitamin_k": 71.3,
+        "b1": 0.0,
+        "b2": 0.0,
+        "b6": 0.0,
+        "folate": 0.0,
+        "b12": 0.0,
+        "calcium": 0.0,
+        "iron": 0.0,
+        "magnesium": 0.0,
+        "phosphorus": 0.0,
+        "potassium": 0.0,
+        "sodium": 0.0,
+        "zinc": 0.0,
+        "selenium": 0.0
+      }
+    },
+    "11209": {
+      "ndb": "11209",
+      "description": "EGGPLANT,RAW",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 25.0,
+        "protein": 0.98,
+        "fat": 0.18,
+        "carbs": 5.88,
+        "fiber": 3.0,
+        "saturated": 0.034,
+        "vitamin_a": 1.0,
+        "vitamin_c": 2.2,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.3,
+        "vitamin_k": 3.5,
+        "b1": 0.039,
+        "b2": 0.037,
+        "b6": 0.084,
+        "folate": 22.0,
+        "b12": 0.0,
+        "calcium": 9.0,
+        "iron": 0.23,
+        "magnesium": 14.0,
+        "phosphorus": 24.0,
+        "potassium": 229.0,
+        "sodium": 2.0,
+        "zinc": 0.16,
+        "selenium": 0.3
+      }
+    },
+    "11352": {
+      "ndb": "11352",
+      "description": "POTATOES,FLESH & SKN,RAW",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 77.0,
+        "protein": 2.05,
+        "fat": 0.09,
+        "carbs": 17.49,
+        "fiber": 2.1,
+        "saturated": 0.025,
+        "vitamin_a": 0.0,
+        "vitamin_c": 19.7,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.01,
+        "vitamin_k": 2.0,
+        "b1": 0.081,
+        "b2": 0.032,
+        "b6": 0.298,
+        "folate": 15.0,
+        "b12": 0.0,
+        "calcium": 12.0,
+        "iron": 0.81,
+        "magnesium": 23.0,
+        "phosphorus": 57.0,
+        "potassium": 425.0,
+        "sodium": 6.0,
+        "zinc": 0.3,
+        "selenium": 0.4
+      }
+    },
+    "20027": {
+      "ndb": "20027",
+      "description": "CORNSTARCH",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 381.0,
+        "protein": 0.26,
+        "fat": 0.05,
+        "carbs": 91.27,
+        "fiber": 0.9,
+        "saturated": 0.009,
+        "vitamin_a": 0.0,
+        "vitamin_c": 0.0,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.0,
+        "vitamin_k": 0.0,
+        "b1": 0.0,
+        "b2": 0.0,
+        "b6": 0.0,
+        "folate": 0.0,
+        "b12": 0.0,
+        "calcium": 2.0,
+        "iron": 0.47,
+        "magnesium": 3.0,
+        "phosphorus": 13.0,
+        "potassium": 3.0,
+        "sodium": 9.0,
+        "zinc": 0.06,
+        "selenium": 2.8
+      }
+    },
+    "01145": {
+      "ndb": "01145",
+      "description": "BUTTER,WITHOUT SALT",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 717.0,
+        "protein": 0.85,
+        "fat": 81.11,
+        "carbs": 0.06,
+        "fiber": 0.0,
+        "saturated": 50.489,
+        "vitamin_a": 684.0,
+        "vitamin_c": 0.0,
+        "vitamin_d": 0.0,
+        "vitamin_e": 2.32,
+        "vitamin_k": 7.0,
+        "b1": 0.005,
+        "b2": 0.034,
+        "b6": 0.003,
+        "folate": 3.0,
+        "b12": 0.17,
+        "calcium": 24.0,
+        "iron": 0.02,
+        "magnesium": 2.0,
+        "phosphorus": 24.0,
+        "potassium": 24.0,
+        "sodium": 11.0,
+        "zinc": 0.09,
+        "selenium": 1.0
+      }
+    },
+    "11215": {
+      "ndb": "11215",
+      "description": "GARLIC,RAW",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 149.0,
+        "protein": 6.36,
+        "fat": 0.5,
+        "carbs": 33.06,
+        "fiber": 2.1,
+        "saturated": 0.089,
+        "vitamin_a": 0.0,
+        "vitamin_c": 31.2,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.08,
+        "vitamin_k": 1.7,
+        "b1": 0.2,
+        "b2": 0.11,
+        "b6": 1.235,
+        "folate": 3.0,
+        "b12": 0.0,
+        "calcium": 181.0,
+        "iron": 1.7,
+        "magnesium": 25.0,
+        "phosphorus": 153.0,
+        "potassium": 401.0,
+        "sodium": 17.0,
+        "zinc": 1.16,
+        "selenium": 14.2
+      }
+    },
+    "11124": {
+      "ndb": "11124",
+      "description": "CARROTS,RAW",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 41.0,
+        "protein": 0.93,
+        "fat": 0.24,
+        "carbs": 9.58,
+        "fiber": 2.8,
+        "saturated": 0.037,
+        "vitamin_a": 835.0,
+        "vitamin_c": 5.9,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.66,
+        "vitamin_k": 13.2,
+        "b1": 0.066,
+        "b2": 0.058,
+        "b6": 0.138,
+        "folate": 19.0,
+        "b12": 0.0,
+        "calcium": 33.0,
+        "iron": 0.3,
+        "magnesium": 12.0,
+        "phosphorus": 35.0,
+        "potassium": 320.0,
+        "sodium": 69.0,
+        "zinc": 0.24,
+        "selenium": 0.1
+      }
+    },
+    "11205": {
+      "ndb": "11205",
+      "description": "CUCUMBER,WITH PEEL,RAW",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 15.0,
+        "protein": 0.65,
+        "fat": 0.11,
+        "carbs": 3.63,
+        "fiber": 0.5,
+        "saturated": 0.037,
+        "vitamin_a": 5.0,
+        "vitamin_c": 2.8,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.03,
+        "vitamin_k": 16.4,
+        "b1": 0.027,
+        "b2": 0.033,
+        "b6": 0.04,
+        "folate": 7.0,
+        "b12": 0.0,
+        "calcium": 16.0,
+        "iron": 0.28,
+        "magnesium": 13.0,
+        "phosphorus": 24.0,
+        "potassium": 147.0,
+        "sodium": 2.0,
+        "zinc": 0.2,
+        "selenium": 0.3
+      }
+    },
+    "02047": {
+      "ndb": "02047",
+      "description": "SALT,TABLE",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 0.0,
+        "protein": 0.0,
+        "fat": 0.0,
+        "carbs": 0.0,
+        "fiber": 0.0,
+        "saturated": 0.0,
+        "vitamin_a": 0.0,
+        "vitamin_c": 0.0,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.0,
+        "vitamin_k": 0.0,
+        "b1": 0.0,
+        "b2": 0.0,
+        "b6": 0.0,
+        "folate": 0.0,
+        "b12": 0.0,
+        "calcium": 24.0,
+        "iron": 0.33,
+        "magnesium": 1.0,
+        "phosphorus": 0.0,
+        "potassium": 8.0,
+        "sodium": 38758.0,
+        "zinc": 0.1,
+        "selenium": 0.1
+      }
+    },
+    "11216": {
+      "ndb": "11216",
+      "description": "GINGER ROOT,RAW",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 80.0,
+        "protein": 1.82,
+        "fat": 0.75,
+        "carbs": 17.77,
+        "fiber": 2.0,
+        "saturated": 0.203,
+        "vitamin_a": 0.0,
+        "vitamin_c": 5.0,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.26,
+        "vitamin_k": 0.1,
+        "b1": 0.025,
+        "b2": 0.034,
+        "b6": 0.16,
+        "folate": 11.0,
+        "b12": 0.0,
+        "calcium": 16.0,
+        "iron": 0.6,
+        "magnesium": 43.0,
+        "phosphorus": 34.0,
+        "potassium": 415.0,
+        "sodium": 13.0,
+        "zinc": 0.34,
+        "selenium": 0.7
+      }
+    },
+    "11297": {
+      "ndb": "11297",
+      "description": "PARSLEY,FRSH",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 36.0,
+        "protein": 2.97,
+        "fat": 0.79,
+        "carbs": 6.33,
+        "fiber": 3.3,
+        "saturated": 0.132,
+        "vitamin_a": 421.0,
+        "vitamin_c": 133.0,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.75,
+        "vitamin_k": 1640.0,
+        "b1": 0.086,
+        "b2": 0.098,
+        "b6": 0.09,
+        "folate": 152.0,
+        "b12": 0.0,
+        "calcium": 138.0,
+        "iron": 6.2,
+        "magnesium": 50.0,
+        "phosphorus": 58.0,
+        "potassium": 554.0,
+        "sodium": 56.0,
+        "zinc": 1.07,
+        "selenium": 0.1
+      }
+    },
+    "19335": {
+      "ndb": "19335",
+      "description": "SUGARS,GRANULATED",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 387.0,
+        "protein": 0.0,
+        "fat": 0.0,
+        "carbs": 99.98,
+        "fiber": 0.0,
+        "saturated": 0.0,
+        "vitamin_a": 0.0,
+        "vitamin_c": 0.0,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.0,
+        "vitamin_k": 0.0,
+        "b1": 0.0,
+        "b2": 0.019,
+        "b6": 0.0,
+        "folate": 0.0,
+        "b12": 0.0,
+        "calcium": 1.0,
+        "iron": 0.05,
+        "magnesium": 0.0,
+        "phosphorus": 0.0,
+        "potassium": 2.0,
+        "sodium": 1.0,
+        "zinc": 0.01,
+        "selenium": 0.6
+      }
+    },
+    "04053": {
+      "ndb": "04053",
+      "description": "OIL,OLIVE,SALAD OR COOKING",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 884.0,
+        "protein": 0.0,
+        "fat": 100.0,
+        "carbs": 0.0,
+        "fiber": 0.0,
+        "saturated": 13.808,
+        "vitamin_a": 0.0,
+        "vitamin_c": 0.0,
+        "vitamin_d": 0.0,
+        "vitamin_e": 14.35,
+        "vitamin_k": 60.2,
+        "b1": 0.0,
+        "b2": 0.0,
+        "b6": 0.0,
+        "folate": 0.0,
+        "b12": 0.0,
+        "calcium": 1.0,
+        "iron": 0.56,
+        "magnesium": 0.0,
+        "phosphorus": 0.0,
+        "potassium": 1.0,
+        "sodium": 2.0,
+        "zinc": 0.0,
+        "selenium": 0.0
+      }
+    },
+    "11987": {
+      "ndb": "11987",
+      "description": "MUSHROOMS,OYSTER,RAW",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 33.0,
+        "protein": 3.31,
+        "fat": 0.41,
+        "carbs": 6.09,
+        "fiber": 2.3,
+        "saturated": 0.062,
+        "vitamin_a": 2.0,
+        "vitamin_c": 0.0,
+        "vitamin_d": 0.7,
+        "vitamin_e": 0.0,
+        "vitamin_k": 0.0,
+        "b1": 0.125,
+        "b2": 0.349,
+        "b6": 0.11,
+        "folate": 38.0,
+        "b12": 0.0,
+        "calcium": 3.0,
+        "iron": 1.33,
+        "magnesium": 18.0,
+        "phosphorus": 120.0,
+        "potassium": 420.0,
+        "sodium": 18.0,
+        "zinc": 0.77,
+        "selenium": 2.6
+      }
+    },
+    "10973": {
+      "ndb": "10973",
+      "description": "PORK,GROUND,96% LN / 4% FAT,RAW",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 121.0,
+        "protein": 21.1,
+        "fat": 4.0,
+        "carbs": 0.21,
+        "fiber": 0.0,
+        "saturated": 1.42,
+        "vitamin_a": 0.0,
+        "vitamin_c": 0.0,
+        "vitamin_d": 0.1,
+        "vitamin_e": 0.29,
+        "vitamin_k": 0.0,
+        "b1": 0.414,
+        "b2": 0.368,
+        "b6": 0.668,
+        "folate": 2.0,
+        "b12": 0.64,
+        "calcium": 15.0,
+        "iron": 0.86,
+        "magnesium": 19.0,
+        "phosphorus": 190.0,
+        "potassium": 310.0,
+        "sodium": 67.0,
+        "zinc": 1.93,
+        "selenium": 34.8
+      }
+    },
+    "02030": {
+      "ndb": "02030",
+      "description": "PEPPER,BLACK",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 251.0,
+        "protein": 10.39,
+        "fat": 3.26,
+        "carbs": 63.95,
+        "fiber": 25.3,
+        "saturated": 1.392,
+        "vitamin_a": 27.0,
+        "vitamin_c": 0.0,
+        "vitamin_d": 0.0,
+        "vitamin_e": 1.04,
+        "vitamin_k": 163.7,
+        "b1": 0.108,
+        "b2": 0.18,
+        "b6": 0.291,
+        "folate": 17.0,
+        "b12": 0.0,
+        "calcium": 443.0,
+        "iron": 9.71,
+        "magnesium": 171.0,
+        "phosphorus": 158.0,
+        "potassium": 1329.0,
+        "sodium": 20.0,
+        "zinc": 1.19,
+        "selenium": 4.9
+      }
+    },
+    "02032": {
+      "ndb": "02032",
+      "description": "PEPPER,WHITE",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 296.0,
+        "protein": 10.4,
+        "fat": 2.12,
+        "carbs": 68.61,
+        "fiber": 26.2,
+        "saturated": 0.626,
+        "vitamin_a": 0.0,
+        "vitamin_c": 21.0,
+        "vitamin_d": 0.0,
+        "vitamin_e": null,
+        "vitamin_k": null,
+        "b1": 0.022,
+        "b2": 0.126,
+        "b6": 0.1,
+        "folate": 10.0,
+        "b12": 0.0,
+        "calcium": 265.0,
+        "iron": 14.31,
+        "magnesium": 90.0,
+        "phosphorus": 176.0,
+        "potassium": 73.0,
+        "sodium": 5.0,
+        "zinc": 1.13,
+        "selenium": 3.1
+      }
+    },
+    "02014": {
+      "ndb": "02014",
+      "description": "CUMIN SEED",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 375.0,
+        "protein": 17.81,
+        "fat": 22.27,
+        "carbs": 44.24,
+        "fiber": 10.5,
+        "saturated": 1.535,
+        "vitamin_a": 64.0,
+        "vitamin_c": 7.7,
+        "vitamin_d": 0.0,
+        "vitamin_e": 3.33,
+        "vitamin_k": 5.4,
+        "b1": 0.628,
+        "b2": 0.327,
+        "b6": 0.435,
+        "folate": 10.0,
+        "b12": 0.0,
+        "calcium": 931.0,
+        "iron": 66.36,
+        "magnesium": 366.0,
+        "phosphorus": 499.0,
+        "potassium": 1788.0,
+        "sodium": 168.0,
+        "zinc": 4.8,
+        "selenium": 5.2
+      }
+    },
+    "11962": {
+      "ndb": "11962",
+      "description": "PEPPERS,HOT CHILE,SUN-DRIED",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 324.0,
+        "protein": 10.58,
+        "fat": 5.81,
+        "carbs": 69.86,
+        "fiber": 28.7,
+        "saturated": 0.813,
+        "vitamin_a": 1324.0,
+        "vitamin_c": 31.4,
+        "vitamin_d": 0.0,
+        "vitamin_e": 3.14,
+        "vitamin_k": 108.2,
+        "b1": 0.081,
+        "b2": 1.205,
+        "b6": 0.81,
+        "folate": 51.0,
+        "b12": 0.0,
+        "calcium": 45.0,
+        "iron": 6.04,
+        "magnesium": 88.0,
+        "phosphorus": 159.0,
+        "potassium": 1870.0,
+        "sodium": 91.0,
+        "zinc": 1.02,
+        "selenium": 3.5
+      }
+    },
+    "16123": {
+      "ndb": "16123",
+      "description": "SOY SAU MADE FROM SOY&WHEAT (SHOYU)",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 53.0,
+        "protein": 8.14,
+        "fat": 0.57,
+        "carbs": 4.93,
+        "fiber": 0.8,
+        "saturated": 0.073,
+        "vitamin_a": 0.0,
+        "vitamin_c": 0.0,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.0,
+        "vitamin_k": 0.0,
+        "b1": 0.033,
+        "b2": 0.165,
+        "b6": 0.148,
+        "folate": 14.0,
+        "b12": 0.0,
+        "calcium": 33.0,
+        "iron": 1.45,
+        "magnesium": 74.0,
+        "phosphorus": 166.0,
+        "potassium": 435.0,
+        "sodium": 5493.0,
+        "zinc": 0.87,
+        "selenium": 0.5
+      }
+    }
+  },
+  "mapping": {
+    "牛里脊": {
+      "ndb": "23372",
+      "note": "以去脂生牛里脊通用条目近似，实际部位脂肪含量会变化。"
+    },
+    "瘦猪肉": {
+      "ndb": "10060",
+      "note": "生猪里脊通用条目，瘦猪肉按里脊近似。"
+    },
+    "猪里脊": {
+      "ndb": "10060",
+      "note": "生猪里脊通用条目，瘦猪肉按里脊近似。"
+    },
+    "瘦肉末": {
+      "ndb": "10973",
+      "note": "按96%瘦猪肉末条目近似，肥瘦比例会改变结果。"
+    },
+    "鸡蛋": {
+      "ndb": "01123",
+      "note": "一只按去壳50 g，来自该条目的 large egg 份量。",
+      "gramsPerUnit": {
+        "个": 50
+      }
+    },
+    "青椒／螺丝椒": {
+      "ndb": "11333",
+      "note": "用生青甜椒近似，辣椒品种差异尤其影响维生素C。"
+    },
+    "青椒": {
+      "ndb": "11333",
+      "note": "用生青甜椒近似，辣椒品种差异尤其影响维生素C。"
+    },
+    "青红椒": {
+      "ndb": "11333",
+      "note": "用生青甜椒近似，辣椒品种差异尤其影响维生素C。"
+    },
+    "生菜": {
+      "ndb": "11251",
+      "note": "以罗马生菜近似，生菜品种不同会有差异。"
+    },
+    "食用油": {
+      "ndb": "04582",
+      "note": "计算采用菜籽油；若换橄榄油，维生素E等会变化。"
+    },
+    "橄榄油或中性油": {
+      "ndb": "04582",
+      "note": "计算采用菜籽油；若换橄榄油，维生素E等会变化。"
+    },
+    "蒜": {
+      "ndb": "11215",
+      "note": "蒜瓣按3 g估重；精确计算建议称重。",
+      "gramsPerUnit": {
+        "瓣": 3
+      }
+    },
+    "大蒜": {
+      "ndb": "11215",
+      "note": "蒜瓣按3 g估重；精确计算建议称重。",
+      "gramsPerUnit": {
+        "瓣": 3
+      }
+    },
+    "姜": {
+      "ndb": "11216",
+      "note": ""
+    },
+    "小葱": {
+      "ndb": "11291",
+      "note": "未称重的一根小葱按5 g估算。",
+      "gramsPerUnit": {
+        "根": 5
+      }
+    },
+    "葱": {
+      "ndb": "11291",
+      "note": "未称重的一根小葱按5 g估算。",
+      "gramsPerUnit": {
+        "根": 5
+      }
+    },
+    "玉米淀粉": {
+      "ndb": "20027",
+      "note": ""
+    },
+    "盐": {
+      "ndb": "02047",
+      "note": ""
+    },
+    "无盐黄油": {
+      "ndb": "01145",
+      "note": ""
+    },
+    "胡萝卜": {
+      "ndb": "11124",
+      "note": ""
+    },
+    "黄瓜": {
+      "ndb": "11205",
+      "note": ""
+    },
+    "茄子": {
+      "ndb": "11209",
+      "note": ""
+    },
+    "土豆": {
+      "ndb": "11352",
+      "note": "以生土豆含皮条目近似去皮土豆。"
+    },
+    "杏鲍菇": {
+      "ndb": "11987",
+      "note": "以生蚝菇属通用条目近似杏鲍菇，不是同一品种的实测数据。"
+    },
+    "去骨鸡腿肉": {
+      "ndb": "05096",
+      "note": "采用去皮生鸡腿肉条目。"
+    },
+    "生抽": {
+      "ndb": "16123",
+      "note": "采用通用酱油(shoyu)近似；实际钠含量必须看包装，不作品牌精确值。"
+    },
+    "白糖": {
+      "ndb": "19335",
+      "note": ""
+    },
+    "黑胡椒": {
+      "ndb": "02030",
+      "note": ""
+    },
+    "白胡椒粉": {
+      "ndb": "02032",
+      "note": ""
+    },
+    "孜然粉": {
+      "ndb": "02014",
+      "note": ""
+    },
+    "干辣椒": {
+      "ndb": "11962",
+      "note": "以干红辣椒近似调味辣椒。"
+    },
+    "辣椒粉（可省）": {
+      "ndb": "11962",
+      "note": "以干红辣椒近似调味辣椒。"
+    },
+    "大米": {
+      "ndb": "20444",
+      "note": "生白米，非强化长粒米条目。"
+    },
+    "糙米": {
+      "ndb": "20036",
+      "note": "生糙米。"
+    },
+    "熟米饭": {
+      "ndb": "20445",
+      "note": "用未强化、无盐的熟长粒白米近似；米种与吸水量会影响每100 g的含量。"
+    },
+    "欧芹或小葱（可省）": {
+      "ndb": "11297",
+      "note": "若加入，按欧芹计算；不加可忽略。"
+    }
+  },
+  "unknown": {
+    "黄豆酱": "品牌配方和钠差异大，待包装标签。",
+    "火腿肠": "加工肉品牌差异大，需包装标签。",
+    "蚝油": "品牌差异大，待包装标签。",
+    "老抽": "品牌和浓度差异大，未用生抽替代。",
+    "豆豉": "待产品标签或适配数据库。",
+    "松发肉骨茶香料包": "需当前包装标签；不是普通香辛料的等量替代。",
+    "带骨排骨": "缺可食部分重量，不能用带骨总重套肉的成分。",
+    "焯水后带骨排骨": "含骨且已焯水，缺可食熟肉与汤的分配。",
+    "料酒": "烹调残留量不确定，暂未计入。",
+    "花椒": "缺适配条目。",
+    "小米辣（可省）": "可选项与辣椒品种不确定，暂未计入。"
+  },
+  "exclude": [
+    "清水"
+  ]
+}

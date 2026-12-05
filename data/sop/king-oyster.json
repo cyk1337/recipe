@@ -1,7 +1,12 @@
 {
   "version": "1.0",
   "kicker": "KING OYSTER & MINCED PORK",
-  "equipment": ["28 cm 不粘炒锅", "漏勺", "干净夹子", "细探针温度计"],
+  "equipment": [
+    "28 cm 不粘炒锅",
+    "漏勺",
+    "干净夹子",
+    "细探针温度计"
+  ],
   "prepTime": 12,
   "cookTime": 13,
   "variant": "采用 nono 的美食厨房评论区更正版顺序。原笔记未标主料克数，本站选瘦猪肉末 80 g 和杏鲍菇 400 g 作为两人建议，不回填历史。",
@@ -114,6 +119,11 @@
       "type": "做法参考"
     },
     {
+      "title": "干煸杏鲍菇 · 8.5万收藏 / 1449做过",
+      "url": "https://m.xiachufang.com/recipe/100392815/",
+      "type": "交叉参考"
+    },
+    {
       "title": "FoodSafety.gov：熟度与复热温度",
       "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-cooking-temperature",
       "type": "食品安全"
@@ -125,5 +135,13 @@
     }
   ],
   "scaleMode": "linear",
-  "scaleNote": "按人数换算食材；火候、尺寸与每批装锅量保持不变，人数增加时分批做。"
+  "scaleNote": "按人数换算食材；火候、尺寸与每批装锅量保持不变，人数增加时分批做。",
+  "synthesis": {
+    "title": "先分清肉末版与纯菌菇版，再选处理路线",
+    "points": [
+      "指定nono笔记是肉末版，按作者评论区更正版先炒肉末。",
+      "语无的8.5万收藏版本为纯菌菇，强调先煸去水分再调味。",
+      "本站沿用指定肉末版的焯水路线；不把纯素版算进荤素分类。"
+    ]
+  }
 }

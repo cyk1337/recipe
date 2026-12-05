@@ -1,7 +1,11 @@
 {
   "version": "1.0",
   "kicker": "EGGPLANT · POTATO · PEPPER",
-  "equipment": ["蒸锅", "28 cm 不粘锅", "锅铲"],
+  "equipment": [
+    "蒸锅",
+    "28 cm 不粘锅",
+    "锅铲"
+  ],
   "prepTime": 10,
   "cookTime": 25,
   "variant": "本站少油家庭版：土豆和茄子先蒸至接近熟，再分别煎香、薄芡合炒。参考传统分料处理思路，区别于原参考中的油炸做法。",
@@ -114,6 +118,11 @@
       "type": "技法参考"
     },
     {
+      "title": "家常地三鲜 · 10.2万收藏 / 1422做过",
+      "url": "https://m.xiachufang.com/recipe/104418927/",
+      "type": "交叉参考"
+    },
+    {
       "title": "FoodSafety.gov：熟度与复热温度",
       "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-cooking-temperature",
       "type": "食品安全"
@@ -125,5 +134,13 @@
     }
   ],
   "scaleMode": "linear",
-  "scaleNote": "按人数换算食材；火候、尺寸与每批装锅量保持不变，人数增加时分批做。"
+  "scaleNote": "按人数换算食材；火候、尺寸与每批装锅量保持不变，人数增加时分批做。",
+  "synthesis": {
+    "title": "预熟与焦边之间，需要明确取舍",
+    "points": [
+      "孔老师版本按土豆、茄子、青椒的耐热程度分段过油。",
+      "10.2万收藏的家常版本用同锅分时下料，土豆先熟。",
+      "本站选择先蒸后煎的少油路线，口感更软，不能承诺与油炸完全相同。"
+    ]
+  }
 }

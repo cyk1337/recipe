@@ -1,7 +1,11 @@
 {
   "version": "1.0",
   "kicker": "LETTUCE & SOYBEAN PASTE",
-  "equipment": ["大炒锅", "沥水篮", "锅铲"],
+  "equipment": [
+    "大炒锅",
+    "沥水篮",
+    "锅铲"
+  ],
   "prepTime": 7,
   "cookTime": 3,
   "variant": "多咪厨房视频的蒜末 + 黄豆酱顺序，主料与调味克数为本站两人建议。",
@@ -114,6 +118,11 @@
       "type": "做法参考"
     },
     {
+      "title": "清炒罗马生菜：简调味对照",
+      "url": "https://m.xiachufang.com/recipe/104623839/",
+      "type": "差异对照"
+    },
+    {
       "title": "FoodSafety.gov：熟度与复热温度",
       "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-cooking-temperature",
       "type": "食品安全"
@@ -125,5 +134,13 @@
     }
   ],
   "scaleMode": "linear",
-  "scaleNote": "按人数换算食材；火候、尺寸与每批装锅量保持不变，人数增加时分批做。"
+  "scaleNote": "按人数换算食材；火候、尺寸与每批装锅量保持不变，人数增加时分批做。",
+  "synthesis": {
+    "title": "黄豆酱版本与清炒版本分开计算",
+    "points": [
+      "指定多咪厨房视频：蒜末与黄豆酱炒香，再下生菜。",
+      "清炒罗马生菜版调味更简单，用盐而非豆酱。",
+      "本站保留指定黄豆酱路线，不再追加清炒版的一份盐。"
+    ]
+  }
 }

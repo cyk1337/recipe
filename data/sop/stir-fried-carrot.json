@@ -1,7 +1,11 @@
 {
   "version": "1.0",
   "kicker": "GARLIC CARROTS",
-  "equipment": ["24–26 cm 带盖平底锅", "刀板", "量勺"],
+  "equipment": [
+    "24–26 cm 带盖平底锅",
+    "刀板",
+    "量勺"
+  ],
   "prepTime": 7,
   "cookTime": 15,
   "variant": "由蒜香煎胡萝卜思路整理的本站短条版。保留少量黄油提香，使用少水加盖先软化，蒜末最后加以减少焦苦。",
@@ -114,6 +118,11 @@
       "type": "技法参考"
     },
     {
+      "title": "Garlic Carrots：少水加盖路线",
+      "url": "https://www.tasteofhome.com/recipes/garlic-carrots/",
+      "type": "交叉参考"
+    },
+    {
       "title": "FoodSafety.gov：熟度与复热温度",
       "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-cooking-temperature",
       "type": "食品安全"
@@ -125,5 +134,13 @@
     }
   ],
   "scaleMode": "linear",
-  "scaleNote": "按人数换算食材；火候、尺寸与每批装锅量保持不变，人数增加时分批做。"
+  "scaleNote": "按人数换算食材；火候、尺寸与每批装锅量保持不变，人数增加时分批做。",
+  "synthesis": {
+    "title": "胡萝卜先软化，蒜香留到后段",
+    "points": [
+      "The Cook’s Treat用短条煎出焦香。",
+      "Taste of Home用少水加盖，让胡萝卜更容易软化。",
+      "本站把两种处理拆成前后阶段：先软化再收水，蒜末后下，避免长煎焦苦。"
+    ]
+  }
 }

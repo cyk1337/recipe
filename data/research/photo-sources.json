@@ -11,13 +11,13 @@
   },
   {
     "recipe": "pepper-pork",
-    "source": "https://m.dianping.com/discovery/616998123",
-    "image": "https://qcloud.dpfile.com/pc/HL-zq3H_TPqgF2slTFA_uGSthY5cYvHOF-WPKA_Gg1CyNl-Yq-8w14dGUfPcLfhuMSA7eJMy80BwuDqlQwqdglEuLYk00OmSS1IdNpm8K8sG4JN9RIm2mTKcbLtc2o2vmIU_8ZGOT1OjpJmLxG6urQ.jpg",
-    "author": "Samantha",
-    "platform": "大众点评",
-    "retrieved": "2026-12-05",
-    "local": "photos/pepper-pork-feidachu.webp",
-    "bytes": 90544
+    "source": "https://m.xiachufang.com/recipe/100379142/",
+    "image": "https://i2.chuimg.com/81db76d6888511e6b87c0242ac110003_640w_640h.jpg",
+    "author": "奚姥姥",
+    "platform": "下厨房",
+    "retrieved": "2026-12-06",
+    "local": "photos/pepper-pork-closeup.webp",
+    "bytes": 68264
   },
   {
     "recipe": "garlic-lettuce",
@@ -98,5 +98,25 @@
     "retrieved": "2026-12-06",
     "local": "photos/dry-fried-pork-editorial.webp",
     "bytes": 67130
+  },
+  {
+    "recipe": "egg-ham-pepper",
+    "source": "https://m.xiachufang.com/recipe/107067112/",
+    "image": "https://i2.chuimg.com/0b4b5b07e6f342bbbb5471be6989587b_596w_596h.jpg",
+    "author": "管我叫小谁",
+    "platform": "下厨房",
+    "retrieved": "2026-12-06",
+    "local": "photos/egg-ham-pepper.webp",
+    "bytes": 104242
+  },
+  {
+    "recipe": "egg-fried-rice",
+    "source": "https://m.xiachufang.com/recipe/105971404/",
+    "image": "https://i2.chuimg.com/23c96d15f4ec4d0bab93aa4bcdadbd56_797w_522h.jpg",
+    "author": "一只猪猪羽",
+    "platform": "下厨房",
+    "retrieved": "2026-12-06",
+    "local": "photos/egg-fried-rice.webp",
+    "bytes": 59580
   }
 ]

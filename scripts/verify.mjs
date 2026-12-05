@@ -1,11 +1,12 @@
 import assert from "node:assert/strict";
 import { readFile, readdir, stat } from "node:fs/promises";
 import { resolve, dirname } from "node:path";
+import { calculateNutrition } from "./nutrition.mjs";
 import { prepareCatalog } from "./catalog.mjs";
 const root = resolve(import.meta.dirname, ".."),
   out = resolve(root, "_site");
 const recipes = JSON.parse(await readFile(resolve(root, "data/recipes.json")));
-assert.equal(recipes.length, 10, "Every archived dish has a local recipe");
+assert.equal(recipes.length, 12, "Every archived dish has a local recipe");
 assert.equal(
   recipes.find((r) => r.id === "stir-fried-carrot").title,
   "蒜香胡萝卜",
@@ -32,21 +33,27 @@ for (const recipe of recipes) {
         `${recipe.id}: missing ${key}`,
       );
   assert(sop.references.length >= 2);
-  await stat(resolve(out, `sop/${recipe.id}-master.svg`));
+  assert(sop.synthesis?.points.length >= 2);
   const page = await readFile(
     resolve(out, `recipes/${recipe.id}/index.html`),
     "utf8",
   );
   assert.equal(
-    [...page.matchAll(/class="sop-step"/g)].length,
+    [...page.matchAll(/class="tutorial-lesson"/g)].length,
     sop.steps.length,
   );
   assert.equal(
-    [...page.matchAll(/class="prep-drawing-card"/g)].length,
+    [...page.matchAll(/class="html-prep-card"/g)].length,
     sop.preps.length,
   );
   assert(page.includes('id="sop-references"'));
-  assert(page.includes("data-blueprint-dialog"));
+  assert(page.includes("data-tutorial-data"));
+  assert(page.includes("data-nutrition-data"));
+  assert(page.includes("data-glossary"));
+  assert(
+    !/src="[^"]*sop\//.test(page),
+    "Tutorial must be live HTML, not static step art",
+  );
   if (sop.scaleMode === "fixed") assert(!page.includes("data-servings="));
   else assert.equal([...page.matchAll(/data-servings=/g)].length, 4);
 }
@@ -58,14 +65,14 @@ const catalog = prepareCatalog(
   history,
   weeks,
 );
-assert.equal(catalog.length, 10);
-assert.equal(catalog.filter((entry) => entry.cooked).length, 8);
+assert.equal(catalog.length, 12);
+assert.equal(catalog.filter((entry) => entry.cooked).length, 10);
 assert.equal(catalog.filter((entry) => entry.planned).length, 3);
 assert.deepEqual(
-  ["荤菜", "素菜", "汤羹"].map(
+  ["荤菜", "素菜", "汤羹", "主食"].map(
     (kind) => catalog.filter((entry) => entry.kind === kind).length,
   ),
-  [6, 3, 1],
+  [7, 3, 1, 1],
 );
 assert.equal(catalog.find((entry) => entry.id === "king-oyster").kind, "荤菜");
 assert(
@@ -87,7 +94,7 @@ const collection = await readFile(
   resolve(out, "collection/index.html"),
   "utf8",
 );
-assert.equal([...collection.matchAll(/data-catalog-card=/g)].length, 10);
+assert.equal([...collection.matchAll(/data-catalog-card=/g)].length, 12);
 assert(collection.includes("<h1>我的家常菜谱</h1>"));
 assert(collection.includes("data-filter-dialog"));
 assert(!collection.includes("<select"), "Catalog filters use choice buttons");
@@ -97,13 +104,19 @@ assert(
   !home.includes("data-catalog-root"),
   "Home does not duplicate the entire catalog",
 );
-assert(!home.includes('class="insight-grid"'), "Analysis has its own page");
-assert(!home.includes('class="shopping-panel"'), "Shopping has its own page");
+assert(
+  home.includes('class="insight-grid"'),
+  "Analysis belongs on weekly page",
+);
+assert(
+  home.includes('class="shopping-panel"'),
+  "Shopping belongs on weekly page",
+);
+assert(home.includes("data-weekly-nav"));
+assert(home.includes('id="nutrition"'));
 for (const [page, active] of [
   ["index.html", "./"],
   ["collection/index.html", "../collection/"],
-  ["insights/index.html", "../insights/"],
-  ["shopping/index.html", "../shopping/"],
 ]) {
   const html = await readFile(resolve(out, page), "utf8");
   assert(
@@ -143,6 +156,7 @@ for (const [name, total] of [
   ["盐", 0.3],
   ["生抽", 8],
   ["黄豆酱", 8],
+  ["玉米淀粉", 7],
 ])
   assert.equal(
     current
@@ -151,6 +165,68 @@ for (const [name, total] of [
       .reduce((n, i) => n + i.amount, 0),
     total,
   );
+const db = JSON.parse(
+  await readFile(resolve(root, "data/nutrition/food-composition.json")),
+);
+assert.equal(db.metrics.length, 24);
+assert.deepEqual(
+  [...new Set(db.metrics.map((m) => m.group))],
+  ["macro", "vitamin", "mineral"],
+);
+for (const [name, match] of Object.entries(db.mapping))
+  assert(db.foods[match.ndb], name);
+for (const food of Object.values(db.foods))
+  for (const m of db.metrics)
+    assert(
+      food.nutrients[m.key] === null || Number.isFinite(food.nutrients[m.key]),
+    );
+const model = (items) =>
+  calculateNutrition([{ title: "fixture", ingredients: items }], db);
+const egg = model([{ name: "鸡蛋", amount: 2, unit: "个" }]);
+assert.equal(egg.nutrients.energy.total, 143);
+assert.equal(egg.nutrients.protein.total, 12.56);
+assert.equal(egg.nutrients.b12.total, 0.89);
+assert.equal(egg.nutrients.folate.total, 47);
+const salt = model([{ name: "盐", amount: 0.3, unit: "克" }]);
+assert(Math.abs(salt.nutrients.sodium.total - 116.274) < 0.001);
+const rice = model([{ name: "熟米饭", amount: 300, unit: "克" }]);
+assert.equal(rice.rows[0].ndb, "20445");
+assert.equal(rice.nutrients.energy.total, 390);
+assert.equal(rice.nutrients.folate.total, 9);
+const unknown = model([{ name: "火腿肠", amount: 60, unit: "克" }]);
+assert.equal(unknown.unknown.length, 1);
+assert.equal(
+  unknown.nutrients.energy.total,
+  null,
+  "No matching data must not become zero",
+);
+const mixed = model([
+  { name: "鸡蛋", amount: 2, unit: "个" },
+  { name: "火腿肠", amount: 60, unit: "克" },
+]);
+assert.equal(mixed.nutrients.energy.total, 143);
+assert.equal(mixed.nutrients.energy.complete, false);
+const weekly = calculateNutrition(current, db);
+assert(weekly.unknown.some((i) => i.name === "黄豆酱"));
+for (const r of recipes) {
+  const m = calculateNutrition([r], db);
+  assert(m.rows.length > 0);
+  for (const n of Object.values(m.nutrients))
+    assert(n.total === null || n.total >= 0);
+}
+const altered = structuredClone(db);
+altered.foods["01123"].nutrients.vitamin_d = null;
+const missing = calculateNutrition(
+  [
+    {
+      title: "fixture",
+      ingredients: [{ name: "鸡蛋", amount: 2, unit: "个" }],
+    },
+  ],
+  altered,
+);
+assert.equal(missing.nutrients.vitamin_d.total, null);
+assert.deepEqual(missing.nutrients.vitamin_d.missing, ["鸡蛋"]);
 async function walk(dir) {
   let files = [];
   for (const entry of await readdir(dir, { withFileTypes: true })) {
