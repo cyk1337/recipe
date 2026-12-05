@@ -114,6 +114,17 @@ export function dish(key) {
     ]
       .map((p) => at(...p, mushroom))
       .join("");
+  if (key === "king-oyster") {
+    food += Array.from({ length: 22 }, (_, i) =>
+      at(
+        Math.sin(i * 7) * 70,
+        Math.cos(i * 5) * 43,
+        i * 17,
+        0.11 + (i % 3) * 0.025,
+        beef,
+      ),
+    ).join("");
+  }
   const seeds = Array.from({ length: 13 }, (_, i) =>
     at(
       Math.sin(i * 7) * 64,

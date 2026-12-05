@@ -1,0 +1,102 @@
+[
+  {
+    "id": "pepper-pork",
+    "kind": "荤菜",
+    "style": "湘味灵感",
+    "method": "炒 / 煸",
+    "foods": ["猪肉", "蔬菜"],
+    "ingredients": ["猪肉", "青椒"],
+    "taste": "鲜辣",
+    "note": "先煸椒，再合炒。完整做法参考村驴，门店配图保留费大厨风味印象。"
+  },
+  {
+    "id": "king-oyster",
+    "kind": "荤菜",
+    "style": "家常风味",
+    "method": "炒 / 煸",
+    "foods": ["肉类（未细分）", "菌菇"],
+    "ingredients": ["肉末", "杏鲍菇"],
+    "taste": "孜然香辣",
+    "note": "菌菇配肉末，先炒肉再煸菇。按原作者评论区更正图整理。"
+  },
+  {
+    "id": "di-san-xian",
+    "kind": "素菜",
+    "style": "东北家常",
+    "method": "炒 / 煸",
+    "foods": ["蔬菜", "薯类"],
+    "ingredients": ["茄子", "土豆", "青椒"],
+    "taste": "酱香",
+    "note": "茄子、土豆和青椒的经典组合；土豆同时计入薯类标签。"
+  },
+  {
+    "id": "song-fa-bak-kut-teh",
+    "kind": "汤羹",
+    "style": "新加坡潮州风味",
+    "method": "炖 / 煮",
+    "foods": ["猪肉"],
+    "ingredients": ["排骨", "蒜", "胡椒"],
+    "taste": "胡椒蒜香",
+    "note": "清汤里的胡椒与蒜香。松发官网图与官方介绍可直接查看。"
+  },
+  {
+    "id": "garlic-ribs",
+    "kind": "荤菜",
+    "style": "家常风味",
+    "method": "待补充",
+    "foods": ["猪肉"],
+    "ingredients": ["排骨", "蒜"],
+    "taste": "蒜香",
+    "note": "蒜香浓郁的排骨菜，搭一盘清爽叶菜，再配适量主食。"
+  },
+  {
+    "id": "pepper-chicken",
+    "kind": "荤菜",
+    "style": "家常风味",
+    "method": "炒 / 煸",
+    "foods": ["禽肉", "蔬菜"],
+    "ingredients": ["鸡肉", "辣椒"],
+    "taste": "香辣",
+    "note": "鸡肉配辣椒的下饭小炒，当前配图为青花椒风味参考。"
+  },
+  {
+    "id": "stir-fried-carrot",
+    "kind": "素菜",
+    "style": "家常风味",
+    "method": "炒 / 煸",
+    "foods": ["蔬菜"],
+    "ingredients": ["胡萝卜"],
+    "taste": "清甜",
+    "note": "简单的蔬菜小炒，切细丝，保留胡萝卜的清甜和口感。"
+  },
+  {
+    "id": "dry-fried-spicy-pork",
+    "kind": "荤菜",
+    "style": "家常风味",
+    "method": "炒 / 煸",
+    "foods": ["肉类（未细分）"],
+    "ingredients": ["肉丝", "辣椒"],
+    "taste": "干香微辣",
+    "note": "干香带辣的肉丝小炒，和蔬菜搭配着吃，口味更有变化。"
+  },
+  {
+    "id": "beef-eggs",
+    "kind": "荤菜",
+    "style": "茶餐厅风味",
+    "method": "炒 / 煸",
+    "foods": ["牛肉", "蛋类"],
+    "ingredients": ["牛肉", "鸡蛋"],
+    "taste": "咸鲜",
+    "note": "牛肉与滑蛋的小份搭配，逆纹切肉，中小火轻推蛋液。"
+  },
+  {
+    "id": "garlic-lettuce",
+    "kind": "素菜",
+    "style": "家常风味",
+    "method": "炒 / 煸",
+    "foods": ["蔬菜"],
+    "ingredients": ["生菜", "黄豆酱"],
+    "taste": "酱香",
+    "note": "蒜末与黄豆酱先炒香，再下生菜。采用多咪厨房指定笔记。"
+  }
+]

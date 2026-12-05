@@ -2,6 +2,7 @@ import { cp, mkdir, readFile, writeFile, rm } from "node:fs/promises";
 import { resolve, dirname, basename } from "node:path";
 import { fileURLToPath } from "node:url";
 import { recipeArt, tableArt } from "./menu-art.mjs";
+import { prepareCatalog, renderCatalog } from "./catalog.mjs";
 const root = fileURLToPath(new URL("../", import.meta.url));
 const today = new Intl.DateTimeFormat("sv-SE", {
   timeZone: "Asia/Shanghai",
@@ -78,6 +79,12 @@ for (let i = 0; i < weeks.length; i++) {
   w.recipes = w.recipeIds.map((id) => recipes.find((r) => r.id === id));
 }
 if (!weeks.length) throw Error("No published menus");
+const catalog = prepareCatalog(
+  JSON.parse(await readFile(resolve(root, "data/catalog.json"), "utf8")),
+  recipes,
+  history,
+  weeks,
+);
 const latest = weeks.at(-1),
   esc = (s) =>
     String(s).replace(
@@ -101,7 +108,7 @@ const pretty = (d) => d.replaceAll("-", ".");
 const mark =
   '<svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="17" stroke="currentColor" stroke-width="1.5"/><circle cx="20" cy="20" r="11" stroke="currentColor"/><path d="M15 24c-2-9 5-12 13-12-1 9-5 14-13 12Zm0 0 9-8" stroke="currentColor" stroke-width="1.5"/></svg>';
 const shell = ({ title, description, prefix = "./", path = "", content }) =>
-  `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f7f6ef"><meta name="description" content="${esc(description)}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${url + path}"><title>${esc(title)}</title><link rel="canonical" href="${url + path}"><link rel="icon" type="image/svg+xml" href="${prefix}icon.svg"><link rel="stylesheet" href="${prefix}style.css"><script src="${prefix}app.js" defer></script></head><body><a class="skip" href="#content">跳到内容</a><header class="mast wrap"><a class="brand" href="${prefix}">${mark}<span>周末上桌<small>THE WEEKEND TABLE</small></span></a><nav aria-label="站点导航"><a href="${prefix}#menu">本周菜单</a><a href="${prefix}#balance">搭配思路</a><a href="${prefix}#archive">往期餐桌</a><a class="nav-shop" href="${prefix}#shopping">采购清单 <span aria-hidden="true">↗</span></a></nav></header><main id="content" class="wrap">${content}</main><footer class="footer wrap"><a class="brand" href="${prefix}">${mark}<span>周末上桌<small>一餐一餐，好好吃饭。</small></span></a><p>健康优先 · 家常好做 · 有据可查</p><div>${ext("https://github.com/cyk1337/recipe", "GitHub")}<span>更新于 ${pretty(latest.date)}</span></div></footer></body></html>`;
+  `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f7f6ef"><meta name="description" content="${esc(description)}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${url + path}"><title>${esc(title)}</title><link rel="canonical" href="${url + path}"><link rel="icon" type="image/svg+xml" href="${prefix}icon.svg"><link rel="stylesheet" href="${prefix}style.css"><link rel="stylesheet" href="${prefix}catalog.css"><script src="${prefix}app.js" defer></script></head><body><a class="skip" href="#content">跳到内容</a><header class="mast wrap"><a class="brand" href="${prefix}">${mark}<span>周末上桌<small>THE WEEKEND TABLE</small></span></a><nav aria-label="站点导航"><a href="${prefix}#menu">本周菜单</a><a href="${prefix}#balance">搭配思路</a><a href="${prefix}collection/">菜谱档案</a><a class="nav-shop" href="${prefix}#shopping">采购清单 <span aria-hidden="true">↗</span></a></nav></header><main id="content" class="wrap">${content}</main><footer class="footer wrap"><a class="brand" href="${prefix}">${mark}<span>周末上桌<small>一餐一餐，好好吃饭。</small></span></a><p>健康优先 · 家常好做 · 有据可查</p><div>${ext("https://github.com/cyk1337/recipe", "GitHub")}<span>更新于 ${pretty(latest.date)}</span></div></footer></body></html>`;
 const sectionHead = (en, title, aside = "") =>
   `<div class="section-head"><div><p class="eyebrow">${en}</p><h2>${title}</h2></div>${aside}</div>`;
 const photoSource = (r) => r.photoSource || r.source;
@@ -118,7 +125,7 @@ const switcher = `<div class="segmented image-switch" role="group" aria-label="�
 const card = (r, i, prefix = "./") =>
   `<article class="recipe-card"><a class="image-link" href="${prefix}recipes/${r.id}/" aria-label="查看${r.title}做法">${image(r, prefix)}<span class="dish-number">${num(i + 1)}</span><span class="dish-tag ${r.color}">${r.tag}</span></a><div class="card-body"><div class="card-meta"><span>${r.category}</span><span>${r.minutes} 分钟 · ${r.serves}</span></div><h3><a href="${prefix}recipes/${r.id}/">${r.title}</a></h3><p>${r.blurb}</p><div class="card-note"><span aria-hidden="true">✳</span>${r.health}</div><div class="card-foot"><a href="${prefix}recipes/${r.id}/">跟着做 <span aria-hidden="true">→</span></a>${ext(photoSource(r).url, "图 / " + esc(photoSource(r).author), "credit")}</div></div></article>`;
 const menu = (w, prefix = "./") =>
-  `<section id="menu" class="section">${sectionHead("THIS WEEK’S MENU", w.status === "planned" ? "这周，就做这三道" : "做过的味道，记下来", switcher)}<div class="recipe-grid">${w.recipes.map((r, i) => card(r, i, prefix)).join("")}</div><p class="section-caption">实物图来自署名菜谱、门店实拍或指定笔记；照片与本站建议份量可能不同。辣椒炒肉展示费大厨门店实拍，生菜使用多咪厨房原笔记封面。手绘图为本站原创。</p></section>`;
+  `<section id="menu" class="section">${sectionHead("THIS WEEK’S MENU", w.status === "planned" ? "这周，就做这三道" : "做过的味道，记下来", switcher)}<div class="recipe-grid">${w.recipes.map((r, i) => card(r, i, prefix)).join("")}</div><p class="section-caption">实物图来自署名菜谱、门店实拍或指定笔记，照片与本站建议份量可能不同。点击署名查看图片出处，做法页面保留原笔记。</p></section>`;
 const blocks = (value, max, color = "green", label = "") =>
   `<span class="block-meter ${color}" role="img" aria-label="${esc(label || value + " / " + max)}">${Array.from({ length: max }, (_, i) => `<i class="${i < value ? "on" : ""}" aria-hidden="true"></i>`).join("")}</span>`;
 const minirow = (name, v, max, value, color = "green") =>
@@ -186,19 +193,12 @@ function shopping(w) {
     )}</div><div class="shop-bottom"><span data-scale-note aria-live="polite">按 2 人计算；上方分析固定为两人配方。</span><button class="button compact" type="button" data-copy-list>复制清单 <span aria-hidden="true">↗</span></button></div><p class="copy-status" data-copy-status role="status"></p></div><aside class="timeline"><p class="eyebrow">LET’S COOK</p><h3>约 35–40 分钟，依次上桌</h3><ol><li><b>先把饭煮上</b><span>糙米提前泡。洗菜、切肉，生熟刀板分开。</span></li><li><b>趁腌肉，备齐调味</b><span>牛猪肉分碗冷藏腌制；三道菜的油分别称好。</span></li><li><b>辣椒炒肉先出锅</b><span>煸椒、炒肉、合炒，先完成耐放的一盘。</span></li><li><b>滑蛋牛肉 → 生菜</b><span>蛋做熟，再炒香蒜末与黄豆酱，生菜最后下锅。</span></li></ol><p class="fine">按一口炒锅估计，含并行备菜；米饭时间依电饭煲程序而定。</p></aside></div></section>`;
 }
 const inspirations = (list, prefix = "./") =>
-  `<section id="sources" class="section inspiration">${sectionHead("GOOD RECIPES, CLEAR SOURCES", "菜谱灵感，有出处", "<p>适合这桌 ＞ 步骤清楚 ＞ 真实反馈</p>")}<div class="source-grid">${list.map((r) => `<article class="source-card"><div class="source-top"><span class="platform">${esc(r.source.platform)}</span><span>${popularity(r.source)}</span></div><h3>${ext(r.source.url, r.title)}</h3><p class="author">${r.source.author}</p><p>${r.source.reason}</p>${r.video ? ext(r.video.url, "▷ " + r.video.title + " · " + r.video.author, "video-link") : ""}</article>`).join("")}</div><div class="source-note"><div><strong>本周指定 · 多咪厨房的黄豆酱炒生菜</strong><p>小红书原笔记：约 7.46 万赞、10 万+收藏（2026.12.05 核对）。先炒蒜末与黄豆酱，再下生菜；本站建议用量另列，热度只作做法参考。</p></div>${ext("https://xhslink.cn/o/2bjlnMO40a", "看指定小红书视频", "outline-button")}</div><p class="section-caption">热度为 2026.12.05 公开页面检索快照，可能随时间变化；不同平台、不同发布时间的数字不直接排名。下厨房热度不等于小红书点赞，收藏多也不代表更健康。</p></section>`;
-const archive = () =>
-  `<section id="archive" class="section archive">${sectionHead("FROM OUR RECIPE BOX", "以前的餐桌，也值得记住", "<p>只记录确认做过的菜</p>")}${
-    weeks
-      .filter((w) => w !== latest)
-      .reverse()
-      .map(
-        (w) =>
-          `<a class="archive-card" href="weeks/${w.date}/"><div class="archive-sketch archive-photo-pair">${w.recipes.map((r) => `<img src="photos/${r.photo || r.id + ".webp"}" alt="${esc(r.title)}参考配图" width="640" height="520" loading="lazy" decoding="async">`).join("")}</div><div><p class="eyebrow">上上周 · 已做过 <time>${pretty(w.date)}</time></p><h3>${w.recordedDishes.join(" + ")}</h3><p>一荤一素，都是下饭口味。下次补一盘叶菜，让颜色与食物种类更丰富。</p></div><span class="archive-arrow" aria-hidden="true">↗</span></a>`,
-      )
-      .join("") || "<p>确认做过的菜单会留在这里。</p>"
-  }<p class="section-caption">2026.11.28 暂无记录。配图为外部实物参考，点击上方菜单可查看图片来源与复做食谱。</p>${history.length ? `<section class="undated-history" id="undated-history" aria-labelledby="undated-title"><div class="history-heading"><h3 id="undated-title">还做过这些</h3><span>${history.length} 道独立记录</span></div><p class="history-description">做过的味道，一道道留下。日期未记录，各菜独立留档。</p><ul class="history-dishes">${history.map((entry) => `<li data-history-id="${esc(entry.id)}"><article class="history-dish"><a class="history-photo" href="${esc(entry.photoSource.url)}" target="_blank" rel="noopener noreferrer" aria-label="查看${esc(entry.title)}参考图片来源：${esc(entry.photoSource.author)}"><img src="photos/${esc(entry.photo)}" alt="${esc(entry.photoSource.title)}实物参考，来自${esc(entry.photoSource.platform)} ${esc(entry.photoSource.author)}" width="${entry.photoWidth}" height="${entry.photoHeight}" loading="lazy" decoding="async"><span class="history-image-label">${esc(entry.photoSource.label)}</span></a><div class="history-dish-body"><div class="history-dish-meta"><span class="history-category">${esc(entry.category)}</span><span>已做过 · 日期未记录</span></div><h4>${esc(entry.title)}</h4><div class="history-dish-source"><span>${esc(entry.photoSource.platform)} · ${esc(entry.photoSource.author)}</span>${ext(entry.photoSource.url, "图片出处")}</div></div></article></li>`).join("")}</ul><p class="section-caption">照片为对应菜品的参考图，非自家当次成品照；松发肉骨茶使用松发官网单品图，辣椒炒鸡使用青花椒版示意。配图不代表当时的具体配方或用量。</p></section>` : ""}</section>`;
-
+  `<section id="sources" class="section inspiration">${sectionHead("GOOD RECIPES, CLEAR SOURCES", "菜谱灵感，有出处", "<p>适合这桌 ＞ 步骤清楚 ＞ 真实反馈</p>")}<div class="source-grid">${list.map((r) => `<article class="source-card"><div class="source-top"><span class="platform">${esc(r.source.platform)}</span><span>${popularity(r.source)}</span></div><h3>${ext(r.source.url, r.title)}</h3><p class="author">${r.source.author}</p><p>${r.source.reason}</p>${r.video ? ext(r.video.url, "▷ " + r.video.title + " · " + r.video.author, "video-link") : ""}</article>`).join("")}</div><div class="source-note"><div><strong>从原笔记学做法，再按食量搭配</strong><p>指定笔记已整理到相应菜谱，原方与本站建议用量分别说明。热度只作参考，肉末、酱料与油盐仍按实际配方看。</p></div><a class="outline-button" href="${prefix}collection/">浏览菜谱档案 →</a></div><p class="section-caption">热度为 2026.12.05 公开页面检索快照，可能随时间变化；不同平台、不同发布时间的数字不直接排名。下厨房热度不等于小红书点赞，收藏多也不代表更健康。</p></section>`;
+const archive = () => renderCatalog(catalog, weeks);
+const reference = (r) =>
+  r.reference
+    ? `<section class="recipe-reference" aria-label="原笔记与本站配方"><div class="reference-lead"><div><p class="eyebrow">YOUR RECIPE SOURCE / ${esc(r.source.platform)}</p><h2>${esc(r.reference.title)}</h2><p>${esc(r.reference.summary)}</p></div>${ext(r.source.url, r.video ? "观看原视频" : "打开原笔记", "outline-button")}</div><p class="reference-adaptation">${esc(r.reference.adaptation)}</p><details><summary>展开原做法要点与${r.id === "king-oyster" ? "作者更正图" : "视频封面"} <span aria-hidden="true">＋</span></summary><div class="reference-detail"><ol>${r.reference.steps.map((step) => `<li>${esc(step)}</li>`).join("")}</ol><a href="${esc(r.source.url)}" target="_blank" rel="noopener noreferrer"><img src="../../photos/${esc(r.reference.image)}" alt="${esc(r.reference.imageAlt)}" loading="lazy" decoding="async"><span>${esc(r.source.author)} · ${esc(r.source.platform)} ↗</span></a></div></details></section>`
+    : "";
 const hero = `<section class="hero"><div class="hero-copy"><p class="kicker"><span class="live-dot"></span>本周计划 <span class="kicker-line"></span><time datetime="${latest.date}">${pretty(latest.date)}</time></p><h1>有肉香，<br>也有一大盘<span>绿。</span></h1><p>${latest.intro}</p><div class="hero-actions"><a class="button" href="#menu">看看本周菜单 <span aria-hidden="true">↘</span></a><a class="quiet-link" href="#balance">为什么这样搭 <span aria-hidden="true">→</span></a></div><div class="hero-facts"><span><b>03</b> 道家常菜</span><span><b>02</b> 人共享</span><span><b>35–40</b> 分钟左右</span></div></div><figure class="hero-art"><img src="art/table.svg" width="640" height="490" alt="原创手绘：小盘滑蛋牛肉、小盘辣椒炒肉、大盘生菜和一碗杂粮饭"><figcaption><span>本周餐桌手记 / 01</span><span>少一点油，多一点绿。</span></figcaption></figure></section><div class="editor-note"><span class="note-mark" aria-hidden="true">✳</span><p><strong>这周的搭配主张</strong> 双荤做小份，蔬菜占大头；吃得满足，也给下一餐留些变化。</p><a href="#shopping">把食材带回家 <span aria-hidden="true">→</span></a></div>`;
 await rm(out, { recursive: true, force: true });
 await mkdir(out, { recursive: true });
@@ -223,15 +223,28 @@ await save(
       balance(latest) +
       matrix(latest) +
       shopping(latest) +
-      inspirations(latest.recipes) +
-      archive(),
+      archive() +
+      inspirations(latest.recipes),
+  }),
+);
+await save(
+  "collection/index.html",
+  shell({
+    title: "我的家常菜谱 · 周末上桌",
+    description:
+      "按菜品类别、食材、技法和菜系风味整理家常菜，查看做过的菜与本周计划。",
+    prefix: "../",
+    path: "collection/",
+    content:
+      `<a class="back" href="../">← 回到本周餐桌</a>` +
+      renderCatalog(catalog, weeks, { prefix: "../", standalone: true }),
   }),
 );
 for (const w of weeks) {
   const prefix = "../../",
     path = `weeks/${w.date}/`;
   const history = w.status === "cooked";
-  const content = `<a class="back" href="${prefix}#archive">← 回到餐桌记录</a><header class="page-heading"><p class="eyebrow">${history ? "已做过 · 上上周" : "本周计划"} / ${pretty(w.date)}</p><h1>${w.title}</h1><p>${w.intro}</p></header>${history ? '<aside class="record-note"><strong>做过的菜已确认，用量未记录。</strong><p>费大厨辣椒炒肉、干煸杏鲍菇。下方提供下次复做的家常调整版，不推断那一餐的营养、份量或油盐。</p></aside>' : ""}${menu(w, prefix)}<div class="history-tip"><h3>${history ? "下次复做，可以这样补齐" : "这一桌，份量比菜数更重要"}</h3><p>${history ? "加一大盘绿叶菜，配杂粮饭。杏鲍菇带来菌菇种类与口感，但不能把它当成肉蛋的蛋白质替代。辣椒炒肉优先用瘦肉，油盐单独称。" : "两道荤菜做小份，生菜给足 500 克。完整的两人份量分析和采购清单都在首页。"}</p><a class="quiet-link" href="${prefix}#balance">看看本周的搭配分析 →</a></div>${inspirations(w.recipes, prefix)}`;
+  const content = `<a class="back" href="${prefix}#archive">← 回到餐桌记录</a><header class="page-heading"><p class="eyebrow">${history ? "已做过 · 上上周" : "本周计划"} / ${pretty(w.date)}</p><h1>${w.title}</h1><p>${w.intro}</p></header>${history ? '<aside class="record-note"><strong>两道熟悉的下饭菜。</strong><p>费大厨辣椒炒肉、干煸肉末杏鲍菇。下方保留指定来源，并提供复做参考。</p></aside>' : ""}${menu(w, prefix)}<div class="history-tip"><h3>${history ? "下次复做，可以这样补齐" : "这一桌，份量比菜数更重要"}</h3><p>${history ? "这两道都含肉：辣椒炒肉配肉末杏鲍菇，复做时把肉分小份，再加一大盘叶菜和适量主食。菌菇与肉末分别看份量。" : "两道荤菜做小份，生菜给足 500 克。完整的两人份量分析和采购清单都在首页。"}</p><a class="quiet-link" href="${prefix}#balance">看看本周的搭配分析 →</a></div>${inspirations(w.recipes, prefix)}`;
   await save(
     path + "index.html",
     shell({
@@ -246,7 +259,7 @@ for (const w of weeks) {
 for (const r of recipes) {
   const prefix = "../../",
     path = `recipes/${r.id}/`;
-  const content = `<a class="back" href="${prefix}#menu">← 回到本周菜单</a><article class="recipe-detail"><header class="detail-hero"><div><p class="eyebrow">THE RECIPE / ${r.category} / ${r.minutes} MIN</p><h1>${r.title}</h1><p class="detail-blurb">${r.blurb}</p><p class="detail-meta">${r.serves} · 家常调整版</p><div class="detail-health">${r.health}</div>${switcher}</div><figure>${image(r, prefix, true)}<figcaption>${ext(photoSource(r).url, "实物图：" + esc(photoSource(r).author) + " / " + esc(photoSource(r).platform))} · 手绘：本站原创</figcaption></figure></header><div class="recipe-content"><section class="ingredients"><div class="ingredients-head"><h2>准备食材</h2><label>人数 <select data-scale aria-label="食材份量人数"><option value="1">1 人</option><option value="2" selected>2 人</option><option value="3">3 人</option><option value="4">4 人</option></select></label></div><p class="fine">基础配方为两人共享；与其他菜一起吃。</p>${r.ingredients.map((i) => `<label class="check-row"><input type="checkbox" data-check="recipe-${r.id}-${esc(i.name)}"><span>${i.name}</span><b data-amount="${i.amount}" data-unit="${i.unit}">${i.amount} ${i.unit}</b></label>`).join("")}<p class="fine">${r.ingredients.some((i) => i.name === "鸡蛋") ? "鸡蛋出现半个时先打散取用。" : ""}按人数线性换算，锅小请分批炒；步骤不随份量自动改变。</p></section><section class="instructions"><p class="eyebrow">STEP BY STEP</p><h2>下锅，慢慢来</h2><ol>${r.steps.map((s) => `<li>${s}</li>`).join("")}</ol><aside class="tip"><h3>上桌小记</h3><p>${r.tip}</p></aside><button class="outline-button print-button" type="button" data-print>打印这份食谱</button></section></div></article>${inspirations([r], prefix)}`;
+  const content = `<a class="back" href="${prefix}#menu">← 回到本周菜单</a><article class="recipe-detail"><header class="detail-hero"><div><p class="eyebrow">THE RECIPE / ${r.category} / ${r.minutes} MIN</p><h1>${r.title}</h1><p class="detail-blurb">${r.blurb}</p><p class="detail-meta">${r.serves} · 家常调整版</p><div class="detail-health">${r.health}</div>${switcher}</div><figure>${image(r, prefix, true)}<figcaption>${ext(photoSource(r).url, "实物图：" + esc(photoSource(r).author) + " / " + esc(photoSource(r).platform))} · 手绘：本站原创</figcaption></figure></header>${reference(r)}<div class="recipe-content"><section class="ingredients"><div class="ingredients-head"><h2>准备食材</h2><label>人数 <select data-scale aria-label="食材份量人数"><option value="1">1 人</option><option value="2" selected>2 人</option><option value="3">3 人</option><option value="4">4 人</option></select></label></div><p class="fine">基础配方为两人共享；与其他菜一起吃。</p>${r.ingredients.map((i) => `<label class="check-row"><input type="checkbox" data-check="recipe-${r.id}-${esc(i.name)}"><span>${i.name}</span><b data-amount="${i.amount}" data-unit="${i.unit}">${i.amount} ${i.unit}</b></label>`).join("")}<p class="fine">${r.ingredients.some((i) => i.name === "鸡蛋") ? "鸡蛋出现半个时先打散取用。" : ""}按人数线性换算，锅小请分批炒；步骤不随份量自动改变。</p></section><section class="instructions"><p class="eyebrow">STEP BY STEP</p><h2>下锅，慢慢来</h2><ol>${r.steps.map((s) => `<li>${s}</li>`).join("")}</ol><aside class="tip"><h3>上桌小记</h3><p>${r.tip}</p></aside><button class="outline-button print-button" type="button" data-print>打印这份食谱</button></section></div></article>${inspirations([r], prefix)}`;
   await save(
     path + "index.html",
     shell({
@@ -270,7 +283,10 @@ await save(
 );
 const paths = weeks
   .map((w) => `weeks/${w.date}/`)
-  .concat(recipes.map((r) => `recipes/${r.id}/`));
+  .concat(
+    recipes.map((r) => `recipes/${r.id}/`),
+    "collection/",
+  );
 await save(
   "sitemap.xml",
   `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${["", ...paths].map((p) => `<url><loc>${url + p}</loc></url>`).join("")}</urlset>`,

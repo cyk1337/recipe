@@ -1,10 +1,54 @@
 import assert from "node:assert/strict";
 import { readFile, readdir, stat } from "node:fs/promises";
 import { resolve, dirname } from "node:path";
+import { prepareCatalog } from "./catalog.mjs";
 const root = resolve(import.meta.dirname, ".."),
   out = resolve(root, "_site");
 const recipes = JSON.parse(await readFile(resolve(root, "data/recipes.json")));
 const weeks = JSON.parse(await readFile(resolve(root, "data/weeks.json")));
+const history = JSON.parse(await readFile(resolve(root, "data/history.json")));
+const catalog = prepareCatalog(
+  JSON.parse(await readFile(resolve(root, "data/catalog.json"))),
+  recipes,
+  history,
+  weeks,
+);
+assert.equal(catalog.length, 10);
+assert.equal(catalog.filter((entry) => entry.cooked).length, 8);
+assert.equal(catalog.filter((entry) => entry.planned).length, 3);
+assert.deepEqual(
+  ["荤菜", "素菜", "汤羹"].map(
+    (kind) => catalog.filter((entry) => entry.kind === kind).length,
+  ),
+  [6, 3, 1],
+);
+assert.equal(catalog.find((entry) => entry.id === "king-oyster").kind, "荤菜");
+assert(
+  catalog
+    .find((entry) => entry.id === "song-fa-bak-kut-teh")
+    .foods.includes("猪肉"),
+);
+assert.equal(
+  catalog.find((entry) => entry.id === "garlic-ribs").method,
+  "待补充",
+);
+assert(history.every((entry) => entry.cookedOn === null));
+assert.equal(
+  recipes.find((r) => r.id === "pepper-pork").source.url,
+  "https://xhslink.cn/o/8R1rqFNdbJN",
+);
+assert.equal(
+  recipes.find((r) => r.id === "king-oyster").source.url,
+  "https://xhslink.cn/o/AcKfNdpUgKQ",
+);
+const collection = await readFile(
+  resolve(out, "collection/index.html"),
+  "utf8",
+);
+assert.equal([...collection.matchAll(/data-catalog-card=/g)].length, 10);
+assert(collection.includes("<h1>我的家常菜谱</h1>"));
+for (const removed of ["有些日子记不清", "以下每道菜单独记录", "日期未记录"])
+  assert(!collection.includes(removed));
 const current = weeks
   .find((w) => w.date === "2026-12-05")
   .recipeIds.map((id) => recipes.find((r) => r.id === id));
@@ -14,7 +58,7 @@ assert.deepEqual(
 );
 assert.deepEqual(weeks.find((w) => w.date === "2026-11-21").recordedDishes, [
   "费大厨辣椒炒肉",
-  "干煸杏鲍菇",
+  "干煸肉末杏鲍菇",
 ]);
 assert(
   !weeks.some((w) => w.date === "2026-11-28"),
