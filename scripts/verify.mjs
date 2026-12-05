@@ -47,6 +47,29 @@ const collection = await readFile(
 );
 assert.equal([...collection.matchAll(/data-catalog-card=/g)].length, 10);
 assert(collection.includes("<h1>我的家常菜谱</h1>"));
+assert(collection.includes("data-filter-dialog"));
+assert(!collection.includes("<select"), "Catalog filters use choice buttons");
+assert(collection.includes('role="tablist"'));
+const home = await readFile(resolve(out, "index.html"), "utf8");
+assert(
+  !home.includes("data-catalog-root"),
+  "Home does not duplicate the entire catalog",
+);
+assert(!home.includes('class="insight-grid"'), "Analysis has its own page");
+assert(!home.includes('class="shopping-panel"'), "Shopping has its own page");
+for (const [page, active] of [
+  ["index.html", "./"],
+  ["collection/index.html", "../collection/"],
+  ["insights/index.html", "../insights/"],
+  ["shopping/index.html", "../shopping/"],
+]) {
+  const html = await readFile(resolve(out, page), "utf8");
+  assert(
+    html.includes(`href="${active}" aria-current="page"`),
+    `Active navigation for ${page}`,
+  );
+  assert.equal([...html.matchAll(/aria-current="page"/g)].length, 1);
+}
 for (const removed of ["有些日子记不清", "以下每道菜单独记录", "日期未记录"])
   assert(!collection.includes(removed));
 const current = weeks
@@ -99,6 +122,11 @@ for (const page of pages) {
   const html = await readFile(page, "utf8");
   const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]);
   assert.equal(ids.length, new Set(ids).size, "Duplicate IDs in " + page);
+  for (const match of html.matchAll(/aria-controls="([^"]+)"/g))
+    assert(
+      ids.includes(match[1]),
+      `Missing control target ${match[1]} in ${page}`,
+    );
   for (const match of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
     const raw = match[1].replaceAll("&amp;", "&");
     if (/^(https?:|data:|mailto:)/.test(raw)) continue;
