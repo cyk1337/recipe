@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cyk1337.github.io/recipe/sitemap.xml
