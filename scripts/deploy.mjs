@@ -54,7 +54,7 @@ try {
   }
   await cp(resolve(root, "_site"), temp, { recursive: true });
   run("git", ["add", "--all"], temp);
-  if (run("git", ["status", "--porcelain"]))
+  if (run("git", ["status", "--porcelain"], temp))
     run(
       "git",
       ["commit", "-m", `Publish weekend menu from ${sha.slice(0, 7)}`],
