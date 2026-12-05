@@ -74,6 +74,7 @@ try {
       source: { branch: "gh-pages", path: "/" },
     }),
   );
+  run("gh", ["api", "--method", "POST", `repos/${repo}/pages/builds`]);
   console.log(
     JSON.stringify(
       {
