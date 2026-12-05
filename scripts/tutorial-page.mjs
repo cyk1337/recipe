@@ -17,6 +17,7 @@ export function renderTutorial(
       popularity:
         ref.url === r.source.url
           ? [
+              r.source.rating ? `${r.source.rating} / 10 分` : "",
               r.source.likes ? `${r.source.likes} 赞` : "",
               r.source.saves ? `${r.source.saves} 收藏` : "",
               r.source.cooks ? `${r.source.cooks} 做过` : "",

@@ -128,5 +128,45 @@
     "retrieved": "2026-12-06",
     "local": "photos/huang-men-ji.webp",
     "bytes": 162292
+  },
+  {
+    "recipe": "broccoli-shrimp",
+    "source": "https://m.xiachufang.com/recipe/106838722/",
+    "image": "https://i2.chuimg.com/ff40849408354df88abb2cb5068b405f_768w_1024h.jpg",
+    "author": "幸运儿宝贝",
+    "platform": "下厨房",
+    "retrieved": "2026-12-06",
+    "local": "photos/broccoli-shrimp.webp",
+    "bytes": 115544
+  },
+  {
+    "recipe": "homestyle-tofu",
+    "source": "https://m.xiachufang.com/recipe/263049/",
+    "image": "https://i2.chuimg.com/822bdc40873411e6b87c0242ac110003_690w_460h.jpg",
+    "author": "olivia85",
+    "platform": "下厨房",
+    "retrieved": "2026-12-06",
+    "local": "photos/homestyle-tofu.webp",
+    "bytes": 62546
+  },
+  {
+    "recipe": "shiitake-bok-choy",
+    "source": "https://m.xiachufang.com/recipe/104383657/",
+    "image": "https://i2.chuimg.com/ee51725afd1846dbab6dcdd78111666e_2668w_2000h.jpg",
+    "author": "春风十里不如你520",
+    "platform": "下厨房",
+    "retrieved": "2026-12-06",
+    "local": "photos/shiitake-bok-choy.webp",
+    "bytes": 85980
+  },
+  {
+    "recipe": "steamed-sea-bass",
+    "source": "https://m.xiachufang.com/recipe/103561153/",
+    "image": "https://i2.chuimg.com/6e2aea46a4484af7ba3d3927fe3354f6_960w_639h.jpg",
+    "author": "胶P糖",
+    "platform": "下厨房",
+    "retrieved": "2026-12-06",
+    "local": "photos/steamed-sea-bass.webp",
+    "bytes": 98766
   }
 ]

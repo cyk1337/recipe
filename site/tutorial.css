@@ -1794,3 +1794,160 @@ body[data-home="true"] #shopping {
     padding-left: 11px;
   }
 }
+.source-feedback {
+  display: block;
+  margin-top: 14px;
+  padding: 11px 13px;
+  background: #ecf0e4;
+  border-radius: 6px;
+}
+.source-feedback:hover {
+  background: #e4ebd9;
+}
+.source-feedback > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  align-items: baseline;
+}
+.source-feedback > div > span {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+.source-feedback b {
+  font-size: 16px;
+  font-weight: 550;
+  color: var(--green);
+  font-variant-numeric: tabular-nums;
+}
+.source-feedback small {
+  font-size: 10px;
+  color: var(--muted);
+}
+.source-feedback .feedback-rating b {
+  font:
+    23px/1 Georgia,
+    serif;
+}
+.source-feedback p {
+  margin-top: 6px;
+  font-size: 10px;
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  justify-content: space-between;
+}
+.recommendation-method {
+  margin: -6px 0 17px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.recommendation-method summary {
+  cursor: pointer;
+  padding-block: 5px;
+  width: max-content;
+}
+.recommendation-method summary span {
+  margin-left: 15px;
+}
+.recommendation-method p {
+  max-width: 860px;
+  line-height: 1.9;
+  padding-top: 6px;
+}
+@media (max-width: 650px) {
+  .source-feedback {
+    margin-top: 12px;
+  }
+  .source-feedback b {
+    font-size: 15px;
+  }
+  .source-feedback > div {
+    gap: 17px;
+  }
+  .recommendation-method {
+    font-size: 11px;
+  }
+}
+.cut-tofu i {
+  width: 34px;
+  height: 32px;
+  border-radius: 3px;
+  background: #f0dfab;
+  border: 1px solid #b8a372;
+}
+.form-pan .cut-tofu i,
+.form-simmer .cut-tofu i,
+.form-plate .cut-tofu i {
+  border-bottom: 4px solid #bd8e46;
+  background: #e4c47c;
+}
+.cut-shrimp i {
+  width: 25px;
+  height: 31px;
+  border: 6px solid #e4ad8c;
+  border-right-color: transparent;
+  background: none;
+  border-radius: 50%;
+  box-shadow: none;
+}
+.cut-broccoli i {
+  width: 29px;
+  height: 30px;
+  background: #91b578;
+  border: 2px solid #73995b;
+  border-radius: 45% 55% 30% 35%;
+  box-shadow: 0 10px 0 -6px #afc38b;
+}
+.cut-broccoli i::after {
+  content: "";
+  position: absolute;
+  width: 7px;
+  height: 17px;
+  background: #9bb981;
+  left: 9px;
+  top: 23px;
+  border: 1px solid #78915d;
+  border-top: 0;
+}
+.cut-fish i {
+  display: none;
+}
+.cut-fish i:first-child,
+.form-whole .cut-fish i:first-child {
+  display: block;
+  width: 88px;
+  height: 42px;
+  left: 8px;
+  top: 18px;
+  border-radius: 50%;
+  background: repeating-linear-gradient(
+    110deg,
+    #c8d1c4 0 12px,
+    #93a899 12px 13px
+  );
+  border: 1px solid #708775;
+  transform: rotate(-10deg);
+}
+.cut-fish i:first-child::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 14px;
+  width: 5px;
+  height: 5px;
+  background: #506656;
+  border-radius: 50%;
+}
+.cut-fish i:first-child::after {
+  content: "";
+  position: absolute;
+  right: -20px;
+  top: 4px;
+  width: 25px;
+  height: 29px;
+  clip-path: polygon(0 50%, 100% 0, 100% 100%);
+  background: #9cab95;
+}

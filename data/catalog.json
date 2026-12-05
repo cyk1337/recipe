@@ -216,5 +216,73 @@
     ],
     "taste": "酱香",
     "note": "提前冷藏泡菇，先煎后焖，青椒后下。"
+  },
+  {
+    "id": "broccoli-shrimp",
+    "kind": "荤菜",
+    "style": "家常风味",
+    "method": "炒 / 煸",
+    "foods": [
+      "鱼虾",
+      "蔬菜"
+    ],
+    "ingredients": [
+      "虾仁",
+      "西兰花",
+      "蒜"
+    ],
+    "taste": "咸鲜",
+    "note": "分开控制虾与花球的熟度"
+  },
+  {
+    "id": "homestyle-tofu",
+    "kind": "素菜",
+    "style": "家常风味",
+    "method": "炒 / 煸",
+    "foods": [
+      "大豆制品",
+      "蛋类",
+      "蔬菜"
+    ],
+    "ingredients": [
+      "豆腐",
+      "青红椒",
+      "鸡蛋"
+    ],
+    "taste": "酱香",
+    "note": "先耐心煎成形，再少量薄汁入味"
+  },
+  {
+    "id": "shiitake-bok-choy",
+    "kind": "素菜",
+    "style": "家常风味",
+    "method": "炒 / 煸",
+    "foods": [
+      "蔬菜",
+      "菌菇"
+    ],
+    "ingredients": [
+      "上海青",
+      "鲜香菇",
+      "蒜"
+    ],
+    "taste": "蒜香",
+    "note": "叶菜短时加热，菌菇先单独炒熟"
+  },
+  {
+    "id": "steamed-sea-bass",
+    "kind": "荤菜",
+    "style": "粤式清蒸",
+    "method": "蒸",
+    "foods": [
+      "鱼虾"
+    ],
+    "ingredients": [
+      "鲈鱼",
+      "姜",
+      "葱"
+    ],
+    "taste": "咸鲜",
+    "note": "锅里先有足够蒸汽，再看鱼的中心熟度"
   }
 ]

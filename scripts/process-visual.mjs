@@ -1,6 +1,34 @@
 import { esc } from "./presentation.mjs";
 // Each pair describes a real change of form or cooking state, independent of artwork files.
 const routes = {
+  "steamed-sea-bass": [
+    ["fish:whole", "fish:whole"],
+    ["fish:whole", "fish:plate"],
+    ["fish:plate", "fish:steam"],
+    ["sauce:liquid", "sauce:pot"],
+    ["fish:steam", "fish:plate"],
+  ],
+  "broccoli-shrimp": [
+    ["broccoli:whole", "broccoli:pieces"],
+    ["broccoli:pieces", "broccoli:pot"],
+    ["shrimp:pieces", "shrimp:pan"],
+    ["broccoli:pieces", "shrimp:pan"],
+    ["shrimp:pan", "shrimp:plate"],
+  ],
+  "homestyle-tofu": [
+    ["tofu:whole", "tofu:slices"],
+    ["tofu:slices", "tofu:pan"],
+    ["pepper:pieces", "pepper:pan"],
+    ["tofu:pan", "tofu:simmer"],
+    ["tofu:simmer", "tofu:plate"],
+  ],
+  "shiitake-bok-choy": [
+    ["lettuce:whole", "lettuce:pieces"],
+    ["lettuce:pieces", "lettuce:pot"],
+    ["shiitake:slices", "shiitake:pan"],
+    ["lettuce:pieces", "shiitake:pan"],
+    ["shiitake:pan", "lettuce:plate"],
+  ],
   "beef-eggs": [
     ["beef:whole", "beef:slices"],
     ["beef:slices", "beef:coat"],

@@ -1215,5 +1215,350 @@
       "确认鸡与胡萝卜熟后再加入青椒，开盖翻煮到椒片略软、有香气。喜欢微辣用螺丝椒，怕辣用甜椒，份量不变。",
       "锅里汁多时开盖短时收汁，留能裹住食材的一层薄汁。尝味后即出锅，配一大盘叶菜和适量米饭。此配方不含主食，米饭另按食量准备。"
     ]
+  },
+  {
+    "id": "broccoli-shrimp",
+    "title": "西兰花虾仁",
+    "category": "荤菜",
+    "minutes": 20,
+    "serves": "2 人共享",
+    "art": "plate",
+    "color": "clay",
+    "tag": "咸鲜",
+    "blurb": "西兰花先短焯，虾仁分开炒熟，最后用薄汁合锅。",
+    "cardSummary": "西兰花先短焯，虾仁分开炒熟，最后用薄汁合锅。",
+    "role": "搭配米饭和一份清淡汤，通常不必再配第二大份肉。",
+    "health": "用虾替换部分红肉，一盘同时安排蔬菜；不把原菜谱的减脂标题当作效果承诺。",
+    "vegetables": 300,
+    "animal": 200,
+    "oil": 8,
+    "spice": 0,
+    "difficulty": 2,
+    "notes": "分开控制虾与花球的熟度",
+    "ingredients": [
+      {
+        "name": "虾仁",
+        "amount": 200,
+        "unit": "克"
+      },
+      {
+        "name": "西兰花",
+        "amount": 300,
+        "unit": "克"
+      },
+      {
+        "name": "蒜",
+        "amount": 10,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 8,
+        "unit": "克"
+      },
+      {
+        "name": "生抽",
+        "amount": 5,
+        "unit": "克"
+      },
+      {
+        "name": "玉米淀粉",
+        "amount": 2,
+        "unit": "克"
+      },
+      {
+        "name": "清水",
+        "amount": 30,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "西兰花分小朵后流水清洗；粗梗去硬皮切片。虾仁去虾线，解冻后用厨房纸吸水；蒜切末，水淀粉与生抽调匀。",
+      "一锅清水煮沸，下西兰花短焯至鲜绿、粗梗仍有轻微阻力，捞起充分沥干。本站焯水不额外加油盐。",
+      "锅中下8 g油，先用一半蒜末短炒出香，再下虾仁单层摊开，翻面。虾肉中心应达到63°C，肉质由半透明变为珠白不透明。",
+      "加入沥干西兰花和剩余蒜末。重新搅匀料汁，分次淋入并翻拌，沸起到汁略透明、只薄薄附着。",
+      "确认虾熟透、西兰花达到喜欢的软硬即装盘。原方有盐与鸡粉，本站只用5 g生抽调咸味。"
+    ],
+    "tip": "本站为两人家庭配方，参考热度属于原作者版本。",
+    "photo": "broccoli-shrimp.webp",
+    "source": {
+      "platform": "下厨房",
+      "author": "幸运儿宝贝",
+      "title": "西兰花炒虾仁",
+      "url": "https://m.xiachufang.com/recipe/106838722/",
+      "image": "https://i2.chuimg.com/ff40849408354df88abb2cb5068b405f_768w_1024h.jpg",
+      "saves": "23.8 万",
+      "cooks": "1613",
+      "checked": "2026-12-06"
+    },
+    "photoSource": {
+      "platform": "下厨房",
+      "author": "幸运儿宝贝",
+      "title": "西兰花炒虾仁",
+      "url": "https://m.xiachufang.com/recipe/106838722/",
+      "image": "https://i2.chuimg.com/ff40849408354df88abb2cb5068b405f_768w_1024h.jpg",
+      "saves": "23.8 万",
+      "cooks": "1613",
+      "checked": "2026-12-06"
+    }
+  },
+  {
+    "id": "homestyle-tofu",
+    "title": "家常豆腐",
+    "category": "素菜",
+    "minutes": 25,
+    "serves": "2 人共享",
+    "art": "plate",
+    "color": "green",
+    "tag": "酱香",
+    "blurb": "豆腐薄蘸蛋液煎至浅金，配椒块和薄芡，外香内嫩。",
+    "cardSummary": "豆腐薄蘸蛋液煎至浅金，配椒块和薄芡，外香内嫩。",
+    "role": "配一盘叶菜和适量主食；如果还做荤菜，豆腐与肉都用小份。",
+    "health": "把豆制品纳入蛋白来源；此版含鸡蛋，不适合严格纯素。钙含量取决于豆腐凝固剂。",
+    "vegetables": 150,
+    "animal": 50,
+    "oil": 10,
+    "spice": 0,
+    "difficulty": 2,
+    "notes": "先耐心煎成形，再少量薄汁入味",
+    "ingredients": [
+      {
+        "name": "北豆腐",
+        "amount": 300,
+        "unit": "克"
+      },
+      {
+        "name": "青红椒",
+        "amount": 150,
+        "unit": "克"
+      },
+      {
+        "name": "鸡蛋",
+        "amount": 1,
+        "unit": "个"
+      },
+      {
+        "name": "蒜",
+        "amount": 10,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 10,
+        "unit": "克"
+      },
+      {
+        "name": "生抽",
+        "amount": 8,
+        "unit": "克"
+      },
+      {
+        "name": "玉米淀粉",
+        "amount": 2,
+        "unit": "克"
+      },
+      {
+        "name": "清水",
+        "amount": 80,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "豆腐沥水，用厨房纸轻按吸干，切1 cm厚片；青红椒洗净切块，蒜切末。鸡蛋打散，淀粉与20 ml冷水另调。",
+      "不粘锅加8 g油，豆腐逐片薄蘸蛋液后入锅，单层煎到边缘定形、能轻推再翻面，两面浅金盛出。",
+      "余2 g油短炒蒜末，加入椒块翻炒到略软，再放豆腐。倒入8 g生抽与60 ml清水，用推拌代替猛翻。",
+      "轻轻推匀，剩余蛋液沿空隙倒入，煨到全部凝固。含蛋菜中心达到71°C；将水淀粉再搅匀，分次加到汤汁略亮。",
+      "达到熟度后关火装盘。本站省去原方木耳和重叠酱料，保留蛋煎豆腐与椒块的核心做法。"
+    ],
+    "tip": "本站为两人家庭配方，参考热度属于原作者版本。",
+    "photo": "homestyle-tofu.webp",
+    "source": {
+      "platform": "下厨房",
+      "author": "olivia85",
+      "title": "家常豆腐",
+      "url": "https://m.xiachufang.com/recipe/263049/",
+      "image": "https://i2.chuimg.com/822bdc40873411e6b87c0242ac110003_690w_460h.jpg",
+      "saves": "35.8 万",
+      "cooks": "7007",
+      "checked": "2026-12-06"
+    },
+    "photoSource": {
+      "platform": "下厨房",
+      "author": "olivia85",
+      "title": "家常豆腐",
+      "url": "https://m.xiachufang.com/recipe/263049/",
+      "image": "https://i2.chuimg.com/822bdc40873411e6b87c0242ac110003_690w_460h.jpg",
+      "saves": "35.8 万",
+      "cooks": "7007",
+      "checked": "2026-12-06"
+    }
+  },
+  {
+    "id": "shiitake-bok-choy",
+    "title": "香菇青菜",
+    "category": "素菜",
+    "minutes": 18,
+    "serves": "2 人共享",
+    "art": "plate",
+    "color": "green",
+    "tag": "蒜香",
+    "blurb": "上海青短焯、鲜香菇炒软，再用少量薄汁合在一起。",
+    "cardSummary": "上海青短焯、鲜香菇炒软，再用少量薄汁合在一起。",
+    "role": "配鱼、鸡肉或豆腐与适量主食；这盘菌菇不是荤菜的蛋白等量替代。",
+    "health": "补充深绿叶菜与菌菇的变化；香菇单独计入菌菇，不替代叶菜份量。",
+    "vegetables": 350,
+    "animal": 0,
+    "oil": 8,
+    "spice": 0,
+    "difficulty": 2,
+    "notes": "叶菜短时加热，菌菇先单独炒熟",
+    "ingredients": [
+      {
+        "name": "上海青",
+        "amount": 350,
+        "unit": "克"
+      },
+      {
+        "name": "鲜香菇",
+        "amount": 150,
+        "unit": "克"
+      },
+      {
+        "name": "蒜",
+        "amount": 10,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 8,
+        "unit": "克"
+      },
+      {
+        "name": "生抽",
+        "amount": 5,
+        "unit": "克"
+      },
+      {
+        "name": "玉米淀粉",
+        "amount": 2,
+        "unit": "克"
+      },
+      {
+        "name": "清水",
+        "amount": 40,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "上海青逐片流水洗，尤其根部缝隙；粗梗纵切。鲜香菇洗净去硬蒂，切4–5 mm片；蒜切末。",
+      "清水烧沸，先放较硬菜梗，再放叶片；略软即捞出沥干。此处不额外加盐或油。",
+      "锅中8 g油，蒜末短炒出香后下鲜菇片。翻炒至菇片变软、释放的水分开始减少。",
+      "倒入沥干青菜，料汁再次搅匀后分次淋入。轻翻到汁沸起略透明，只需附着薄层。",
+      "菜热透就装盘，与荤菜或豆腐同桌。原方整菇可摆盘，本站切片更容易炒匀。"
+    ],
+    "tip": "本站为两人家庭配方，参考热度属于原作者版本。",
+    "photo": "shiitake-bok-choy.webp",
+    "source": {
+      "platform": "下厨房",
+      "author": "i墙头上的猫",
+      "title": "蚝油香菇小油菜",
+      "url": "https://m.xiachufang.com/recipe/100481783/",
+      "image": "https://i2.chuimg.com/666629bc88ff11e6b87c0242ac110003_640w_640h.jpg",
+      "saves": "20.4 万",
+      "cooks": "2901",
+      "checked": "2026-12-06",
+      "rating": "8.1",
+      "ratingSource": "https://m.xiachufang.com/category/1003488/",
+      "ratingEvidence": "蚝油香菇小油菜 评分 8.1 2901人做过 /recipe/100481783/"
+    },
+    "photoSource": {
+      "platform": "下厨房",
+      "author": "春风十里不如你520",
+      "title": "上海青炒香菇",
+      "url": "https://m.xiachufang.com/recipe/104383657/",
+      "image": "https://i2.chuimg.com/ee51725afd1846dbab6dcdd78111666e_2668w_2000h.jpg",
+      "saves": "15.0 万",
+      "cooks": "609",
+      "checked": "2026-12-06"
+    }
+  },
+  {
+    "id": "steamed-sea-bass",
+    "title": "清蒸鲈鱼",
+    "category": "荤菜",
+    "minutes": 25,
+    "serves": "2 人共享",
+    "art": "plate",
+    "color": "clay",
+    "tag": "咸鲜",
+    "blurb": "葱姜垫底，水沸再蒸；以最厚处熟度验收，最后少量热汁提鲜。",
+    "cardSummary": "葱姜垫底，水沸再蒸；以最厚处熟度验收，最后少量热汁提鲜。",
+    "role": "配香菇青菜与适量米饭；鱼肉有蛋白来源，叶菜另给足。",
+    "health": "用蒸制替换一次煎炒，增加鱼类选择；用量按整条带骨鱼记录，不虚算可食鱼肉营养。",
+    "vegetables": 0,
+    "animal": null,
+    "oil": 5,
+    "spice": 0,
+    "difficulty": 2,
+    "notes": "锅里先有足够蒸汽，再看鱼的中心熟度",
+    "ingredients": [
+      {
+        "name": "处理净鲈鱼（带骨）",
+        "amount": 500,
+        "unit": "克"
+      },
+      {
+        "name": "姜",
+        "amount": 15,
+        "unit": "克"
+      },
+      {
+        "name": "小葱",
+        "amount": 15,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 5,
+        "unit": "克"
+      },
+      {
+        "name": "生抽",
+        "amount": 8,
+        "unit": "克"
+      },
+      {
+        "name": "清水",
+        "amount": 20,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "检查已去鳞鳃内脏的鲈鱼，腹腔清理干净，轻柔洗净后沥干。厚肉处浅划2–3刀。葱姜按垫底和收尾分成两份。",
+      "盘底铺葱段姜片，鱼放上，腹腔放少量姜丝。蒸锅加足水烧沸，水位低于蒸架。本站不额外腌盐、料酒或剁椒。",
+      "水沸后放鱼，加盖蒸。约500 g鱼从8分钟起用细探针测最厚肉处，避开骨头；达到63°C再出锅。时间只作检查起点。",
+      "戴隔热手套取盘，按口味倒去盘中部分蒸汁，去掉老姜葱。另用小锅把8 g生抽与20 ml水煮沸，沿盘边加入。",
+      "撒新鲜葱丝，5 g油在小锅温热至有流动性即可淋到葱丝，不需要烧冒烟。及时上桌，分鱼肉时逐口留意鱼刺。"
+    ],
+    "tip": "本站为两人家庭配方，参考热度属于原作者版本。",
+    "photo": "steamed-sea-bass.webp",
+    "source": {
+      "platform": "下厨房",
+      "author": "薄灰o",
+      "title": "清蒸鲈鱼",
+      "url": "https://m.xiachufang.com/recipe/45142/",
+      "image": "https://i2.chuimg.com/41c33bbbfd824a2088402d36c9c1b38f_748w_598h.jpg",
+      "saves": "1.9 万",
+      "cooks": "428",
+      "checked": "2026-12-06"
+    },
+    "photoSource": {
+      "platform": "下厨房",
+      "author": "胶P糖",
+      "title": "清蒸鲈鱼：成品近景",
+      "url": "https://m.xiachufang.com/recipe/103561153/",
+      "image": "https://i2.chuimg.com/6e2aea46a4484af7ba3d3927fe3354f6_960w_639h.jpg",
+      "checked": "2026-12-06"
+    }
   }
 ]

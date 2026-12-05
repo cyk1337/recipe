@@ -6,7 +6,7 @@ import { prepareCatalog } from "./catalog.mjs";
 const root = resolve(import.meta.dirname, ".."),
   out = resolve(root, "_site");
 const recipes = JSON.parse(await readFile(resolve(root, "data/recipes.json")));
-assert.equal(recipes.length, 13, "Every archived dish has a local recipe");
+assert.equal(recipes.length, 17, "Every archived dish has a local recipe");
 assert.equal(
   recipes.find((r) => r.id === "stir-fried-carrot").title,
   "蒜香胡萝卜丝",
@@ -65,14 +65,14 @@ const catalog = prepareCatalog(
   history,
   weeks,
 );
-assert.equal(catalog.length, 13);
+assert.equal(catalog.length, 17);
 assert.equal(catalog.filter((entry) => entry.cooked).length, 10);
 assert.equal(catalog.filter((entry) => entry.planned).length, 3);
 assert.deepEqual(
   ["荤菜", "素菜", "汤羹", "主食"].map(
     (kind) => catalog.filter((entry) => entry.kind === kind).length,
   ),
-  [8, 3, 1, 1],
+  [10, 5, 1, 1],
 );
 assert.equal(catalog.find((entry) => entry.id === "king-oyster").kind, "荤菜");
 assert(
@@ -110,11 +110,31 @@ const recommendationPage = await readFile(
   resolve(out, "recommendations/index.html"),
   "utf8",
 );
-assert.equal([...recommendationPage.matchAll(/data-catalog-card=/g)].length, 3);
+assert.equal([...recommendationPage.matchAll(/data-catalog-card=/g)].length, 7);
 assert(recommendationPage.includes('data-catalog-card="huang-men-ji"'));
 assert(!collection.includes('data-catalog-card="huang-men-ji"'));
 assert(!collection.includes('data-catalog-card="beef-eggs"'));
 assert(!recommendationPage.includes('data-catalog-card="pepper-pork"'));
+for (const id of [
+  "steamed-sea-bass",
+  "broccoli-shrimp",
+  "homestyle-tofu",
+  "shiitake-bok-choy",
+]) {
+  const recipe = recipes.find((r) => r.id === id);
+  assert(recipe.source.saves && recipe.source.cooks && recipe.source.checked);
+  assert(recommendationPage.includes(`data-catalog-card="${id}"`));
+  assert(!collection.includes(`data-catalog-card="${id}"`));
+}
+assert.equal(
+  [...recommendationPage.matchAll(/class="source-feedback"/g)].length,
+  7,
+);
+const rated = recipes.find((r) => r.id === "shiitake-bok-choy").source;
+assert.equal(rated.rating, "8.1");
+assert(
+  rated.ratingSource && rated.ratingEvidence.includes("/recipe/100481783/"),
+);
 const carrot = recipes.find((r) => r.id === "stir-fried-carrot");
 assert(carrot.ingredients.every((i) => i.name !== "无盐黄油"));
 assert(carrot.steps.some((s) => s.includes("2 mm")));
@@ -141,7 +161,7 @@ for (const r of recipes) {
       stepMedia++;
     }
 }
-assert.equal(stepMedia, 5);
+assert.equal(stepMedia, 6);
 const home = await readFile(resolve(out, "index.html"), "utf8");
 assert(
   !home.includes("data-catalog-root"),
@@ -262,6 +282,15 @@ for (const r of recipes) {
   for (const n of Object.values(m.nutrients))
     assert(n.total === null || n.total >= 0);
 }
+const fish = calculateNutrition(
+  [recipes.find((r) => r.id === "steamed-sea-bass")],
+  db,
+);
+assert(fish.unknown.some((i) => i.name === "处理净鲈鱼（带骨）"));
+assert.equal(fish.nutrients.protein.complete, false);
+const shrimp = model([{ name: "虾仁", amount: 200, unit: "克" }]);
+assert.equal(shrimp.rows[0].grams, 200);
+assert(shrimp.nutrients.protein.total > 20);
 const altered = structuredClone(db);
 altered.foods["01123"].nutrients.vitamin_d = null;
 const missing = calculateNutrition(

@@ -66,6 +66,7 @@ export const axes = {
       "东北家常",
       "新加坡潮州风味",
       "茶餐厅风味",
+      "粤式清蒸",
     ],
     note: "用于浏览的风味标签，不作为正宗菜系认证；无明确地域特征的菜归为家常风味。",
   },
@@ -111,6 +112,23 @@ export function prepareCatalog(metadata, recipes, history, weeks) {
 }
 const link = (u, t, cls = "") =>
   `<a class="${cls}" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${t} <span aria-hidden="true">↗</span></a>`;
+const sourceFeedback = (entry, prefix) => {
+  const source = entry.source,
+    stats = [];
+  if (source.rating)
+    stats.push(
+      `<span class="feedback-rating"><b>${esc(source.rating)}</b><small> / 10 分</small></span>`,
+    );
+  if (source.likes)
+    stats.push(`<span><b>${esc(source.likes)}</b><small>点赞</small></span>`);
+  if (source.saves)
+    stats.push(`<span><b>${esc(source.saves)}</b><small>收藏</small></span>`);
+  if (source.cooks)
+    stats.push(`<span><b>${esc(source.cooks)}</b><small>做过</small></span>`);
+  return stats.length
+    ? `<a class="source-feedback" href="${prefix + entry.href}#sop-references" aria-label="查看${esc(entry.title)}的原菜谱口碑来源"><div>${stats.join("")}</div><p>${esc(source.platform)} · 原菜谱反馈 <span>${esc((source.checked || "").replaceAll("-", "."))}</span></p></a>`
+    : "";
+};
 const meter = (count, total, label) =>
   `<span class="catalog-meter" role="img" aria-label="${esc(label)}：${count} 道，共 ${total} 道">${Array.from({ length: total }, (_, i) => `<i class="${i < count ? "filled" : ""}" aria-hidden="true"></i>`).join("")}</span>`;
 export function renderDistribution(entries, axis = "kind") {
@@ -155,7 +173,7 @@ export function renderCatalog(
   };
   const ordered = entries;
   const card = (e, i) =>
-    `<li data-catalog-card="${e.id}"><article class="collection-card"><a class="collection-photo editorial-cover${e.photoSource.fit === "contain" ? " contain" : ""}" href="${e.href ? prefix + e.href : esc(e.source.url)}" ${e.href ? "" : 'target="_blank" rel="noopener noreferrer"'} aria-label="${esc(e.title)}，${e.href ? "查看做法" : "查看参考来源"}"><img src="${prefix}photos/${e.photo}" alt="${esc(e.title)}" width="640" height="520" loading="${i < 3 ? "eager" : "lazy"}" decoding="async">${titleOverlay(e)}</a><div class="collection-body"><div class="collection-title-row"><h3>${e.href ? `<a href="${prefix + e.href}">${esc(e.title)}</a>` : esc(e.title)}</h3><span class="collection-status">${e.planned ? "本周计划" : recommended ? "待尝试" : e.kind}</span></div><p class="collection-essentials">${esc(e.style)} · ${esc(e.taste)}<br>${esc(e.ingredients.join(" / "))}</p>${recommended && e.recommendation ? `<div class="recommendation-notes"><p>${esc(e.recommendation.reason)}</p><dl><div><dt>搭配</dt><dd>${esc(e.recommendation.pairing)}</dd></div><div><dt>安排</dt><dd>${esc(e.recommendation.prep)}</dd></div></dl></div>` : ""}<div class="collection-links">${e.href ? `<a href="${prefix + e.href}">查看做法 →</a>` : "<span></span>"}<a class="collection-credit" href="${prefix + e.href}#sop-references">图片出处</a></div></div></article></li>`;
+    `<li data-catalog-card="${e.id}"><article class="collection-card"><a class="collection-photo editorial-cover${e.photoSource.fit === "contain" ? " contain" : ""}" href="${e.href ? prefix + e.href : esc(e.source.url)}" ${e.href ? "" : 'target="_blank" rel="noopener noreferrer"'} aria-label="${esc(e.title)}，${e.href ? "查看做法" : "查看参考来源"}"><img src="${prefix}photos/${e.photo}" alt="${esc(e.title)}" width="640" height="520" loading="${i < 3 ? "eager" : "lazy"}" decoding="async">${titleOverlay(e)}</a><div class="collection-body"><div class="collection-title-row"><h3>${e.href ? `<a href="${prefix + e.href}">${esc(e.title)}</a>` : esc(e.title)}</h3><span class="collection-status">${e.planned ? "本周计划" : recommended ? "待尝试" : e.kind}</span></div><p class="collection-essentials">${esc(e.style)} · ${esc(e.taste)}<br>${esc(e.ingredients.join(" / "))}</p>${recommended ? sourceFeedback(e, prefix) : ""}${recommended && e.recommendation ? `<div class="recommendation-notes"><p>${esc(e.recommendation.reason)}</p><dl><div><dt>搭配</dt><dd>${esc(e.recommendation.pairing)}</dd></div><div><dt>安排</dt><dd>${esc(e.recommendation.prep)}</dd></div></dl></div>` : ""}<div class="collection-links">${e.href ? `<a href="${prefix + e.href}">查看做法 →</a>` : "<span></span>"}<a class="collection-credit" href="${prefix + e.href}#sop-references">图片出处</a></div></div></article></li>`;
   const fields = Object.entries(choices)
     .map(
       ([key, group]) =>
@@ -170,7 +188,7 @@ export function renderCatalog(
         `<a href="${prefix}weeks/${w.date}/"><span>${w.status === "cooked" ? "做过的菜单" : "计划菜单"}</span><time datetime="${w.date}">${w.date.replaceAll("-", ".")}</time><b>${esc(w.title)}</b><span aria-hidden="true">↗</span></a>`,
     )
     .join("");
-  return `<section class="recipe-library standalone-library${recommended ? " recommended-library" : ""}" id="archive" data-catalog-root><span id="undated-history" class="anchor-alias" aria-hidden="true"></span><header class="workspace-heading"><div><p class="eyebrow">RECIPE COLLECTION</p><h1>${title}</h1></div><p>${recommended ? `${entries.length} 道待尝试` : `${cooked} 道做过`}</p></header>${recommended ? '<p class="collection-intro">下一道，换个做法。还没做过的菜先放这里，从备料开始慢慢练。</p>' : '<p class="collection-intro">熟悉的味道，随时复做。<a href="../recommendations/">看看下一道想做什么 →</a></p>'}
+  return `<section class="recipe-library standalone-library${recommended ? " recommended-library" : ""}" id="archive" data-catalog-root><span id="undated-history" class="anchor-alias" aria-hidden="true"></span><header class="workspace-heading"><div><p class="eyebrow">RECIPE COLLECTION</p><h1>${title}</h1></div><p>${recommended ? `${entries.length} 道待尝试` : `${cooked} 道做过`}</p></header>${recommended ? '<p class="collection-intro">从高收藏、复做反馈较多的菜谱里，挑适合下一餐的做法。鱼虾、豆类、蔬菜换着来。</p><details class="recommendation-method"><summary>怎么选这批菜 <span aria-hidden="true">＋</span></summary><p>先看食材与做法是否适合家庭搭配，再参考原平台评分、收藏和复做反馈。分数仅在来源可核实时显示；小红书点赞、收藏与下厨房评分不是同一指标，不合成排行榜。热度属于原作者菜谱，站内版本另有油盐与份量调整，未经厨房实测。</p></details>' : '<p class="collection-intro">熟悉的味道，随时复做。<a href="../recommendations/">看看下一道想做什么 →</a></p>'}
 <div class="workspace-tabs" role="tablist" aria-label="菜谱档案视图"><button id="catalog-tab-browse" type="button" role="tab" aria-selected="true" aria-controls="catalog-panel-browse" tabindex="0" data-catalog-view="browse">找菜谱</button><button id="catalog-tab-stats" type="button" role="tab" aria-selected="false" aria-controls="catalog-panel-stats" tabindex="-1" data-catalog-view="stats">看统计</button></div>
 <div class="catalog-toolbar"><div class="catalog-category-controls" role="group" aria-label="菜品类别">${["", ...axes.kind.labels.filter((kind) => entries.some((e) => e.kind === kind))].map((kind) => `<button type="button" data-catalog-kind="${kind}" aria-pressed="${kind === ""}">${kind || "全部"}<span>${kind ? entries.filter((e) => e.kind === kind).length : entries.length}</span></button>`).join("")}</div><div class="catalog-toolbar-actions"><label class="catalog-search"><span class="sr-only">搜索菜名、食材或风味</span><input type="search" data-catalog-search placeholder="搜索菜名、食材" autocomplete="off"></label><button type="button" class="filter-trigger" data-filter-open aria-haspopup="dialog" aria-controls="catalog-filters-dialog">筛选 <span data-filter-count hidden></span></button></div></div>
 <div class="catalog-browse-dimensions" role="group" aria-label="快速浏览维度">${[
@@ -197,7 +215,7 @@ export function renderCatalog(
     )
     .join(
       "",
-    )}</div><div class="catalog-overview"><section class="catalog-distribution" aria-labelledby="distribution-title"><h2 id="distribution-title" data-distribution-title>菜品类别</h2><p class="distribution-unit" data-distribution-unit>${axes.kind.unit}</p><div data-catalog-distribution>${renderDistribution(entries)}</div><p class="distribution-caption" data-distribution-caption>${axes.kind.note}</p></section><aside class="catalog-takeaway"><p class="eyebrow">FOOD & BALANCE</p><h3>换个角度看搭配</h3>${recommended ? `<ul><li><strong>黄焖鸡，提前泡菇</strong><span>泡发时间单列，和开火时间分开安排；配一大盘叶菜。</span></li><li><strong>滑蛋牛肉，练习控火</strong><span>水淀粉辅助保水，鸡蛋熟度仍要确认。</span></li><li><strong>生菜补蔬菜量</strong><span>酱先炒香，叶菜最后下，黄豆酱含钠也要计量。</span></li></ul>` : `<ul><li><strong>肉末杏鲍菇，属于含肉菜</strong><span>菌菇和肉末分别统计，找素菜时不会选错。</span></li><li><strong>地三鲜也有薯类</strong><span>土豆不与绿叶蔬菜合并看，一道菜可有多个食材标签。</span></li><li><strong>肉骨茶是汤，也有肉</strong><span>菜品类别方便找菜，食材分布帮助理解搭配。</span></li></ul>`}<p>${link("https://wjw.fj.gov.cn/ztzl/jkjy/jkzgxd/202206/t20220615_5930367.htm", "膳食搭配参考")}</p></aside></div></div>
+    )}</div><div class="catalog-overview"><section class="catalog-distribution" aria-labelledby="distribution-title"><h2 id="distribution-title" data-distribution-title>菜品类别</h2><p class="distribution-unit" data-distribution-unit>${axes.kind.unit}</p><div data-catalog-distribution>${renderDistribution(entries)}</div><p class="distribution-caption" data-distribution-caption>${axes.kind.note}</p></section><aside class="catalog-takeaway"><p class="eyebrow">FOOD & BALANCE</p><h3>换个角度看搭配</h3>${recommended ? `<ul><li><strong>鱼虾替换部分红肉</strong><span>清蒸鱼与西兰花虾仁轮换，食物来源更丰富。</span></li><li><strong>豆腐加入蛋白来源</strong><span>家常豆腐配叶菜和主食；钙含量随凝固剂与产品变化。</span></li><li><strong>绿叶菜单独给足</strong><span>香菇油菜与生菜轮换，菌菇不替代整份叶菜。</span></li></ul>` : `<ul><li><strong>肉末杏鲍菇，属于含肉菜</strong><span>菌菇和肉末分别统计，找素菜时不会选错。</span></li><li><strong>地三鲜也有薯类</strong><span>土豆不与绿叶蔬菜合并看，一道菜可有多个食材标签。</span></li><li><strong>肉骨茶是汤，也有肉</strong><span>菜品类别方便找菜，食材分布帮助理解搭配。</span></li></ul>`}<p>${link("https://wjw.fj.gov.cn/ztzl/jkjy/jkzgxd/202206/t20220615_5930367.htm", "膳食搭配参考")}</p></aside></div></div>
 <dialog class="filter-drawer" id="catalog-filters-dialog" data-filter-dialog aria-labelledby="filter-dialog-title"><div class="filter-drawer-header"><div><p class="eyebrow">FIND YOUR DISH</p><h2 id="filter-dialog-title">筛选菜谱</h2></div><button type="button" class="drawer-close" data-filter-close aria-label="关闭筛选">×</button></div><div class="filter-drawer-content">${fields}</div><div class="filter-drawer-footer"><button type="button" class="text-button" data-filter-clear>重置条件</button><button type="button" class="button" data-filter-apply>查看 ${entries.length} 道菜</button></div></dialog>
 <script type="application/json" data-catalog-data>${JSON.stringify({ entries: ordered.map(({ id, title, kind, foods, style, method, ingredients, taste, cooked, planned }) => ({ id, title, kind, foods, style, method, ingredients, taste, cooked, planned })), axes, choices, pageSize: 6 }).replace(/</g, "\\u003c")}</script></section>`;
 }

@@ -138,6 +138,53 @@
       "saves": "19.8 万",
       "cooks": "3602",
       "reason": "干香菇、鸡块与青椒分阶段处理，配有下锅与水位步骤图。"
+    },
+    {
+      "recipe": "broccoli-shrimp",
+      "platform": "下厨房",
+      "author": "幸运儿宝贝",
+      "title": "西兰花炒虾仁",
+      "url": "https://m.xiachufang.com/recipe/106838722/",
+      "image": "https://i2.chuimg.com/ff40849408354df88abb2cb5068b405f_768w_1024h.jpg",
+      "saves": "23.8 万",
+      "cooks": "1613",
+      "checked": "2026-12-06"
+    },
+    {
+      "recipe": "homestyle-tofu",
+      "platform": "下厨房",
+      "author": "olivia85",
+      "title": "家常豆腐",
+      "url": "https://m.xiachufang.com/recipe/263049/",
+      "image": "https://i2.chuimg.com/822bdc40873411e6b87c0242ac110003_690w_460h.jpg",
+      "saves": "35.8 万",
+      "cooks": "7007",
+      "checked": "2026-12-06"
+    },
+    {
+      "recipe": "shiitake-bok-choy",
+      "platform": "下厨房",
+      "author": "i墙头上的猫",
+      "title": "蚝油香菇小油菜",
+      "url": "https://m.xiachufang.com/recipe/100481783/",
+      "image": "https://i2.chuimg.com/666629bc88ff11e6b87c0242ac110003_640w_640h.jpg",
+      "saves": "20.4 万",
+      "cooks": "2901",
+      "checked": "2026-12-06",
+      "rating": "8.1",
+      "ratingSource": "https://m.xiachufang.com/category/1003488/",
+      "ratingEvidence": "蚝油香菇小油菜 评分 8.1 2901人做过 /recipe/100481783/"
+    },
+    {
+      "recipe": "steamed-sea-bass",
+      "platform": "下厨房",
+      "author": "薄灰o",
+      "title": "清蒸鲈鱼",
+      "url": "https://m.xiachufang.com/recipe/45142/",
+      "image": "https://i2.chuimg.com/41c33bbbfd824a2088402d36c9c1b38f_748w_598h.jpg",
+      "saves": "1.9 万",
+      "cooks": "428",
+      "checked": "2026-12-06"
     }
   ]
 }
