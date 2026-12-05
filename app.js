@@ -61,7 +61,7 @@
     all("[data-step-base-note]").forEach((el) => {
       el.textContent =
         people === 2
-          ? "步骤与图纸按两人基准展示；时间是观察窗口，完成标准才是下一步的依据。"
+          ? "步骤按两人基准展示；时间是观察窗口，完成标准才是下一步的依据。"
           : `清单已换算为 ${people} 人；步骤中的克数仍为两人基准，请按比例分配用量，增加份量时分批做。尺寸与熟度标准不变。`;
     });
     all("[data-scale-note]").forEach((el) => {
@@ -192,11 +192,13 @@
     );
     const $ = (selector) => root.querySelector(selector);
     const $$ = (selector) => [...root.querySelectorAll(selector)];
-    const filterKeys = ["foods", "style", "method", "status"];
+    const filterKeys = ["foods", "style", "taste", "method", "status"];
+    let browseDimension = "style";
     const state = {
       kind: "",
       foods: "",
       style: "",
+      taste: "",
       method: "",
       status: "",
       query: "",
@@ -249,6 +251,7 @@
       if (filters.kind && entry.kind !== filters.kind) return false;
       if (filters.foods && !entry.foods.includes(filters.foods)) return false;
       if (filters.style && entry.style !== filters.style) return false;
+      if (filters.taste && entry.taste !== filters.taste) return false;
       if (filters.method && entry.method !== filters.method) return false;
       if (filters.status === "做过" && !entry.cooked) return false;
       if (filters.status === "本周计划" && !entry.planned) return false;
@@ -412,6 +415,29 @@
       $$("[data-catalog-panel]").forEach((panel) => {
         panel.hidden = panel.dataset.catalogPanel !== state.view;
       });
+      const choiceRegion = $("[data-browse-choices]");
+      choiceRegion.replaceChildren();
+      $$("[data-browse-dimension]").forEach((b) =>
+        b.setAttribute(
+          "aria-pressed",
+          String(b.dataset.browseDimension === browseDimension),
+        ),
+      );
+      for (const value of ["", ...choices[browseDimension].values]) {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.textContent = value || "全部";
+        b.setAttribute(
+          "aria-pressed",
+          String(state[browseDimension] === value),
+        );
+        b.addEventListener("click", () => {
+          state[browseDimension] = value;
+          state.page = 1;
+          update();
+        });
+        choiceRegion.append(b);
+      }
       drawActiveFilters();
       drawDistribution(filtered);
       if (persist) saveURL();
@@ -526,6 +552,12 @@
       readURL();
       update(false);
     });
+    $$("[data-browse-dimension]").forEach((b) =>
+      b.addEventListener("click", () => {
+        browseDimension = b.dataset.browseDimension;
+        update(false);
+      }),
+    );
     readURL();
     update(false);
   });
@@ -572,9 +604,6 @@
   });
   if (document.body.dataset.home === "true") {
     const aliases = {
-      "#balance": "insights/",
-      "#compare": "insights/?tab=compare",
-      "#shopping": "shopping/",
       "#archive": "collection/",
       "#undated-history": "collection/",
     };
