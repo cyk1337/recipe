@@ -858,3 +858,245 @@
     font-size: 30px;
   }
 }
+
+/* Keep the collection focused on photographs and dish names. */
+.catalog-panel {
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+}
+.catalog-panel-top {
+  padding-block: 3px 17px;
+}
+.catalog-category-controls {
+  gap: 9px;
+}
+.catalog-category-controls button {
+  padding: 9px 16px;
+  border-radius: 22px;
+  font-size: 13px;
+  background: #eeefe6;
+}
+.catalog-search input {
+  border-radius: 22px;
+  min-height: 41px;
+  padding-left: 17px;
+  background: #fffef9;
+}
+.catalog-search > span:last-child {
+  right: 16px;
+}
+.catalog-filter-details {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.catalog-filter-details > summary,
+.catalog-analysis > summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  padding-block: 13px;
+  font-size: 12px;
+  color: var(--green);
+}
+.catalog-filter-details > summary::-webkit-details-marker,
+.catalog-analysis > summary::-webkit-details-marker {
+  display: none;
+}
+[data-filter-count] {
+  color: var(--muted);
+  font-size: 11px;
+}
+.disclosure-plus {
+  margin-left: auto;
+  transition: transform 0.18s;
+}
+.catalog-filter-details[open] > summary .disclosure-plus,
+.catalog-analysis[open] > summary .disclosure-plus {
+  transform: rotate(45deg);
+}
+.catalog-filters {
+  border-top: 0;
+  padding: 4px 0 19px;
+  margin-top: 0;
+}
+.catalog-filters label {
+  font-size: 11px;
+}
+.catalog-filters select {
+  min-height: 39px;
+  font-size: 12px;
+}
+.catalog-analysis {
+  margin-top: 0;
+  border-bottom: 1px solid var(--line);
+}
+.catalog-analysis > summary {
+  color: var(--muted);
+}
+.analysis-hint {
+  margin-left: auto;
+  font-size: 11px;
+}
+.catalog-analysis .disclosure-plus {
+  margin-left: 7px;
+}
+.catalog-overview {
+  border-bottom: 0;
+  margin-top: 6px;
+  padding-bottom: 23px;
+}
+.catalog-results-head {
+  margin-top: 23px;
+}
+.collection-group {
+  margin-top: 28px;
+}
+.collection-grid {
+  gap: 29px 25px;
+}
+.collection-card {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+}
+.collection-photo {
+  border-radius: 9px;
+  aspect-ratio: 4 / 3;
+}
+.collection-body {
+  padding: 17px 2px 0;
+}
+.collection-title-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+.collection-body h3 {
+  font-size: 23px;
+  line-height: 1.45;
+}
+.collection-status {
+  flex-shrink: 0;
+  font-size: 10px;
+  color: var(--muted);
+  white-space: nowrap;
+  font-weight: 400;
+}
+.collection-essentials {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.8;
+  margin-top: 7px;
+}
+.collection-links {
+  border: 0;
+  padding-top: 17px;
+  font-size: 12px;
+}
+.collection-credit {
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--muted);
+  padding: 4px 0;
+}
+.collection-credit:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.collection-weeks {
+  margin-top: 35px;
+}
+.collection-photo-label,
+.collection-note,
+.collection-tags,
+.collection-meta {
+  display: none;
+}
+@media (max-width: 760px) {
+  .catalog-panel-top {
+    gap: 16px;
+  }
+  .collection-grid {
+    gap: 28px 21px;
+  }
+  .collection-body {
+    padding: 15px 1px 0;
+  }
+  .collection-body h3 {
+    font-size: 23px;
+  }
+}
+@media (max-width: 560px) {
+  .catalog-panel {
+    padding: 0;
+  }
+  .library-intro {
+    margin-bottom: 18px;
+  }
+  .catalog-category-controls {
+    gap: 7px;
+    justify-content: flex-start;
+  }
+  .catalog-category-controls button {
+    padding: 9px 13px;
+    font-size: 12px;
+    gap: 8px;
+  }
+  .catalog-search input {
+    padding-block: 10px;
+  }
+  .catalog-filter-details > summary,
+  .catalog-analysis > summary {
+    min-height: 43px;
+    font-size: 12px;
+  }
+  .analysis-hint {
+    font-size: 10px;
+  }
+  .catalog-results-head {
+    margin-top: 21px;
+  }
+  .collection-group {
+    margin-top: 25px;
+  }
+  .collection-grid {
+    gap: 29px;
+  }
+  .collection-photo {
+    border-radius: 8px;
+  }
+  .collection-body {
+    padding: 15px 1px 0;
+  }
+  .collection-body h3 {
+    font-size: 25px;
+  }
+  .collection-status {
+    font-size: 11px;
+  }
+  .collection-essentials {
+    font-size: 12px;
+    margin-top: 7px;
+  }
+  .collection-links {
+    font-size: 13px;
+    padding-top: 14px;
+  }
+  .collection-credit {
+    font-size: 12px;
+  }
+}
+@media (max-width: 370px) {
+  .catalog-category-controls button {
+    padding: 8px 12px;
+  }
+  .collection-body h3 {
+    font-size: 23px;
+  }
+}

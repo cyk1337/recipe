@@ -225,6 +225,12 @@
           ? `共 ${visible.length} 道菜 · 按类别整理`
           : `找到 ${visible.length} / ${entries.length} 道菜`;
       root.querySelector("[data-catalog-empty]").hidden = visible.length > 0;
+      const filterCount = ["foods", "style", "method", "status"].filter(
+        (key) => state[key],
+      ).length;
+      const filterLabel = root.querySelector("[data-filter-count]");
+      if (filterLabel)
+        filterLabel.textContent = filterCount ? `已选 ${filterCount} 项` : "";
       drawDistribution(visible);
     }
     root.querySelectorAll("[data-catalog-kind]").forEach((button) =>
