@@ -1,0 +1,20 @@
+{
+  "checked": "2026-12-05",
+  "title": "《中国居民膳食指南（2022）》核心推荐",
+  "url": "https://wjw.fj.gov.cn/ztzl/jkjy/jkzgxd/202206/t20220615_5930367.htm",
+  "publisher": "福建省卫健委（来源：中国疾控中心）",
+  "daily_reference": {
+    "fresh_vegetables_min_g": 300,
+    "dark_vegetable_share": 0.5,
+    "fish_poultry_eggs_lean_meat_g": [
+      120,
+      200
+    ],
+    "adult_salt_max_g": 5,
+    "cooking_oil_g": [
+      25,
+      30
+    ]
+  },
+  "weekly_fish": "最好每周两次或300–500克"
+}

@@ -1,14 +1,37 @@
 # 周末上桌 · The Weekend Table
 
-[看最新菜单](https://cyk1337.github.io/recipe/) · 每周六早上 9:17（北京时间）更新，选 2–3 道适合周末做的菜。食谱有用量、份量、时间和步骤，已发布的菜单可以在「往期菜单」里找到。
+[打开网站](https://cyk1337.github.io/recipe/)
 
-使用 Node.js 24 构建，无需安装依赖：
+健康优先的家常菜单：本周计划、确认做过的餐桌记录、真实菜谱照片、原创手绘、按配方用量绘制的方格对比，以及可换算人数、保留勾选状态的采购清单。
+
+当前记录：
+
+- 2026-11-21：费大厨辣椒炒肉、干煸杏鲍菇，已做过；当时的用量未知。
+- 2026-12-05：滑蛋牛肉、辣椒炒肉、蒜香炒生菜，计划菜单；以两人共享、双荤小份、大份蔬菜为设计基础。
+- 没有确认过的周次不自动补写。原先的未来菜单保存在 `data/future-menu-ideas.json`，作为草稿，不自动发布。
+
+使用 Node.js 24，无运行时依赖：
 
 ```sh
-node scripts/build.mjs
+node scripts/build.mjs 2026-12-05
+node scripts/verify.mjs
 python3 -m http.server 8000 --directory _site
 ```
 
-菜单放在 `data/weeks.json`。每期使用连续的周六日期，当前日期之后的菜单不会进入 Pages 站点。可以在新的目录里用 `node scripts/build.mjs 2027-01-02 /tmp/recipe-preview/_site` 预览指定日期。首批菜单的插图由 `scripts/art.mjs` 绘制。
+`data/recipes.json` 保存做法、配方和来源；`data/weeks.json` 保存菜单记录。`scripts/menu-art.mjs` 绘制原创 SVG。`site/photos/` 保存署名菜谱的成品参考缩略图（原作者及来源在网站和 `data/research/photo-sources.json` 中列出，未移除原图水印；第三方图片权利归原作者）。检索快照保存在 `data/research/`。实物图与本站调整版做法不一定有相同外观。
 
-GitHub Actions 负责构建和部署。预排菜单用完后，用 `scripts/pantry.mjs` 里的家常食谱自动搭配一道主菜或主食和一道配菜、汤或甜点。食谱库有 48 种做法，前 24 个自动刊期不重复菜谱；之后轮换搭配，同一道菜继续使用原来的食谱链接。整个发布过程无需模型或第三方 API。每次发出新刊期后，工作流把日期写入 `data/published.json`，形成发布记录并保持该仓库的定时任务活跃。
+方格比较的是原料生重、添加油、预计用时，以及明确标为编辑判断的操作复杂度、辣度。肉蛋原料克数不等于蛋白质克数；添加油不等于总脂肪，食盐不等于含生抽在内的总盐。不计算历史餐桌未记录的营养。
+
+## 直接发布到 GitHub Pages
+
+本地构建后，把静态产物直接推送 `gh-pages`，Pages 使用该分支根目录（含 `.nojekyll`）。不需要仓库 GitHub Actions 工作流，不做定时自动发刊。
+
+先提交并推送源代码，再执行：
+
+```sh
+node scripts/deploy.mjs 2026-12-05
+```
+
+部署脚本要求源代码工作区干净，检查目标仓库和提交身份，在临时仓库追加部署提交（不强推），并设置 Pages 分支来源。`deployment.json` 记录源提交，便于在线核对。需要已认证的 `gh` 和 Git 推送权限。
+
+修改菜谱或新一期菜单时，需同步更新对应配方分析、页面文案及验证断言，再构建并直接发布。旧版自动配菜库 `scripts/pantry.mjs` 和旧插图 `scripts/art.mjs` 保留作素材，当前构建不调用。

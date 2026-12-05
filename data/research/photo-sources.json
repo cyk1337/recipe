@@ -1,0 +1,38 @@
+[
+  {
+    "recipe": "beef-eggs",
+    "source": "https://m.xiachufang.com/recipe/106149264/",
+    "image": "https://i2.chuimg.com/ddb61b9e40584f178b5b33e7b8ddf1aa_1350w_1080h.jpg?imageView2/1/w/640/h/520/q/75/format/jpg",
+    "author": "阿李厨房",
+    "retrieved": "2026-12-05",
+    "local": "photos/beef-eggs.webp",
+    "bytes": 97956
+  },
+  {
+    "recipe": "pepper-pork",
+    "source": "https://m.xiachufang.com/recipe/101811781/",
+    "image": "https://i2.chuimg.com/b11bbfdc8af611e6b87c0242ac110003_1018w_954h.jpg?imageView2/1/w/640/h/520/q/75/format/jpg",
+    "author": "Derrick明皓",
+    "retrieved": "2026-12-05",
+    "local": "photos/pepper-pork.webp",
+    "bytes": 71660
+  },
+  {
+    "recipe": "garlic-lettuce",
+    "source": "https://m.xiachufang.com/recipe/104623839/",
+    "image": "https://i2.chuimg.com/a983f40f11834505aca19b1b1e3fd112_1080w_864h.jpg?imageView2/1/w/640/h/520/q/75/format/jpg",
+    "author": "米米橘",
+    "retrieved": "2026-12-05",
+    "local": "photos/garlic-lettuce.webp",
+    "bytes": 73260
+  },
+  {
+    "recipe": "king-oyster",
+    "source": "https://m.xiachufang.com/recipe/104380548/",
+    "image": "https://i2.chuimg.com/b1e39e65b9444086894fd78aba8d2bb7_1656w_1242h.jpg?imageView2/1/w/640/h/520/q/75/format/jpg",
+    "author": "小晓姐姐",
+    "retrieved": "2026-12-05",
+    "local": "photos/king-oyster.webp",
+    "bytes": 105740
+  }
+]

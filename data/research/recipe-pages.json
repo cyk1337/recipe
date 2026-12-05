@@ -1,0 +1,54 @@
+{
+  "checked": "2026-12-05",
+  "retrieval": "Keenable public page extraction",
+  "sources": [
+    {
+      "recipe": "beef-eggs",
+      "platform": "下厨房",
+      "author": "阿李厨房",
+      "title": "滑蛋牛肉，牛肉滑嫩，鸡蛋松软",
+      "url": "https://m.xiachufang.com/recipe/106149264/",
+      "image": "https://i2.chuimg.com/ddb61b9e40584f178b5b33e7b8ddf1aa_1350w_1080h.jpg?imageView2/1/w/640/h/520/q/75/format/jpg",
+      "saves": "12.6 万",
+      "cooks": "686",
+      "checked": "2026-12-05",
+      "reason": "收藏与复做反馈较多，逆纹切肉、吸水腌制和推蛋的步骤清楚。本站调整为小份、定量用油、全熟版。"
+    },
+    {
+      "recipe": "pepper-pork",
+      "platform": "下厨房",
+      "author": "Derrick明皓",
+      "title": "辣椒炒肉（湖南饭店传统炒法）",
+      "url": "https://m.xiachufang.com/recipe/101811781/",
+      "image": "https://i2.chuimg.com/b11bbfdc8af611e6b87c0242ac110003_1018w_954h.jpg?imageView2/1/w/640/h/520/q/75/format/jpg",
+      "saves": "9,619",
+      "cooks": "79",
+      "checked": "2026-12-05",
+      "reason": "参考湖南小炒的切法与煸椒思路。原方含肥肉及较多调味，本站改为瘦肉、定量油和生抽。"
+    },
+    {
+      "recipe": "garlic-lettuce",
+      "platform": "下厨房",
+      "author": "米米橘",
+      "title": "清炒罗马生菜",
+      "url": "https://m.xiachufang.com/recipe/104623839/",
+      "image": "https://i2.chuimg.com/a983f40f11834505aca19b1b1e3fd112_1080w_864h.jpg?imageView2/1/w/640/h/520/q/75/format/jpg",
+      "saves": "208",
+      "cooks": "2",
+      "checked": "2026-12-05",
+      "reason": "热度不高，但蒜香清炒、调味简洁，适合给这桌补足蔬菜。本站去掉糖并写明油盐用量。"
+    },
+    {
+      "recipe": "king-oyster",
+      "platform": "下厨房",
+      "author": "小晓姐姐",
+      "title": "干煸杏鲍菇",
+      "url": "https://m.xiachufang.com/recipe/104380548/",
+      "image": "https://i2.chuimg.com/b1e39e65b9444086894fd78aba8d2bb7_1656w_1242h.jpg?imageView2/1/w/640/h/520/q/75/format/jpg",
+      "saves": "15.8 万",
+      "cooks": "1,038",
+      "checked": "2026-12-05",
+      "reason": "收藏和复做反馈丰富，切薄、炒干水分的步骤容易跟。本站用量重新设计，省去叠加的咸味酱料。"
+    }
+  ]
+}
