@@ -2,28 +2,38 @@ import { cp, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve, dirname, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { makeArt, artKeys } from './art.mjs';
+import { firstPantryDate, pantryIssue } from './pantry.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const isoToday = new Intl.DateTimeFormat('sv-SE',{ timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit' }).format(new Date());
-const [cutoff = isoToday, outDir = '_site', catalog = 'data/weeks.json'] = process.argv.slice(2);
+const [cutoff = isoToday, outDir = '_site'] = process.argv.slice(2);
 const out = resolve(root, outDir);
-if (!/^\d{4}-\d\d-\d\d$/.test(cutoff) || !Number.isFinite(Date.parse(cutoff))) throw Error('Use YYYY-MM-DD as the publication date');
+if (!/^\d{4}-\d\d-\d\d$/.test(cutoff) || !Number.isFinite(Date.parse(cutoff)) || new Date(cutoff).toISOString().slice(0,10)!==cutoff) throw Error('Use YYYY-MM-DD as the publication date');
 if (basename(out) !== '_site') throw Error('Output directory must be named _site');
-const weeks = JSON.parse(await readFile(resolve(root,catalog),'utf8'));
+const weeks = JSON.parse(await readFile(resolve(root,'data/weeks.json'),'utf8'));
 const labels = new Set(['主菜','配菜','甜点','汤羹','主食','早餐']);
-const ids = new Set();
+const knownRecipes = new Map();
+const oneWeek = 7*86400000;
+const nextSaturday = d => new Date(Date.parse(d)+oneWeek).toISOString().slice(0,10);
+const queueEnd = nextSaturday(weeks.at(-1).date);
+if (queueEnd < firstPantryDate) throw Error('Missing seed issues before '+firstPantryDate);
+for (let date=queueEnd; date<=cutoff; date=nextSaturday(date)) weeks.push(pantryIssue(date));
 const textOk = (s,limit) => typeof s === 'string' && s.trim().length && s.length <= limit;
 const listOk = (xs,min,max,limit) => Array.isArray(xs) && xs.length >= min && xs.length <= max && xs.every(x=>textOk(x,limit));
 let previous;
 for (const w of weeks) {
   const day = new Date(w.date+'T00:00:00Z');
-  if (!Number.isFinite(day.getTime()) || w.date !== day.toISOString().slice(0,10) || day.getUTCDay() !== 6 || (previous && w.date <= previous)) throw Error('Invalid or unordered Saturday: '+w.date);
-  if (previous && day - Date.parse(previous) !== 7 * 86400000) throw Error('Missing issue between '+previous+' and '+w.date);
+  if (!Number.isFinite(day.getTime()) || w.date !== day.toISOString().slice(0,10) || day.getUTCDay() !== 6) throw Error('Invalid or unordered Saturday: '+w.date);
+  if (previous && day - Date.parse(previous) !== oneWeek) throw Error('Missing issue between '+previous+' and '+w.date);
   previous = w.date;
   if (!textOk(w.title,40) || !textOk(w.intro,200) || !Array.isArray(w.recipes) || w.recipes.length < 2 || w.recipes.length > 3) throw Error('Invalid issue: '+w.date);
+  const issueRecipes = new Set();
   for (const r of w.recipes) {
-    if (typeof r.id !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(r.id) || r.id.length>70 || ids.has(r.id)) throw Error('Invalid or duplicated recipe id: '+r.id);
-    ids.add(r.id);
+    if (typeof r.id !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(r.id) || r.id.length>70 || issueRecipes.has(r.id)) throw Error('Invalid or duplicated recipe id: '+r.id);
+    issueRecipes.add(r.id);
+    const existing = knownRecipes.get(r.id);
+    if (existing && JSON.stringify(r)!==JSON.stringify(existing)) throw Error('Conflicting recipe id: '+r.id);
+    knownRecipes.set(r.id,r);
     if (!textOk(r.title,40) || !textOk(r.blurb,120) || !textOk(r.serves,20) || !textOk(r.tip,150) || !labels.has(r.category) || ![...artKeys,'plate'].includes(r.art) || !Number.isInteger(r.minutes) || r.minutes<5 || r.minutes>360 || !listOk(r.ingredients,2,20,90) || !listOk(r.steps,2,9,350)) throw Error('Invalid recipe: '+r.id);
   }
 }
@@ -60,7 +70,8 @@ const shell = ({title,description,prefix,path='',content}) => `<!doctype html>
 </body></html>`;
 const details = r => `<ul class="meta" aria-label="食谱概览"><li>${r.category}</li><li>${r.minutes} 分钟</li><li>${esc(r.serves)}</li></ul>`;
 const imagePath = r => r.art==='plate' ? 'icon.svg' : `art/${r.art}.svg`;
-const foodImage = (r,prefix) => r.art==='plate' ? `<div class="food-art food-mark" aria-hidden="true">${stamp}</div>` : `<img class="food-art" src="${prefix+imagePath(r)}" alt="" width="640" height="360" decoding="async">`;
+const accents = {主菜:'brick',配菜:'green',主食:'ochre',汤羹:'blue',甜点:'plum',早餐:'ochre'};
+const foodImage = (r,prefix) => r.art==='plate' ? `<div class="food-art food-mark ${accents[r.category]}" aria-hidden="true">${stamp}<small>THE WEEKEND TABLE</small></div>` : `<img class="food-art" src="${prefix+imagePath(r)}" alt="" width="640" height="360" decoding="async">`;
 const card = (r,i,prefix) => `<article class="card">
     <a class="card-link" href="${prefix}recipes/${r.id}/">
       <div class="card-cover">${foodImage(r,prefix)}<span class="card-num" aria-hidden="true">${num(i+1)}</span></div>
@@ -70,7 +81,7 @@ const card = (r,i,prefix) => `<article class="card">
 const numbered = live.map((w,i)=>({...w,issue:i+1}));
 const latest = numbered.at(-1);
 const hero = w => `<section class="hero" aria-labelledby="hero-title">
-  <div class="hero-copy"><p class="kicker"><span>第 ${num(w.issue)} 期</span><time datetime="${w.date}">${zhDate(w.date)}</time>${w.generated ? '<small>AI 编排</small>' : ''}</p>
+  <div class="hero-copy"><p class="kicker"><span>第 ${num(w.issue)} 期</span><time datetime="${w.date}">${zhDate(w.date)}</time></p>
     <h1 id="hero-title">${esc(w.title)}</h1><p class="subtitle">${esc(w.intro)}</p><a class="button" href="#menu">看看菜单 <span aria-hidden="true">↓</span></a></div>
   <div class="hero-art" aria-hidden="true">${stamp}<span>WEEKEND<br>MENU</span><i>· ${num(w.issue)} ·</i></div>
 </section>`;
@@ -95,14 +106,17 @@ const save = async (file,contents) => {
 await save('index.html',shell({title:'周末上桌 · 每周食谱',description:'一周两三道，慢慢做。每周六发布一份中文周末菜单。',prefix:'./',content:hero(latest)+displayMenu(latest,'./',true)+archive}));
 const artUsed = new Set(numbered.flatMap(w=>w.recipes.map(r=>r.art)).filter(k=>k!=='plate'));
 await Promise.all([...artUsed].map(k=>save(`art/${k}.svg`,makeArt(k))));
+const writtenRecipes = new Set();
 for (const w of numbered) {
   const prefix = '../../';
   const issuePath = `weeks/${w.date}/`;
   await save(issuePath+'index.html',shell({title:w.title+' · 周末上桌',description:w.intro,prefix,path:issuePath,content:hero(w)+displayMenu(w,prefix,false)}));
   for (const r of w.recipes) {
+    if (writtenRecipes.has(r.id)) continue;
+    writtenRecipes.add(r.id);
     const path = `recipes/${r.id}/`;
     const content = `<article class="recipe">
-      <a class="back" href="${prefix+issuePath}"><span aria-hidden="true">←</span> 第 ${num(w.issue)} 期 · ${esc(w.title)}</a>
+      <a class="back" href="${prefix+issuePath}"><span aria-hidden="true">←</span> 首次收录 · 第 ${num(w.issue)} 期</a>
       <header class="recipe-hero"><div><p class="eyebrow">RECIPE / ${String(w.issue).padStart(2,'0')}</p><h1>${esc(r.title)}</h1><p class="subtitle">${esc(r.blurb)}</p>${details(r)}</div>${foodImage(r,prefix)}</header>
       <div class="recipe-content">
       <section class="ingredients" aria-labelledby="ingredients"><h2 id="ingredients">食材</h2><p>勾掉已经准备好的食材</p><ul>${r.ingredients.map(x=>`<li><label><input type="checkbox"><span>${esc(x)}</span></label></li>`).join('')}</ul></section>
@@ -112,6 +126,7 @@ for (const w of numbered) {
     await save(path+'index.html',shell({title:r.title+' · 周末上桌',description:r.blurb,prefix,path,content}));
   }
 }
-await save('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${url}</loc></url>${numbered.flatMap(w=>[`weeks/${w.date}/`,...w.recipes.map(r=>`recipes/${r.id}/`)]).map(p=>`<url><loc>${url+p}</loc></url>`).join('')}</urlset>\n`);
+await save('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${url}</loc></url>${numbered.map(w=>`weeks/${w.date}/`).concat([...writtenRecipes].map(id=>`recipes/${id}/`)).map(p=>`<url><loc>${url+p}</loc></url>`).join('')}</urlset>\n`);
+await save('issue.json',JSON.stringify({date:latest.date,issue:latest.issue})+'\n');
 await save('robots.txt',`User-agent: *\nAllow: /\nSitemap: ${url}sitemap.xml\n`);
-console.log(`Built ${live.length} issues and ${live.reduce((n,w)=>n+w.recipes.length,0)} recipes through ${latest.date} at ${out}`);
+console.log(`Built ${live.length} issues and ${writtenRecipes.size} recipes through ${latest.date} at ${out}`);
