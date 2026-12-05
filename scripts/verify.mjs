@@ -10,7 +10,7 @@ const current = weeks
   .recipeIds.map((id) => recipes.find((r) => r.id === id));
 assert.deepEqual(
   current.map((r) => r.title),
-  ["滑蛋牛肉", "辣椒炒肉", "蒜香炒生菜"],
+  ["滑蛋牛肉", "辣椒炒肉", "黄豆酱炒生菜"],
 );
 assert.deepEqual(weeks.find((w) => w.date === "2026-11-21").recordedDishes, [
   "费大厨辣椒炒肉",
@@ -31,8 +31,9 @@ for (const [key, total] of [
   );
 for (const [name, total] of [
   ["食用油", 22],
-  ["盐", 1.3],
+  ["盐", 0.3],
   ["生抽", 8],
+  ["黄豆酱", 8],
 ])
   assert.equal(
     current

@@ -1,5 +1,16 @@
 {
   "checked": "2026-12-05",
-  "query": "site:xiaohongshu.com/explore 滑蛋牛肉",
-  "result": "未发现同时满足菜谱相关性与点赞收藏数据可核实的结果；不推荐无关笔记、不编造热度。"
+  "source": "https://xhslink.cn/o/2bjlnMO40a",
+  "noteId": "683ee5e2000000002100c056",
+  "author": "多咪厨房",
+  "type": "video",
+  "durationSeconds": 16,
+  "title": "原笔记未填写标题；本站按做法命名为黄豆酱炒生菜",
+  "observedMetrics": {
+    "likes": "74.6K",
+    "saves": "100K+",
+    "comments": "336"
+  },
+  "methodSummary": "油热后下蒜末和黄豆酱炒香，加入生菜，大火翻炒至软。",
+  "quantities": "原笔记未注明克数，本站克数为建议。"
 }

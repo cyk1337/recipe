@@ -1,0 +1,12 @@
+[
+  { "id": "di-san-xian", "title": "地三鲜", "cookedOn": null },
+  {
+    "id": "song-fa-bak-kut-teh",
+    "title": "新加坡松发肉骨茶",
+    "cookedOn": null
+  },
+  { "id": "garlic-ribs", "title": "蒜香排骨", "cookedOn": null },
+  { "id": "pepper-chicken", "title": "辣椒炒鸡", "cookedOn": null },
+  { "id": "stir-fried-carrot", "title": "炒胡萝卜丝", "cookedOn": null },
+  { "id": "dry-fried-spicy-pork", "title": "干煸辣肉丝", "cookedOn": null }
+]

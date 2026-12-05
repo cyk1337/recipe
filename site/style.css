@@ -397,6 +397,10 @@ button:focus-visible {
   inset: 0;
   transition: opacity 0.2s;
 }
+.photo-contain .dish-photo {
+  object-fit: contain;
+  background: #eadfd2;
+}
 .dish-image[data-image-view="art"] .dish-photo,
 .dish-image.photo-failed .dish-photo {
   opacity: 0;
@@ -1086,6 +1090,68 @@ select {
 }
 .archive-card:hover {
   background: #f0f2e8;
+}
+.undated-history {
+  margin-top: 30px;
+}
+.history-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.history-heading h3 {
+  font-family: var(--serif);
+  font-size: 22px;
+}
+.history-heading > span {
+  color: var(--muted);
+  font-size: 11px;
+  white-space: nowrap;
+}
+.history-description {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.history-dishes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 14px;
+  margin: 19px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.history-dishes li {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--white);
+}
+.history-check {
+  display: grid;
+  place-items: center;
+  width: 27px;
+  height: 27px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  color: var(--green);
+  background: var(--green-hi);
+  font-size: 12px;
+}
+.history-dishes h4 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+.history-dishes p {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 10px;
 }
 .footer {
   border-top: 1px solid var(--line);

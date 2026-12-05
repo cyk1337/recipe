@@ -1,6 +1,5 @@
 {
   "checked": "2026-12-05",
-  "retrieval": "Keenable public page extraction",
   "sources": [
     {
       "recipe": "beef-eggs",
@@ -24,19 +23,19 @@
       "saves": "9,619",
       "cooks": "79",
       "checked": "2026-12-05",
-      "reason": "参考湖南小炒的切法与煸椒思路。原方含肥肉及较多调味，本站改为瘦肉、定量油和生抽。"
+      "reason": "参考湖南小炒的切法与煸椒思路，本站改为瘦肉和定量调味。上方图片来自 Samantha 拍摄的费大厨门店；此做法不是费大厨官方配方。"
     },
     {
       "recipe": "garlic-lettuce",
-      "platform": "下厨房",
-      "author": "米米橘",
-      "title": "清炒罗马生菜",
-      "url": "https://m.xiachufang.com/recipe/104623839/",
-      "image": "https://i2.chuimg.com/a983f40f11834505aca19b1b1e3fd112_1080w_864h.jpg?imageView2/1/w/640/h/520/q/75/format/jpg",
-      "saves": "208",
-      "cooks": "2",
+      "platform": "小红书",
+      "author": "多咪厨房",
+      "title": "黄豆酱炒生菜（视频做法）",
+      "url": "https://xhslink.cn/o/2bjlnMO40a",
+      "image": "https://sns-webpic-qc.xhscdn.com/202612052251/e9fe710f2ac1d41066f3ee49cd48b98c/spectrum/1040g0k031i93p6kf6q005p0lard5209st7r9kj0!h5_1080jpg",
+      "likes": "7.46 万",
+      "saves": "10 万+",
       "checked": "2026-12-05",
-      "reason": "热度不高，但蒜香清炒、调味简洁，适合给这桌补足蔬菜。本站去掉糖并写明油盐用量。"
+      "reason": "本周指定笔记。公开视频示范蒜末与黄豆酱先炒香，再下生菜大火炒软；无明确克数，本站另列两人控油盐建议。"
     },
     {
       "recipe": "king-oyster",

@@ -18,15 +18,51 @@
     "difficulty": 3,
     "notes": "逆纹切片、分次吸水；牛肉炒熟后回锅，蛋液凝固即停。",
     "ingredients": [
-      { "name": "牛里脊", "amount": 100, "unit": "克" },
-      { "name": "鸡蛋", "amount": 2, "unit": "个" },
-      { "name": "食用油", "amount": 8, "unit": "克" },
-      { "name": "生抽", "amount": 3, "unit": "克" },
-      { "name": "盐", "amount": 0.3, "unit": "克" },
-      { "name": "玉米淀粉", "amount": 3, "unit": "克" },
-      { "name": "姜", "amount": 5, "unit": "克" },
-      { "name": "小葱", "amount": 1, "unit": "根" },
-      { "name": "清水", "amount": 20, "unit": "毫升" }
+      {
+        "name": "牛里脊",
+        "amount": 100,
+        "unit": "克"
+      },
+      {
+        "name": "鸡蛋",
+        "amount": 2,
+        "unit": "个"
+      },
+      {
+        "name": "食用油",
+        "amount": 8,
+        "unit": "克"
+      },
+      {
+        "name": "生抽",
+        "amount": 3,
+        "unit": "克"
+      },
+      {
+        "name": "盐",
+        "amount": 0.3,
+        "unit": "克"
+      },
+      {
+        "name": "玉米淀粉",
+        "amount": 3,
+        "unit": "克"
+      },
+      {
+        "name": "姜",
+        "amount": 5,
+        "unit": "克"
+      },
+      {
+        "name": "小葱",
+        "amount": 1,
+        "unit": "根"
+      },
+      {
+        "name": "清水",
+        "amount": 20,
+        "unit": "毫升"
+      }
     ],
     "steps": [
       "牛里脊逆着纹路切成薄片，加入生抽、姜汁和一半清水抓匀，再拌入淀粉。冷藏腌 10 分钟。生肉刀板与蔬菜分开。",
@@ -62,7 +98,7 @@
     "art": "pepper-pork",
     "color": "clay",
     "tag": "香辣担当",
-    "blurb": "青椒先煸出香气，再与薄肉片合炒。延续上上周喜欢的味道，这次把瘦肉比例提上来。",
+    "blurb": "延续费大厨辣椒炒肉的风味灵感：青椒先煸香，再与薄肉片合炒。图片是费大厨门店实拍，本站提供小份瘦肉版。",
     "role": "一盘同时有肉和青椒；青椒计入蔬菜，但整桌仍要配大份叶菜。",
     "health": "以瘦猪肉替代大份五花肉；生抽定量，不再叠加蚝油、豆豉和额外盐。",
     "vegetables": 200,
@@ -72,13 +108,41 @@
     "difficulty": 2,
     "notes": "青椒先煸香，瘦肉后下；少量生抽提味，不靠多盐下饭。",
     "ingredients": [
-      { "name": "瘦猪肉", "amount": 100, "unit": "克" },
-      { "name": "青椒／螺丝椒", "amount": 200, "unit": "克" },
-      { "name": "食用油", "amount": 6, "unit": "克" },
-      { "name": "生抽", "amount": 5, "unit": "克" },
-      { "name": "蒜", "amount": 10, "unit": "克" },
-      { "name": "玉米淀粉", "amount": 2, "unit": "克" },
-      { "name": "清水", "amount": 10, "unit": "毫升" }
+      {
+        "name": "瘦猪肉",
+        "amount": 100,
+        "unit": "克"
+      },
+      {
+        "name": "青椒／螺丝椒",
+        "amount": 200,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 6,
+        "unit": "克"
+      },
+      {
+        "name": "生抽",
+        "amount": 5,
+        "unit": "克"
+      },
+      {
+        "name": "蒜",
+        "amount": 10,
+        "unit": "克"
+      },
+      {
+        "name": "玉米淀粉",
+        "amount": 2,
+        "unit": "克"
+      },
+      {
+        "name": "清水",
+        "amount": 10,
+        "unit": "毫升"
+      }
     ],
     "steps": [
       "青椒洗净沥干、去蒂切块，蒜拍碎。猪肉切薄片，用一半生抽、清水和淀粉抓匀，冷藏腌 10 分钟。",
@@ -96,49 +160,92 @@
       "saves": "9,619",
       "cooks": "79",
       "checked": "2026-12-05",
-      "reason": "参考湖南小炒的切法与煸椒思路。原方含肥肉及较多调味，本站改为瘦肉、定量油和生抽。"
+      "reason": "参考湖南小炒的切法与煸椒思路，本站改为瘦肉和定量调味。上方图片来自 Samantha 拍摄的费大厨门店；此做法不是费大厨官方配方。"
+    },
+    "photo": "pepper-pork-feidachu.webp",
+    "photoSource": {
+      "platform": "大众点评",
+      "author": "Samantha",
+      "title": "费大厨招牌菜 | 超入味的辣椒炒肉",
+      "url": "https://m.dianping.com/discovery/616998123",
+      "image": "https://qcloud.dpfile.com/pc/HL-zq3H_TPqgF2slTFA_uGSthY5cYvHOF-WPKA_Gg1CyNl-Yq-8w14dGUfPcLfhuMSA7eJMy80BwuDqlQwqdglEuLYk00OmSS1IdNpm8K8sG4JN9RIm2mTKcbLtc2o2vmIU_8ZGOT1OjpJmLxG6urQ.jpg",
+      "label": "费大厨门店实拍",
+      "fit": "contain",
+      "checked": "2026-12-05"
     }
   },
   {
     "id": "garlic-lettuce",
-    "title": "蒜香炒生菜",
+    "title": "黄豆酱炒生菜",
     "category": "素菜",
     "minutes": 10,
     "serves": "2 人共享大份",
     "art": "garlic-lettuce",
     "color": "green",
-    "tag": "清爽担当",
-    "blurb": "一大盘清脆的绿，蒜香刚刚好。最后下锅，保留叶菜的水润，也让两道荤菜吃起来更轻松。",
-    "role": "撑起这桌的蔬菜份量；菌菇和辣椒都不能代替每天的蔬菜多样性。",
-    "health": "500 克生菜分两人吃，出锅体积会缩小。清炒少盐，不靠厚蚝油汁提味。",
+    "tag": "本周指定做法",
+    "blurb": "照着多咪厨房的视频，先炒香蒜末和黄豆酱，再下生菜大火翻匀。酱香脆爽，最后出锅趁热吃。",
+    "role": "用大份生菜补足蔬菜；黄豆酱主要用于调味，这点用量不作为豆制品份量。",
+    "health": "两人建议用生菜 500 克、油 8 克、黄豆酱 8 克，不另加盐。视频未标克数，这些是本站控油盐建议。",
     "vegetables": 500,
     "animal": 0,
     "oil": 8,
     "spice": 0,
     "difficulty": 1,
-    "notes": "洗净充分沥水，大锅快炒；分批也共用预先称好的 8 克油。",
+    "notes": "蒜末和黄豆酱先炒香，再下生菜大火快炒；酱本身含盐，不再叠加生抽或盐。",
     "ingredients": [
-      { "name": "生菜", "amount": 500, "unit": "克" },
-      { "name": "蒜", "amount": 10, "unit": "克" },
-      { "name": "食用油", "amount": 8, "unit": "克" },
-      { "name": "盐", "amount": 1, "unit": "克" }
+      {
+        "name": "生菜",
+        "amount": 500,
+        "unit": "克"
+      },
+      {
+        "name": "蒜",
+        "amount": 10,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 8,
+        "unit": "克"
+      },
+      {
+        "name": "黄豆酱",
+        "amount": 8,
+        "unit": "克"
+      }
     ],
     "steps": [
-      "生菜逐片掰开洗净，充分沥干；大叶掰成两段。蒜拍碎或切片。",
-      "锅中放入称好的油，中火把蒜炒出香气，不要炒焦。转中大火，下生菜快速翻炒。",
-      "菜叶变软、菜梗仍脆时加盐，翻匀出锅。锅小就分两批炒，油和盐的总量保持不变。"
+      "生菜逐片掰开洗净、沥干，蒜切末。原视频只示范操作，没有给出食材克数；左侧为本站两人建议用量。",
+      "锅中加称好的油，中火炒香蒜末，再下黄豆酱炒出酱香；不要把蒜和酱炒焦。",
+      "放入生菜，转大火快速翻炒至菜叶变软、菜梗仍脆，翻匀即可出锅。不另加盐或生抽；锅小可分批炒，调味总量保持不变。"
     ],
-    "tip": "生菜最后炒，端上桌就吃。其余餐再安排菠菜、西兰花等深色蔬菜，不只盯着这一盘绿色。",
+    "tip": "原笔记来自多咪厨房，核心是“蒜末 + 黄豆酱先炒香，再下生菜”。视频未标油和酱的克数，本站用量是健康搭配建议；黄豆酱含钠，仍需看包装标签。",
     "source": {
-      "platform": "下厨房",
-      "author": "米米橘",
-      "title": "清炒罗马生菜",
-      "url": "https://m.xiachufang.com/recipe/104623839/",
-      "image": "https://i2.chuimg.com/a983f40f11834505aca19b1b1e3fd112_1080w_864h.jpg?imageView2/1/w/640/h/520/q/75/format/jpg",
-      "saves": "208",
-      "cooks": "2",
+      "platform": "小红书",
+      "author": "多咪厨房",
+      "title": "黄豆酱炒生菜（视频做法）",
+      "url": "https://xhslink.cn/o/2bjlnMO40a",
+      "image": "https://sns-webpic-qc.xhscdn.com/202612052251/e9fe710f2ac1d41066f3ee49cd48b98c/spectrum/1040g0k031i93p6kf6q005p0lard5209st7r9kj0!h5_1080jpg",
+      "likes": "7.46 万",
+      "saves": "10 万+",
       "checked": "2026-12-05",
-      "reason": "热度不高，但蒜香清炒、调味简洁，适合给这桌补足蔬菜。本站去掉糖并写明油盐用量。"
+      "reason": "本周指定笔记。公开视频示范蒜末与黄豆酱先炒香，再下生菜大火炒软；无明确克数，本站另列两人控油盐建议。"
+    },
+    "photo": "soybean-lettuce-xhs.webp",
+    "video": {
+      "title": "本周指定：黄豆酱炒生菜",
+      "author": "多咪厨房",
+      "url": "https://xhslink.cn/o/2bjlnMO40a",
+      "note": "约 16 秒，打开原笔记观看。"
+    },
+    "photoSource": {
+      "platform": "小红书",
+      "author": "多咪厨房",
+      "title": "黄豆酱炒生菜视频封面",
+      "url": "https://xhslink.cn/o/2bjlnMO40a",
+      "image": "https://sns-webpic-qc.xhscdn.com/202612052251/e9fe710f2ac1d41066f3ee49cd48b98c/spectrum/1040g0k031i93p6kf6q005p0lard5209st7r9kj0!h5_1080jpg",
+      "label": "指定笔记封面",
+      "checked": "2026-12-05"
     }
   },
   {
@@ -160,13 +267,41 @@
     "difficulty": 2,
     "notes": "耐心煸去水分，分批铺开；不要为了焦香不断补油。",
     "ingredients": [
-      { "name": "杏鲍菇", "amount": 400, "unit": "克" },
-      { "name": "蒜", "amount": 10, "unit": "克" },
-      { "name": "食用油", "amount": 8, "unit": "克" },
-      { "name": "生抽", "amount": 5, "unit": "克" },
-      { "name": "白芝麻", "amount": 3, "unit": "克" },
-      { "name": "孜然粉", "amount": 0.5, "unit": "克" },
-      { "name": "辣椒粉（可省）", "amount": 0.5, "unit": "克" }
+      {
+        "name": "杏鲍菇",
+        "amount": 400,
+        "unit": "克"
+      },
+      {
+        "name": "蒜",
+        "amount": 10,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 8,
+        "unit": "克"
+      },
+      {
+        "name": "生抽",
+        "amount": 5,
+        "unit": "克"
+      },
+      {
+        "name": "白芝麻",
+        "amount": 3,
+        "unit": "克"
+      },
+      {
+        "name": "孜然粉",
+        "amount": 0.5,
+        "unit": "克"
+      },
+      {
+        "name": "辣椒粉（可省）",
+        "amount": 0.5,
+        "unit": "克"
+      }
     ],
     "steps": [
       "杏鲍菇洗净、擦干，切成长薄片或撕成细条。蒜切末，提前称好油和生抽。",
