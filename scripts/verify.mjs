@@ -102,7 +102,8 @@ for (const page of pages) {
   for (const match of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
     const raw = match[1].replaceAll("&amp;", "&");
     if (/^(https?:|data:|mailto:)/.test(raw)) continue;
-    const [path, hash] = raw.split("#");
+    const [pathWithQuery, hash] = raw.split("#");
+    const path = pathWithQuery.split("?")[0];
     const target = path.startsWith("/recipe/")
       ? resolve(out, path.slice(8))
       : resolve(dirname(page), path || ".");

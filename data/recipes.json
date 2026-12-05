@@ -87,7 +87,8 @@
       "author": "美食烹飪秀",
       "url": "https://www.youtube.com/watch?v=AODRce8d8oU",
       "note": "观看切片与推蛋手法；用量以本站两人小份版为准。"
-    }
+    },
+    "cardSummary": "牛肉嫩，鸡蛋软。肉和蛋做成小份，配一大盘蔬菜刚好。"
   },
   {
     "id": "pepper-pork",
@@ -190,7 +191,8 @@
       "adaptation": "下方为本站两人建议配方：缩小肉量，选瘦肉，固定用油和生抽用量。与视频原方分开计算；门店配图不代表该配方成品。",
       "image": "pepper-pork-xhs-reference.webp",
       "imageAlt": "村驴辣椒炒肉视频封面"
-    }
+    },
+    "cardSummary": "青椒先煸香，再与薄肉片合炒。香辣下饭，瘦肉版也有锅气。"
   },
   {
     "id": "garlic-lettuce",
@@ -264,7 +266,8 @@
       "image": "https://sns-webpic-qc.xhscdn.com/202612052251/e9fe710f2ac1d41066f3ee49cd48b98c/spectrum/1040g0k031i93p6kf6q005p0lard5209st7r9kj0!h5_1080jpg",
       "label": "指定笔记封面",
       "checked": "2026-12-05"
-    }
+    },
+    "cardSummary": "蒜末和黄豆酱炒出香气，生菜大火快炒，脆爽又多汁。"
   },
   {
     "id": "king-oyster",
@@ -386,6 +389,7 @@
       "adaptation": "原图主料未给克数，调味使用“勺”。下方以两人共享重新定量，建议减少多种咸味酱料叠加。",
       "image": "king-oyster-author-correction.webp",
       "imageAlt": "nono的美食厨房在评论区发布的肉末杏鲍菇更正版步骤图"
-    }
+    },
+    "cardSummary": "杏鲍菇煸出焦香，裹上肉末和孜然。菌菇与肉一起吃，更有层次。"
   }
 ]
