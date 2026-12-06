@@ -187,9 +187,12 @@
     });
   });
   all("[data-catalog-root]").forEach((root) => {
-    const { entries, axes, choices, pageSize } = JSON.parse(
-      root.querySelector("[data-catalog-data]").textContent,
-    );
+    const {
+      entries,
+      axes,
+      choices,
+      pageSize: defaultPageSize,
+    } = JSON.parse(root.querySelector("[data-catalog-data]").textContent);
     const $ = (selector) => root.querySelector(selector);
     const $$ = (selector) => [...root.querySelectorAll(selector)];
     const filterKeys = [
@@ -213,8 +216,68 @@
       view: "browse",
       axis: "kind",
       page: 1,
+      pageSize: String(defaultPageSize),
     };
     const cards = $$("[data-catalog-card]");
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const cardAnimations = new Set();
+    let revealObserver = null,
+      lastReveal = "";
+    function stopReveals() {
+      revealObserver?.disconnect();
+      cardAnimations.forEach((animation) => animation.cancel());
+      cardAnimations.clear();
+    }
+    function revealCards(visible) {
+      const signature =
+        state.view + ":" + visible.map((c) => c.dataset.catalogCard).join(",");
+      if (signature === lastReveal) return;
+      lastReveal = signature;
+      stopReveals();
+      if (reducedMotion.matches || state.view !== "browse") return;
+      function enter(card, index) {
+        if (card.hidden || typeof card.animate !== "function") return;
+        const animation = card.animate(
+          [
+            { opacity: 0, transform: "translateY(12px)" },
+            { opacity: 1, transform: "translateY(0)" },
+          ],
+          {
+            duration: 280,
+            delay: Math.min(index % 4, 3) * 35,
+            easing: "cubic-bezier(.2,.7,.3,1)",
+            fill: "backwards",
+          },
+        );
+        cardAnimations.add(animation);
+        animation.finished.then(
+          () => cardAnimations.delete(animation),
+          () => cardAnimations.delete(animation),
+        );
+      }
+      if ("IntersectionObserver" in window) {
+        const position = new Map(visible.map((card, index) => [card, index]));
+        const observer = new IntersectionObserver(
+          (items) => {
+            if (revealObserver !== observer) return;
+            for (const item of items)
+              if (item.isIntersecting) {
+                observer.unobserve(item.target);
+                if (!reducedMotion.matches)
+                  enter(item.target, position.get(item.target));
+              }
+          },
+          { threshold: 0.08, rootMargin: "0px 0px 24px 0px" },
+        );
+        revealObserver = observer;
+        visible.forEach((card) => observer.observe(card));
+      } else
+        visible.forEach((card, index) => {
+          const rect = card.getBoundingClientRect();
+          if (rect.top < innerHeight && rect.bottom > 0) enter(card, index);
+        });
+    }
+    reducedMotion.addEventListener("change", stopReveals);
     const dialog = $("[data-filter-dialog]");
     const opener = $("[data-filter-open]");
     let draft = {};
@@ -233,6 +296,9 @@
         ? params.get("axis")
         : "kind";
       state.page = Math.max(1, parseInt(params.get("page"), 10) || 1);
+      state.pageSize = ["12", "24", "all"].includes(params.get("size"))
+        ? params.get("size")
+        : String(defaultPageSize);
       $("[data-catalog-search]").value = state.query;
     }
     function saveURL() {
@@ -253,6 +319,9 @@
       state.page > 1
         ? url.searchParams.set("page", state.page)
         : url.searchParams.delete("page");
+      state.pageSize !== String(defaultPageSize)
+        ? url.searchParams.set("size", state.pageSize)
+        : url.searchParams.delete("size");
       history.replaceState(null, "", url);
     }
     function matches(entry, filters = state) {
@@ -379,11 +448,14 @@
         block: "start",
         behavior: "auto",
       });
-      const current = $('[data-catalog-pages] [aria-current="page"]');
-      if (current) current.focus({ preventScroll: true });
+      $("#catalog-results").focus({ preventScroll: true });
     }
     function update(persist = true) {
       const filtered = entries.filter((e) => matches(e)),
+        pageSize =
+          state.pageSize === "all"
+            ? Math.max(1, filtered.length)
+            : Number(state.pageSize),
         pages = Math.max(1, Math.ceil(filtered.length / pageSize));
       state.page = Math.min(state.page, pages);
       const from = (state.page - 1) * pageSize,
@@ -398,6 +470,20 @@
         : "";
       $("[data-catalog-empty]").hidden = filtered.length > 0;
       $("[data-catalog-pagination]").hidden = pages < 2;
+      $("[data-catalog-top-pagination]").hidden = pages < 2;
+      $$("[data-catalog-page-size]").forEach((b) =>
+        b.setAttribute(
+          "aria-pressed",
+          String(b.dataset.catalogPageSize === state.pageSize),
+        ),
+      );
+      $$("[data-catalog-page-jump]").forEach(
+        (b) =>
+          (b.disabled =
+            b.dataset.catalogPageJump === "prev"
+              ? state.page <= 1
+              : state.page >= pages),
+      );
       $("[data-catalog-prev]").disabled = state.page <= 1;
       $("[data-catalog-next]").disabled = state.page >= pages;
       const pageButtons = $("[data-catalog-pages]");
@@ -457,6 +543,11 @@
       drawActiveFilters();
       drawDistribution(filtered);
       if (persist) saveURL();
+      revealCards(
+        slice.map((e) =>
+          cards.find((card) => card.dataset.catalogCard === e.id),
+        ),
+      );
     }
     function updateDraft() {
       $$("[data-filter-option]").forEach((button) =>
@@ -556,6 +647,20 @@
         state.axis = button.dataset.catalogAxis;
         update();
       }),
+    );
+    $$("[data-catalog-page-size]").forEach((button) =>
+      button.addEventListener("click", () => {
+        state.pageSize = button.dataset.catalogPageSize;
+        state.page = 1;
+        update();
+      }),
+    );
+    $$("[data-catalog-page-jump]").forEach((button) =>
+      button.addEventListener("click", () =>
+        turnPage(
+          state.page + (button.dataset.catalogPageJump === "next" ? 1 : -1),
+        ),
+      ),
     );
     $("[data-catalog-prev]").addEventListener("click", () =>
       turnPage(state.page - 1),
