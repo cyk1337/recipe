@@ -192,7 +192,14 @@
     );
     const $ = (selector) => root.querySelector(selector);
     const $$ = (selector) => [...root.querySelectorAll(selector)];
-    const filterKeys = ["foods", "style", "taste", "method", "status"];
+    const filterKeys = [
+      "foods",
+      "style",
+      "taste",
+      "method",
+      "status",
+      ...(choices.collection ? ["collection"] : []),
+    ];
     let browseDimension = "style";
     const state = {
       kind: "",
@@ -201,6 +208,7 @@
       taste: "",
       method: "",
       status: "",
+      collection: "",
       query: "",
       view: "browse",
       axis: "kind",
@@ -248,6 +256,8 @@
       history.replaceState(null, "", url);
     }
     function matches(entry, filters = state) {
+      if (filters.collection && entry.collection !== filters.collection)
+        return false;
       if (filters.kind && entry.kind !== filters.kind) return false;
       if (filters.foods && !entry.foods.includes(filters.foods)) return false;
       if (filters.style && entry.style !== filters.style) return false;
@@ -438,6 +448,12 @@
         });
         choiceRegion.append(b);
       }
+      $$("[data-recommendation-collection]").forEach((b) =>
+        b.setAttribute(
+          "aria-pressed",
+          String(b.dataset.recommendationCollection === state.collection),
+        ),
+      );
       drawActiveFilters();
       drawDistribution(filtered);
       if (persist) saveURL();
@@ -500,6 +516,13 @@
     $$("[data-catalog-kind]").forEach((button) =>
       button.addEventListener("click", () => {
         state.kind = button.dataset.catalogKind;
+        state.page = 1;
+        update();
+      }),
+    );
+    $$("[data-recommendation-collection]").forEach((b) =>
+      b.addEventListener("click", () => {
+        state.collection = b.dataset.recommendationCollection;
         state.page = 1;
         update();
       }),
