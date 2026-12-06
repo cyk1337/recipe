@@ -1,0 +1,156 @@
+{
+  "version": "1.0",
+  "kicker": "SOUR SPICY POTATO",
+  "equipment": [
+    "厨房秤",
+    "刀板",
+    "26 cm不粘锅"
+  ],
+  "prepTime": 10,
+  "cookTime": 10,
+  "variant": "参考原方短焯后快炒。本站米醋与盐定量，不加糖、鸡精或生抽；酸与淀粉的作用不作未经证实的解释。",
+  "preps": [
+    {
+      "name": "土豆",
+      "glyph": "potato",
+      "cut": "去皮后300 g，切约2 mm细丝",
+      "why": "发绿、明显发芽或苦味土豆不用；先切平面再薄切。"
+    },
+    {
+      "name": "青椒与蒜",
+      "glyph": "pepper",
+      "cut": "椒切细丝，蒜切末",
+      "why": "椒丝与土豆丝接近粗细，干辣椒可省。"
+    },
+    {
+      "name": "冲洗与调味",
+      "glyph": "sauce",
+      "cut": "土豆丝短洗两次后沥干；醋分前后各5 g",
+      "why": "冲洗减少表面淀粉，不能把这道菜算成低碳水。"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切丝，短洗沥干",
+      "time": "8–10分钟",
+      "heat": "不开火",
+      "before": "土豆",
+      "after": "2 mm细丝",
+      "shape": "strips",
+      "detail": "选完好土豆去皮，切薄片再切细丝。流水快速洗两次表面淀粉，沥干；青椒切丝，蒜切末。",
+      "check": "丝均匀，水不再很浑，但不久泡。",
+      "fix": "擦丝器用护手器；粗丝挑出重切，避免半生半熟。",
+      "visual": [
+        "potato:whole",
+        "potato:strips"
+      ]
+    },
+    {
+      "title": "短焯预熟，捞起散汽",
+      "time": "30–60秒参考",
+      "heat": "沸水",
+      "before": "生细丝",
+      "after": "略弯熟一半",
+      "shape": "pot",
+      "detail": "水沸后下土豆丝，变得可弯折、仍有硬度就捞出沥干。锅面炒制还会继续加热。",
+      "check": "不是一压就碎，也不完全硬直。",
+      "fix": "本步不额外加盐油；粗细不同以状态调时长。",
+      "visual": [
+        "potato:strips",
+        "potato:pot"
+      ]
+    },
+    {
+      "title": "蒜辣出香，土豆入锅",
+      "time": "1分钟",
+      "heat": "中火",
+      "before": "香料与丝",
+      "after": "翻散土豆丝",
+      "shape": "julienne-pan",
+      "detail": "锅内8 g油，小火短炒蒜末和干辣椒，香味出来下土豆丝，转中火翻散。",
+      "check": "干椒红棕不黑，土豆不结团。",
+      "fix": "油不烧冒烟；辣椒焦了会苦，立即降火。",
+      "visual": [
+        "potato:strips",
+        "potato:julienne-pan"
+      ]
+    },
+    {
+      "title": "青椒与醋，炒到无生芯",
+      "time": "1–2分钟参考",
+      "heat": "中大火",
+      "before": "土豆丝与椒",
+      "after": "熟脆酸香",
+      "shape": "julienne-pan",
+      "detail": "加入青椒、5 g米醋与0.8 g盐，快速翻拌到土豆无生硬芯，再加余5 g醋。",
+      "check": "土豆熟脆有弹性，椒丝刚软。",
+      "fix": "口感脆不等于生；丝仍硬可补一小勺水继续炒。",
+      "visual": [
+        "pepper:pieces",
+        "potato:julienne-pan"
+      ]
+    },
+    {
+      "title": "装盘，主食相应减量",
+      "time": "约30秒",
+      "heat": "关火",
+      "before": "熟脆细丝",
+      "after": "酸辣成品",
+      "shape": "julienne-plate",
+      "detail": "立刻装盘。土豆属于薯类，有淀粉；这餐米饭可以按食量减少，另配叶菜与蛋白来源。",
+      "check": "盘底少汁，酸味明显但不过咸。",
+      "fix": "不把焯洗后的土豆宣传成无碳水。",
+      "visual": [
+        "potato:julienne-pan",
+        "potato:julienne-plate"
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "name": "土豆支路",
+      "input": "土豆300 g",
+      "prep": "2 mm丝 → 短洗",
+      "cook": "短焯 → 快炒",
+      "join": "步骤04熟脆"
+    },
+    {
+      "name": "酸辣支路",
+      "input": "醋10 g / 干椒1 g",
+      "prep": "预先分量",
+      "cook": "蒜辣短炒，醋分两次",
+      "join": "步骤05上桌"
+    }
+  ],
+  "finish": [
+    "土豆熟脆有弹性，椒丝刚软。",
+    "盘底少汁，酸味明显但不过咸。"
+  ],
+  "troubles": [
+    "口感脆不等于生；丝仍硬可补一小勺水继续炒。",
+    "不把焯洗后的土豆宣传成无碳水。"
+  ],
+  "storage": "熟食两小时内分装浅盒并冷藏至 4°C 或以下；环境高于 32°C 时缩短为一小时。冷藏 3–4 天内吃完，复热中心达到 74°C。",
+  "references": [
+    {
+      "title": "酸辣土豆丝",
+      "url": "https://m.xiachufang.com/recipe/107497074/",
+      "type": "做法参考"
+    },
+    {
+      "title": "FoodSafety.gov：熟度与复热",
+      "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-cooking-temperature",
+      "type": "食品安全"
+    }
+  ],
+  "scaleMode": "linear",
+  "scaleNote": "清单按人数换算；切配尺寸和每批装锅量不变，增加人数时分批。",
+  "synthesis": {
+    "title": "细丝先均匀，短焯再快炒",
+    "points": [
+      "土豆先修正粗细，再谈脆爽。",
+      "保留短焯与快炒，去掉多种重复咸味。",
+      "醋调味，土豆仍是淀粉来源。"
+    ]
+  }
+}

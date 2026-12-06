@@ -1,5 +1,23 @@
 [
   {
+    "id": "minced-pork-tofu",
+    "kind": "荤菜",
+    "style": "家常风味",
+    "method": "炒 / 煸",
+    "foods": [
+      "猪肉",
+      "大豆制品",
+      "菌菇"
+    ],
+    "ingredients": [
+      "肉末",
+      "嫩豆腐",
+      "香菇"
+    ],
+    "taste": "咸鲜",
+    "note": "肉末先炒香，嫩豆腐轻煨，薄汁裹住每一口。"
+  },
+  {
     "id": "cilantro-beef-rolls",
     "kind": "荤菜",
     "style": "家常风味",
@@ -301,5 +319,140 @@
     ],
     "taste": "咸鲜",
     "note": "锅里先有足够蒸汽，再看鱼的中心熟度"
+  },
+  {
+    "id": "tomato-eggs",
+    "kind": "素菜",
+    "style": "家常风味",
+    "method": "炒 / 煸",
+    "foods": [
+      "蔬菜",
+      "蛋类"
+    ],
+    "ingredients": [
+      "番茄",
+      "鸡蛋"
+    ],
+    "taste": "酸甜",
+    "note": "常见食材、15分钟上桌，适合练习蛋与番茄分开控火。"
+  },
+  {
+    "id": "shrimp-egg-custard",
+    "kind": "荤菜",
+    "style": "家常风味",
+    "method": "蒸",
+    "foods": [
+      "鱼虾",
+      "蛋类"
+    ],
+    "ingredients": [
+      "虾仁",
+      "玉子豆腐",
+      "鸡蛋"
+    ],
+    "taste": "咸鲜",
+    "note": "用蒸制换一次炒菜，练好蛋水比例和分阶段放虾。"
+  },
+  {
+    "id": "winter-melon-soup",
+    "kind": "汤羹",
+    "style": "家常风味",
+    "method": "炖 / 煮",
+    "foods": [
+      "蔬菜"
+    ],
+    "ingredients": [
+      "冬瓜",
+      "葱",
+      "姜"
+    ],
+    "taste": "清淡",
+    "note": "清水、冬瓜和葱姜就能做，适合作为口味清淡的配汤。"
+  },
+  {
+    "id": "sour-spicy-potato",
+    "kind": "素菜",
+    "style": "家常风味",
+    "method": "炒 / 煸",
+    "foods": [
+      "薯类",
+      "蔬菜"
+    ],
+    "ingredients": [
+      "土豆",
+      "青椒"
+    ],
+    "taste": "酸辣",
+    "note": "练细丝、短焯和快炒，酸辣口味给清淡餐桌一点变化。"
+  },
+  {
+    "id": "garlic-zucchini",
+    "kind": "素菜",
+    "style": "家常风味",
+    "method": "炒 / 煸",
+    "foods": [
+      "蔬菜"
+    ],
+    "ingredients": [
+      "西葫芦",
+      "蒜"
+    ],
+    "taste": "蒜香",
+    "note": "常见蔬菜换个口感，蒜香轻炒，适合搭配味道较浓的主菜。"
+  },
+  {
+    "id": "pumpkin-millet-porridge",
+    "kind": "主食",
+    "style": "家常风味",
+    "method": "炖 / 煮",
+    "foods": [
+      "谷物",
+      "蔬菜",
+      "奶类"
+    ],
+    "ingredients": [
+      "小米",
+      "南瓜",
+      "牛奶"
+    ],
+    "taste": "清甜",
+    "note": "给主食加一点谷物变化，南瓜与牛奶带来温和甜味，不另加糖。"
+  },
+  {
+    "id": "shiitake-chicken-rice",
+    "kind": "主食",
+    "style": "家常风味",
+    "method": "焖",
+    "foods": [
+      "谷物",
+      "禽肉",
+      "菌菇",
+      "蔬菜"
+    ],
+    "ingredients": [
+      "大米",
+      "鸡腿肉",
+      "香菇"
+    ],
+    "taste": "咸鲜",
+    "note": "米饭、鸡肉与菌菇一起安排，适合想省一道菜的日子。"
+  },
+  {
+    "id": "green-peppercorn-bass",
+    "kind": "荤菜",
+    "style": "川味灵感",
+    "method": "炖 / 煮",
+    "foods": [
+      "鱼虾",
+      "蔬菜",
+      "菌菇"
+    ],
+    "ingredients": [
+      "鲈鱼",
+      "青花椒",
+      "生菜"
+    ],
+    "taste": "椒麻鲜香",
+    "note": "清蒸鱼之外的椒香选择，鱼片薄浆、微沸煮熟，麻度可以调整。"
   }
 ]

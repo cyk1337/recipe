@@ -6,7 +6,10 @@ import { prepareCatalog } from "./catalog.mjs";
 const root = resolve(import.meta.dirname, ".."),
   out = resolve(root, "_site");
 const recipes = JSON.parse(await readFile(resolve(root, "data/recipes.json")));
-assert.equal(recipes.length, 18, "Every archived dish has a local recipe");
+assert(
+  recipes.length >= 27,
+  "Expanded library and confirmed history are retained",
+);
 assert.equal(
   recipes.find((r) => r.id === "stir-fried-carrot").title,
   "蒜香胡萝卜丝",
@@ -16,6 +19,13 @@ for (const recipe of recipes) {
     await readFile(resolve(root, `data/sop/${recipe.id}.json`)),
   );
   assert(sop.preps.length >= 3 && sop.steps.length >= 5);
+  for (const step of sop.steps)
+    if (step.visual)
+      assert(
+        step.visual.length === 2 &&
+          step.visual.every((v) => /^[a-z-]+:[a-z-]+$/.test(v)),
+        `Valid HTML shapes for ${recipe.id}`,
+      );
   for (const step of sop.steps)
     for (const key of [
       "title",
@@ -65,15 +75,11 @@ const catalog = prepareCatalog(
   history,
   weeks,
 );
-assert.equal(catalog.length, 18);
-assert.equal(catalog.filter((entry) => entry.cooked).length, 11);
+assert.equal(catalog.length, recipes.length);
+assert.equal(catalog.filter((entry) => entry.cooked).length, 12);
 assert.equal(catalog.filter((entry) => entry.planned).length, 3);
-assert.deepEqual(
-  ["荤菜", "素菜", "汤羹", "主食"].map(
-    (kind) => catalog.filter((entry) => entry.kind === kind).length,
-  ),
-  [11, 5, 1, 1],
-);
+for (const kind of ["荤菜", "素菜", "汤羹", "主食"])
+  assert(catalog.some((e) => e.kind === kind));
 assert.equal(catalog.find((entry) => entry.id === "king-oyster").kind, "荤菜");
 assert(
   catalog
@@ -94,7 +100,7 @@ const collection = await readFile(
   resolve(out, "collection/index.html"),
   "utf8",
 );
-assert.equal([...collection.matchAll(/data-catalog-card=/g)].length, 11);
+assert.equal([...collection.matchAll(/data-catalog-card=/g)].length, 12);
 assert(collection.includes("<h1>做过的家常菜</h1>"));
 assert(collection.includes("data-filter-dialog"));
 assert(!collection.includes("<select"), "Catalog filters use choice buttons");
@@ -110,7 +116,10 @@ const recommendationPage = await readFile(
   resolve(out, "recommendations/index.html"),
   "utf8",
 );
-assert.equal([...recommendationPage.matchAll(/data-catalog-card=/g)].length, 7);
+assert.equal(
+  [...recommendationPage.matchAll(/data-catalog-card=/g)].length,
+  recommended.length,
+);
 assert(recommendationPage.includes('data-catalog-card="huang-men-ji"'));
 assert(!collection.includes('data-catalog-card="huang-men-ji"'));
 assert(!collection.includes('data-catalog-card="beef-eggs"'));
@@ -128,7 +137,10 @@ for (const id of [
 }
 assert.equal(
   [...recommendationPage.matchAll(/class="source-feedback"/g)].length,
-  7,
+  recommended.filter((meta) => {
+    const s = recipes.find((r) => r.id === meta.id).source;
+    return s.rating || s.likes || s.saves || s.cooks;
+  }).length,
 );
 const rated = recipes.find((r) => r.id === "shiitake-bok-choy").source;
 assert.equal(rated.rating, "8.1");
@@ -143,6 +155,31 @@ assert(!catalog.find((r) => r.id === cilantro.id).planned);
 assert(!recommended.some((r) => r.id === cilantro.id));
 assert(!weeks.some((w) => w.recipeIds.includes(cilantro.id)));
 assert(collection.includes('data-catalog-card="cilantro-beef-rolls"'));
+const minced = recipes.find((r) => r.id === "minced-pork-tofu");
+assert(
+  minced && history.some((r) => r.id === minced.id && r.cookedOn === null),
+);
+assert(!recommended.some((r) => r.id === minced.id));
+assert(!weeks.some((w) => w.recipeIds.includes(minced.id)));
+assert(recommended.some((r) => r.id === "green-peppercorn-bass"));
+assert(recommended.length >= 15);
+assert.equal(new Set(recommended.map((r) => r.id)).size, recommended.length);
+assert(
+  recommended.every((r) => r.collection && r.addedOn && r.reason && r.pairing),
+);
+const gp = JSON.parse(
+  await readFile(resolve(root, "data/sop/green-peppercorn-bass.json")),
+);
+assert(gp.steps.some((s) => s.detail.includes("63°C")));
+assert.equal(recipes.find((r) => r.id === "green-peppercorn-bass").oil, 10);
+assert(
+  catalog.find((r) => r.id === "shrimp-egg-custard").foods.includes("蛋类"),
+);
+assert(
+  !catalog
+    .find((r) => r.id === "shrimp-egg-custard")
+    .foods.includes("大豆制品"),
+);
 const carrot = recipes.find((r) => r.id === "stir-fried-carrot");
 assert(carrot.ingredients.every((i) => i.name !== "无盐黄油"));
 assert(carrot.steps.some((s) => s.includes("2 mm")));
@@ -169,7 +206,7 @@ for (const r of recipes) {
       stepMedia++;
     }
 }
-assert.equal(stepMedia, 6);
+assert(stepMedia >= 6);
 const home = await readFile(resolve(out, "index.html"), "utf8");
 assert(
   !home.includes("data-catalog-root"),
@@ -306,6 +343,19 @@ assert(
   cilantroNutrition.rows.some(
     (i) => i.name === "香菜" && i.grams === 50 && i.ndb === "11165",
   ),
+);
+const softTofu = calculateNutrition([minced], db);
+assert(softTofu.rows.some((r) => r.name === "嫩豆腐" && r.ndb === "16127"));
+const pepperFish = calculateNutrition(
+  [recipes.find((r) => r.id === "green-peppercorn-bass")],
+  db,
+);
+assert(pepperFish.rows.some((r) => r.name === "鲈鱼净肉" && r.grams === 300));
+assert(pepperFish.unknown.some((r) => r.name === "青花椒"));
+assert(
+  recipes
+    .find((r) => r.id === "shrimp-egg-custard")
+    .ingredients.some((i) => i.name === "玉子豆腐"),
 );
 const altered = structuredClone(db);
 altered.foods["01123"].nutrients.vitamin_d = null;

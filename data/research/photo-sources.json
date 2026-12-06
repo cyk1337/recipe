@@ -178,5 +178,95 @@
     "retrieved": "2026-12-06",
     "local": "photos/cilantro-beef-rolls.webp",
     "bytes": 128470
+  },
+  {
+    "recipe": "minced-pork-tofu",
+    "source": "https://m.xiachufang.com/recipe/104697207/",
+    "image": "https://i2.chuimg.com/de5502b3309d4388a885900139021a49_4032w_3024h.jpg",
+    "author": "小何的减脂日常",
+    "platform": "下厨房",
+    "retrieved": "2026-12-06",
+    "local": "photos/minced-pork-tofu.webp",
+    "bytes": 134036
+  },
+  {
+    "recipe": "tomato-eggs",
+    "source": "https://m.xiachufang.com/recipe/104493058/",
+    "image": "https://i2.chuimg.com/adcb20d4547d4f598f8d3f7f14928ba3_1280w_1024h.jpg",
+    "author": "cheese喵喵喵喵喵",
+    "platform": "下厨房",
+    "retrieved": "2026-12-06",
+    "local": "photos/tomato-eggs.webp",
+    "bytes": 92564
+  },
+  {
+    "recipe": "shrimp-egg-custard",
+    "source": "https://m.xiachufang.com/recipe/106072650/",
+    "image": "https://i2.chuimg.com/d0b28afca63b43eb9ab94d9415c8ed06_3024w_3024h.jpg",
+    "author": "爱吃水果爱下厨的小蘑菇",
+    "platform": "下厨房",
+    "retrieved": "2026-12-06",
+    "local": "photos/shrimp-egg-custard.webp",
+    "bytes": 137606
+  },
+  {
+    "recipe": "winter-melon-soup",
+    "source": "https://m.xiachufang.com/recipe/103499766/",
+    "image": "https://i2.chuimg.com/20c4cd059c4147bdb2afbfedb9567dbb_592w_392h.png",
+    "author": "手机用户8953_4hfi",
+    "platform": "下厨房",
+    "retrieved": "2026-12-06",
+    "local": "photos/winter-melon-soup.webp",
+    "bytes": 10304
+  },
+  {
+    "recipe": "sour-spicy-potato",
+    "source": "https://m.xiachufang.com/recipe/107497074/",
+    "image": "https://i2.chuimg.com/8845126914e3441eb621bd6acdc13e6e_1170w_1425h.jpg",
+    "author": "橙moon",
+    "platform": "下厨房",
+    "retrieved": "2026-12-06",
+    "local": "photos/sour-spicy-potato.webp",
+    "bytes": 105598
+  },
+  {
+    "recipe": "garlic-zucchini",
+    "source": "https://m.xiachufang.com/recipe/106163145/",
+    "image": "https://i2.chuimg.com/fd713f93786a464994b6a7da1f8e56ad_2934w_2745h.jpg",
+    "author": "爱吃的潘小厨",
+    "platform": "下厨房",
+    "retrieved": "2026-12-06",
+    "local": "photos/garlic-zucchini.webp",
+    "bytes": 133042
+  },
+  {
+    "recipe": "pumpkin-millet-porridge",
+    "source": "https://m.xiachufang.com/recipe/262726/",
+    "image": "https://i2.chuimg.com/539100fe873411e6a9a10242ac110002_690w_456h.jpg",
+    "author": "米瑞食记",
+    "platform": "下厨房",
+    "retrieved": "2026-12-06",
+    "local": "photos/pumpkin-millet-porridge.webp",
+    "bytes": 43036
+  },
+  {
+    "recipe": "shiitake-chicken-rice",
+    "source": "https://m.xiachufang.com/recipe/100049947/",
+    "image": "https://i2.chuimg.com/6807f85c880c11e6a9a10242ac110002_600w_400h.jpg",
+    "author": "0夏天0",
+    "platform": "下厨房",
+    "retrieved": "2026-12-06",
+    "local": "photos/shiitake-chicken-rice.webp",
+    "bytes": 38704
+  },
+  {
+    "recipe": "green-peppercorn-bass",
+    "source": "https://post.smzdm.com/p/a7pnvxkg/",
+    "image": "https://qnam.smzdm.com/202410/08/6705438784e897654.jpg_e1080.jpg",
+    "author": "猫仔仔",
+    "platform": "什么值得买",
+    "retrieved": "2026-12-06",
+    "local": "photos/green-peppercorn-bass.webp",
+    "bytes": 94842
   }
 ]

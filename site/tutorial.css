@@ -1995,3 +1995,82 @@ body[data-home="true"] #shopping {
   background: repeating-linear-gradient(75deg, #9fbb80 0 9px, #adc790 9px 15px);
   border-radius: 32% 45% 30% 45%;
 }
+.recommendation-collections {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 17px 0 4px;
+}
+.recommendation-collections button {
+  padding: 8px 14px;
+  border: 1px solid #c8d2bd;
+  border-radius: 6px;
+  font-size: 12px;
+  color: var(--green);
+  background: transparent;
+}
+.recommendation-collections button[aria-pressed="true"] {
+  color: var(--white);
+  background: var(--green);
+  border-color: var(--green);
+}
+.cut-tomato i {
+  background: #dc8867;
+  border-color: #9e6248;
+  border-radius: 45% 30% 28% 38%;
+}
+.cut-wintermelon i {
+  background: #e2e6ca;
+  border-color: #a6b193;
+  height: 34px;
+  border-radius: 5px 18px 4px 7px;
+}
+.cut-zucchini i {
+  background: #d9dfaa;
+  border-left: 5px solid #81a16b;
+  border-radius: 6px 12px 5px 6px;
+}
+.cut-pumpkin i {
+  background: #e7bd71;
+  border-color: #b69053;
+  border-radius: 4px 7px 3px 9px;
+}
+.cut-peppercorn i {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #7d9669;
+  border: 1px solid #627b55;
+  box-shadow:
+    9px 10px #7d9669,
+    3px 25px #9aac78,
+    17px 33px #7d9669,
+    -5px 40px #9aac78;
+}
+@media (max-width: 650px) {
+  .recommendation-collections {
+    gap: 6px;
+    padding-top: 13px;
+  }
+  .recommendation-collections button {
+    padding: 7px 10px;
+    font-size: 11px;
+  }
+}
+.cut-fish-slice i {
+  display: block;
+  width: 30px;
+  height: 43px;
+  border-radius: 18% 24% 12% 32%;
+  background: #e3dfca;
+  border: 1px solid #a4ac99;
+  border-top: 4px solid #8a9a8c;
+  box-shadow: 1px 2px #6b796519;
+}
+.cut-tofu-soft i {
+  background: #f5edce;
+  border: 1px solid #c4b999;
+  border-radius: 3px;
+  width: 31px;
+  height: 29px;
+}

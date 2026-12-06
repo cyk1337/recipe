@@ -130,8 +130,8 @@ const routes = {
     ["rice:pan", "rice:plate"],
   ],
 };
-export function processVisual(id, index, phase) {
-  const [food, form] = routes[id][index][phase].split(":");
+export function processVisual(id, index, phase, stepVisual) {
+  const [food, form] = (stepVisual || routes[id][index])[phase].split(":");
   const vessel = [
     "pan",
     "fold",

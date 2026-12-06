@@ -1,5 +1,25 @@
 [
   {
+    "id": "minced-pork-tofu",
+    "title": "肉末豆腐",
+    "cookedOn": null,
+    "category": "荤菜",
+    "photo": "minced-pork-tofu.webp",
+    "photoWidth": 1000,
+    "photoHeight": 750,
+    "photoSource": {
+      "platform": "下厨房",
+      "author": "小何的减脂日常",
+      "title": "肉末嫩豆腐｜嫩滑口感爽口！这道快手菜超级下饭！！（减脂少油版）",
+      "url": "https://m.xiachufang.com/recipe/104697207/",
+      "image": "https://i2.chuimg.com/de5502b3309d4388a885900139021a49_4032w_3024h.jpg",
+      "checked": "2026-12-06",
+      "saves": "33.4万",
+      "cooks": "2303",
+      "reason": "肉末先炒香，嫩豆腐轻煨，薄汁裹住每一口。"
+    }
+  },
+  {
     "id": "cilantro-beef-rolls",
     "title": "香菜肥牛卷",
     "cookedOn": null,

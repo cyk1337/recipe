@@ -1301,6 +1301,254 @@
         "zinc": 0.5,
         "selenium": 0.9
       }
+    },
+    "16127": {
+      "ndb": "16127",
+      "description": "TOFU,SOFT,PREP W/CA SULFATE&MAGNESIUM CHLORIDE (NIGARI)",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 61.0,
+        "protein": 7.17,
+        "fat": 3.69,
+        "carbs": 1.18,
+        "fiber": 0.2,
+        "saturated": 0.533,
+        "vitamin_a": 0.0,
+        "vitamin_c": 0.2,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.01,
+        "vitamin_k": 2.0,
+        "b1": 0.047,
+        "b2": 0.037,
+        "b6": 0.052,
+        "folate": 44.0,
+        "b12": 0.0,
+        "calcium": 111.0,
+        "iron": 1.11,
+        "magnesium": 27.0,
+        "phosphorus": 92.0,
+        "potassium": 120.0,
+        "sodium": 8.0,
+        "zinc": 0.64,
+        "selenium": 8.9
+      }
+    },
+    "11529": {
+      "ndb": "11529",
+      "description": "TOMATOES,RED,RIPE,RAW,YEAR RND AVERAGE",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 18.0,
+        "protein": 0.88,
+        "fat": 0.2,
+        "carbs": 3.89,
+        "fiber": 1.2,
+        "saturated": 0.028,
+        "vitamin_a": 42.0,
+        "vitamin_c": 13.7,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.54,
+        "vitamin_k": 7.9,
+        "b1": 0.037,
+        "b2": 0.019,
+        "b6": 0.08,
+        "folate": 15.0,
+        "b12": 0.0,
+        "calcium": 10.0,
+        "iron": 0.27,
+        "magnesium": 11.0,
+        "phosphorus": 24.0,
+        "potassium": 237.0,
+        "sodium": 5.0,
+        "zinc": 0.17,
+        "selenium": 0.0
+      }
+    },
+    "11593": {
+      "ndb": "11593",
+      "description": "WAXGOURD,(CHINESE PRESERVING MELON),RAW",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 13.0,
+        "protein": 0.4,
+        "fat": 0.2,
+        "carbs": 3.0,
+        "fiber": 2.9,
+        "saturated": 0.016,
+        "vitamin_a": 0.0,
+        "vitamin_c": 13.0,
+        "vitamin_d": 0.0,
+        "vitamin_e": null,
+        "vitamin_k": null,
+        "b1": 0.04,
+        "b2": 0.11,
+        "b6": 0.035,
+        "folate": 5.0,
+        "b12": 0.0,
+        "calcium": 19.0,
+        "iron": 0.4,
+        "magnesium": 10.0,
+        "phosphorus": 19.0,
+        "potassium": 6.0,
+        "sodium": 111.0,
+        "zinc": 0.61,
+        "selenium": 0.2
+      }
+    },
+    "11477": {
+      "ndb": "11477",
+      "description": "SQUASH,SMMR,ZUCCHINI,INCL SKN,RAW",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 17.0,
+        "protein": 1.21,
+        "fat": 0.32,
+        "carbs": 3.11,
+        "fiber": 1.0,
+        "saturated": 0.084,
+        "vitamin_a": 10.0,
+        "vitamin_c": 17.9,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.12,
+        "vitamin_k": 4.3,
+        "b1": 0.045,
+        "b2": 0.094,
+        "b6": 0.163,
+        "folate": 24.0,
+        "b12": 0.0,
+        "calcium": 16.0,
+        "iron": 0.37,
+        "magnesium": 18.0,
+        "phosphorus": 38.0,
+        "potassium": 261.0,
+        "sodium": 8.0,
+        "zinc": 0.32,
+        "selenium": 0.2
+      }
+    },
+    "11422": {
+      "ndb": "11422",
+      "description": "PUMPKIN,RAW",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 26.0,
+        "protein": 1.0,
+        "fat": 0.1,
+        "carbs": 6.5,
+        "fiber": 0.5,
+        "saturated": 0.052,
+        "vitamin_a": 426.0,
+        "vitamin_c": 9.0,
+        "vitamin_d": 0.0,
+        "vitamin_e": 1.06,
+        "vitamin_k": 1.1,
+        "b1": 0.05,
+        "b2": 0.11,
+        "b6": 0.061,
+        "folate": 16.0,
+        "b12": 0.0,
+        "calcium": 21.0,
+        "iron": 0.8,
+        "magnesium": 12.0,
+        "phosphorus": 44.0,
+        "potassium": 340.0,
+        "sodium": 1.0,
+        "zinc": 0.32,
+        "selenium": 0.3
+      }
+    },
+    "20031": {
+      "ndb": "20031",
+      "description": "MILLET,RAW",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 378.0,
+        "protein": 11.02,
+        "fat": 4.22,
+        "carbs": 72.85,
+        "fiber": 8.5,
+        "saturated": 0.723,
+        "vitamin_a": 0.0,
+        "vitamin_c": 0.0,
+        "vitamin_d": 0.0,
+        "vitamin_e": 0.05,
+        "vitamin_k": 0.9,
+        "b1": 0.421,
+        "b2": 0.29,
+        "b6": 0.384,
+        "folate": 85.0,
+        "b12": 0.0,
+        "calcium": 8.0,
+        "iron": 3.01,
+        "magnesium": 114.0,
+        "phosphorus": 285.0,
+        "potassium": 195.0,
+        "sodium": 5.0,
+        "zinc": 1.68,
+        "selenium": 2.7
+      }
+    },
+    "01082": {
+      "ndb": "01082",
+      "description": "MILK,LOWFAT,FLUID,1% MILKFAT,W/ ADDED VIT A & VITAMIN D",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 42.0,
+        "protein": 3.37,
+        "fat": 0.97,
+        "carbs": 4.99,
+        "fiber": 0.0,
+        "saturated": 0.633,
+        "vitamin_a": 58.0,
+        "vitamin_c": 0.0,
+        "vitamin_d": 1.2,
+        "vitamin_e": 0.01,
+        "vitamin_k": 0.1,
+        "b1": 0.02,
+        "b2": 0.185,
+        "b6": 0.037,
+        "folate": 5.0,
+        "b12": 0.47,
+        "calcium": 125.0,
+        "iron": 0.03,
+        "magnesium": 11.0,
+        "phosphorus": 95.0,
+        "potassium": 150.0,
+        "sodium": 44.0,
+        "zinc": 0.42,
+        "selenium": 3.3
+      }
+    },
+    "15003": {
+      "ndb": "15003",
+      "description": "BASS,FRSH H2O,MXD SP,RAW",
+      "basis": "per 100 g edible portion",
+      "nutrients": {
+        "energy": 114.0,
+        "protein": 18.86,
+        "fat": 3.69,
+        "carbs": 0.0,
+        "fiber": 0.0,
+        "saturated": 0.78,
+        "vitamin_a": 30.0,
+        "vitamin_c": 2.0,
+        "vitamin_d": null,
+        "vitamin_e": null,
+        "vitamin_k": null,
+        "b1": 0.075,
+        "b2": 0.074,
+        "b6": 0.12,
+        "folate": 15.0,
+        "b12": 2.0,
+        "calcium": 80.0,
+        "iron": 1.49,
+        "magnesium": 30.0,
+        "phosphorus": 200.0,
+        "potassium": 356.0,
+        "sodium": 70.0,
+        "zinc": 0.65,
+        "selenium": 12.6
+      }
     }
   },
   "mapping": {
@@ -1490,6 +1738,38 @@
     "香菜": {
       "ndb": "11165",
       "note": "以生香菜叶近似带嫩梗香菜，实际叶梗比例会改变含量。"
+    },
+    "嫩豆腐": {
+      "ndb": "16127",
+      "note": "以硫酸钙/卤水软豆腐近似；不是玉子豆腐，钙随凝固剂和品牌变化。"
+    },
+    "番茄": {
+      "ndb": "11529",
+      "note": "生红番茄通用条目。"
+    },
+    "冬瓜": {
+      "ndb": "11593",
+      "note": "去皮去籽冬瓜可食部分。"
+    },
+    "西葫芦": {
+      "ndb": "11477",
+      "note": "带皮生西葫芦；去软籽后的重量近似。"
+    },
+    "南瓜": {
+      "ndb": "11422",
+      "note": "生南瓜可食部分，品种含糖与水分差异较大。"
+    },
+    "小米": {
+      "ndb": "20031",
+      "note": "生小米干重，不能用熟粥重量套成分。"
+    },
+    "低脂牛奶": {
+      "ndb": "01082",
+      "note": "用1%脂肪强化牛奶条目近似；当地包装可能未强化维生素A/D，相关值仅作条目估算。"
+    },
+    "鲈鱼净肉": {
+      "ndb": "15003",
+      "note": "用淡水鲈形鱼混合种生净肉近似；实际鲈鱼物种与脂肪含量会不同。"
     }
   },
   "unknown": {
@@ -1507,7 +1787,9 @@
     "处理净鲈鱼（带骨）": "带骨整鱼重量不等于可食鱼肉，需去骨后的净重才能估算；鱼肉的蛋白质与能量未计入此小计。",
     "肥牛卷": "肥瘦比例、部位与原切/调理配方差异大，需实际产品标签；未用瘦牛里脊替代，牛肉营养尚未计入此小计。",
     "米醋": "品牌酸度与添加糖钠不同，待产品标签。",
-    "熟白芝麻": "待适配去皮与烘烤条目；3 g尚未计入。"
+    "熟白芝麻": "待适配去皮与烘烤条目；3 g尚未计入。",
+    "玉子豆腐": "通常为蛋制品，品牌配方与钠不同，待包装标签；不套大豆豆腐条目。",
+    "青花椒": "缺适配条目，香料部分未计入；汤与花椒可能并未全部食用。"
   },
   "exclude": [
     "清水"

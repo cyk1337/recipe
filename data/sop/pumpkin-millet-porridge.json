@@ -1,0 +1,156 @@
+{
+  "version": "1.0",
+  "kicker": "PUMPKIN MILLET PORRIDGE",
+  "equipment": [
+    "厚底煮锅",
+    "长柄勺",
+    "厨房秤"
+  ],
+  "prepTime": 8,
+  "cookTime": 32,
+  "variant": "主参考是牛奶南瓜小米粥，本站保留牛奶但去掉糖、盐和肉桂，增加清水便于控稠，不把“养胃”当疗效。",
+  "preps": [
+    {
+      "name": "小米",
+      "glyph": "rice",
+      "cut": "70 g干重，冲洗沥干",
+      "why": "不靠反复搓洗把米脂洗掉，挑去明显杂质。"
+    },
+    {
+      "name": "南瓜",
+      "glyph": "pumpkin",
+      "cut": "200 g去皮去籽净重，切1.5 cm块",
+      "why": "小块更容易煮软，先放稳再削皮。"
+    },
+    {
+      "name": "牛奶与水",
+      "glyph": "sauce",
+      "cut": "水650 ml、低脂奶200 g分开放",
+      "why": "牛奶后下以免溢锅，乳糖不耐可用无乳糖奶；按包装另记营养。"
+    }
+  ],
+  "steps": [
+    {
+      "title": "洗米切瓜，先备水",
+      "time": "6–8分钟",
+      "heat": "不开火",
+      "before": "小米与南瓜",
+      "after": "干净米粒和块",
+      "shape": "chunks",
+      "detail": "小米快速冲洗，南瓜去硬皮籽切1.5 cm块，牛奶量好冷藏备用。",
+      "check": "南瓜块大小接近，量用干小米。",
+      "fix": "不把煮熟后的粥重当干米重计算营养。",
+      "visual": [
+        "pumpkin:whole",
+        "pumpkin:chunks"
+      ]
+    },
+    {
+      "title": "水沸下米，轻搅防沉",
+      "time": "2–3分钟",
+      "heat": "大火转小火",
+      "before": "水与小米",
+      "after": "开始沸煮",
+      "shape": "pot",
+      "detail": "650 ml水煮沸，缓慢倒小米并搅拌，转小火留缝煮。",
+      "check": "米粒分散，锅底不结块。",
+      "fix": "泡沫上升就降火，不能盖严离开。",
+      "visual": [
+        "rice:pieces",
+        "rice:pot"
+      ]
+    },
+    {
+      "title": "加入南瓜，小火慢煮",
+      "time": "20–25分钟参考",
+      "heat": "小火",
+      "before": "半熟米与瓜",
+      "after": "软熟粥底",
+      "shape": "simmer",
+      "detail": "加入南瓜，保持小泡，每隔几分钟沿底轻搅。煮到小米无硬芯，南瓜筷子可压开。",
+      "check": "米熟透、瓜软，仍有流动水分。",
+      "fix": "过稠就补少量热水，不能干烧。",
+      "visual": [
+        "pumpkin:chunks",
+        "rice:simmer"
+      ]
+    },
+    {
+      "title": "牛奶后下，温和加热",
+      "time": "3–5分钟",
+      "heat": "小火",
+      "before": "熟粥与牛奶",
+      "after": "奶香浓粥",
+      "shape": "pot",
+      "detail": "加入200 g牛奶轻搅，加热到全锅冒热气、边缘小泡，再关火。压碎部分南瓜增加自然稠度。",
+      "check": "没有糊底奶味，粥可缓慢流动。",
+      "fix": "不需要把水煮干再倒奶，也不大火滚到溢锅。",
+      "visual": [
+        "sauce:liquid",
+        "rice:pot"
+      ]
+    },
+    {
+      "title": "稍放降温，配餐食用",
+      "time": "约3分钟",
+      "heat": "离火",
+      "before": "热浓粥",
+      "after": "软糯成品",
+      "shape": "bowl",
+      "detail": "盛碗稍降温再吃。本站不加糖盐，配一份鸡蛋或豆制品与蔬菜；原图肉桂为参考装饰，本站省去。",
+      "check": "小米熟软，甜味来自南瓜与奶。",
+      "fix": "不宣称治胃病；粥也计入主食，不是随意不限量饮料。",
+      "visual": [
+        "rice:pot",
+        "rice:bowl"
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "name": "谷物支路",
+      "input": "小米70 g",
+      "prep": "洗净",
+      "cook": "小火煮无硬芯",
+      "join": "步骤04加奶"
+    },
+    {
+      "name": "南瓜支路",
+      "input": "200 g南瓜",
+      "prep": "1.5 cm块",
+      "cook": "与米煮软 / 压部分",
+      "join": "步骤05盛碗"
+    }
+  ],
+  "finish": [
+    "没有糊底奶味，粥可缓慢流动。",
+    "小米熟软，甜味来自南瓜与奶。"
+  ],
+  "troubles": [
+    "不需要把水煮干再倒奶，也不大火滚到溢锅。",
+    "不宣称治胃病；粥也计入主食，不是随意不限量饮料。"
+  ],
+  "storage": "熟食两小时内分装浅盒并冷藏至 4°C 或以下；环境高于 32°C 时缩短为一小时。冷藏 3–4 天内吃完，复热中心达到 74°C。",
+  "references": [
+    {
+      "title": "小米南瓜粥",
+      "url": "https://m.xiachufang.com/recipe/262726/",
+      "type": "做法参考"
+    },
+    {
+      "title": "FoodSafety.gov：熟度与复热",
+      "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-cooking-temperature",
+      "type": "食品安全"
+    }
+  ],
+  "scaleMode": "linear",
+  "scaleNote": "清单按人数换算；切配尺寸和每批装锅量不变，增加人数时分批。",
+  "synthesis": {
+    "title": "先煮熟小米，再用牛奶调稠",
+    "points": [
+      "小米以干重记录，熟粥吸水不增加谷物量。",
+      "牛奶后下，小火避免糊底和溢出。",
+      "原图较浓，本站按水量做可流动的浓粥。"
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "version": "1.0",
+  "kicker": "MINCED PORK TOFU",
+  "equipment": [
+    "厨房秤",
+    "刀板",
+    "26 cm不粘锅"
+  ],
+  "prepTime": 8,
+  "cookTime": 12,
+  "variant": "参考高收藏的肉末嫩豆腐，本站改用鲜香菇、定量6 g油和8 g生抽，不沿用减脂宣传。它与站内蛋煎家常豆腐是不同菜。",
+  "preps": [
+    {
+      "name": "嫩豆腐",
+      "glyph": "tofu-soft",
+      "cut": "切约2 cm方块，沥掉包装水",
+      "why": "用软豆腐，小幅推拌避免碎；不是先煎的家常豆腐。"
+    },
+    {
+      "name": "肉末与鲜菇",
+      "glyph": "mince",
+      "cut": "肉末100 g；鲜菇切5 mm丁",
+      "why": "先炒肉末再下菇；此版用鲜菇省去泡发。"
+    },
+    {
+      "name": "薄芡",
+      "glyph": "sauce",
+      "cut": "3 g淀粉 + 20 ml冷水，余130 ml水煨菜",
+      "why": "倒入前再次搅匀，少量多次避免厚糊。"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切豆腐，鲜菇切小丁",
+      "time": "5–8分钟",
+      "heat": "不开火",
+      "before": "整块豆腐",
+      "after": "2 cm豆腐块",
+      "shape": "chunks",
+      "detail": "豆腐沥水切块，鲜香菇去硬蒂切5 mm丁，蒜和葱切末。肉末用另一碗，淀粉与20 ml冷水调开。",
+      "check": "豆腐块大小接近，生肉与配菜分开放。",
+      "fix": "嫩豆腐移入锅时沿盘滑入，不用手反复抓。",
+      "visual": [
+        "tofu-soft:whole",
+        "tofu-soft:chunks"
+      ]
+    },
+    {
+      "title": "肉末先炒散熟透",
+      "time": "3–4分钟参考",
+      "heat": "中火",
+      "before": "生肉末",
+      "after": "熟散肉粒",
+      "shape": "pan",
+      "detail": "锅内6 g油，蒜末短炒出香后下肉末，压散成小粒。肉末中心达到71°C，再下香菇丁炒软。",
+      "check": "肉粒不结大团，熟透无生肉芯，菇丁软。",
+      "fix": "不只凭变色确认熟度；有大肉团先压散继续炒。",
+      "visual": [
+        "mince:pieces",
+        "mince:pan"
+      ]
+    },
+    {
+      "title": "加汤，轻轻滑入豆腐",
+      "time": "约1分钟",
+      "heat": "中火",
+      "before": "熟肉菇丁",
+      "after": "豆腐入汤",
+      "shape": "pot",
+      "detail": "加入130 ml清水与8 g生抽，煮沸后沿盘边滑入豆腐，轻摇锅让汤汁分布。",
+      "check": "汤汁接触大多数豆腐，不糊底。",
+      "fix": "汤少易粘时少量补热水，不额外倒酱油。",
+      "visual": [
+        "tofu-soft:chunks",
+        "tofu-soft:pot"
+      ]
+    },
+    {
+      "title": "温和煨热，薄芡收尾",
+      "time": "3–5分钟",
+      "heat": "中小火",
+      "before": "豆腐薄汤",
+      "after": "软嫩热透",
+      "shape": "simmer",
+      "detail": "保持微沸，把底部肉末轻推到上层。豆腐热透后重新搅匀水淀粉，分次加入，煮至略透明。",
+      "check": "豆腐完整、汤汁能薄薄附着，没有白糊。",
+      "fix": "不大力翻炒，也不把汁收干；稠了加少量热水。",
+      "visual": [
+        "tofu-soft:pot",
+        "tofu-soft:simmer"
+      ]
+    },
+    {
+      "title": "葱花收尾，趁热上桌",
+      "time": "约30秒",
+      "heat": "关火",
+      "before": "肉末豆腐",
+      "after": "薄汁成品",
+      "shape": "plate",
+      "detail": "加入葱花翻匀装盘，配熟叶菜与米饭。用户只确认做过，本站用量是复做建议。",
+      "check": "肉熟透、豆腐嫩，咸味轻。",
+      "fix": "不要把原参考的减脂宣传或油的代谢功效当事实。",
+      "visual": [
+        "tofu-soft:simmer",
+        "tofu-soft:plate"
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "name": "豆腐支路",
+      "input": "嫩豆腐300 g",
+      "prep": "2 cm块",
+      "cook": "滑入汤 → 温和煨",
+      "join": "步骤04薄芡"
+    },
+    {
+      "name": "肉末支路",
+      "input": "100 g肉末 + 鲜菇50 g",
+      "prep": "菇切丁",
+      "cook": "肉末炒至71°C → 菇软",
+      "join": "步骤03合锅"
+    }
+  ],
+  "finish": [
+    "豆腐完整、汤汁能薄薄附着，没有白糊。",
+    "肉熟透、豆腐嫩，咸味轻。"
+  ],
+  "troubles": [
+    "不大力翻炒，也不把汁收干；稠了加少量热水。",
+    "不要把原参考的减脂宣传或油的代谢功效当事实。"
+  ],
+  "storage": "熟食两小时内分装浅盒并冷藏至 4°C 或以下；环境高于 32°C 时缩短为一小时。冷藏 3–4 天内吃完，复热中心达到 74°C。",
+  "references": [
+    {
+      "title": "肉末嫩豆腐｜嫩滑口感爽口！这道快手菜超级下饭！！（减脂少油版）",
+      "url": "https://m.xiachufang.com/recipe/104697207/",
+      "type": "做法参考"
+    },
+    {
+      "title": "FoodSafety.gov：熟度与复热",
+      "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-cooking-temperature",
+      "type": "食品安全"
+    }
+  ],
+  "scaleMode": "linear",
+  "scaleNote": "清单按人数换算；切配尺寸和每批装锅量不变，增加人数时分批。",
+  "synthesis": {
+    "title": "肉末先熟透，豆腐后轻煨",
+    "points": [
+      "用户确认做过肉沫豆腐，统一菜名为肉末豆腐，未补写日期。",
+      "原方干菇先泡再煨；本站用鲜菇缩短备料。",
+      "嫩豆腐用摇锅和推拌，肉末先熟透，薄芡最后加。"
+    ]
+  }
+}

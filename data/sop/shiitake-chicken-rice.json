@@ -1,0 +1,162 @@
+{
+  "version": "1.0",
+  "kicker": "SHIITAKE CHICKEN RICE",
+  "equipment": [
+    "电饭煲",
+    "带盖炒锅",
+    "厨房秤",
+    "细探针温度计"
+  ],
+  "prepTime": 15,
+  "cookTime": 35,
+  "variant": "参考香菇滑鸡饭，本站用鲜菇，鸡菇浇头先完全做熟再与熟饭焖香；不照搬不同电饭煲的中途加生肉时间。",
+  "preps": [
+    {
+      "name": "米",
+      "glyph": "rice",
+      "cut": "150 g生米，淘洗后按锅具水线煮",
+      "why": "基准240 ml清水中约200 ml煮米、40 ml做浇头；水线优先。"
+    },
+    {
+      "name": "鸡腿肉",
+      "glyph": "chicken",
+      "cut": "去皮去骨200 g，切2 cm块",
+      "why": "生肉另板，不冲洗生鸡，吸干表面。"
+    },
+    {
+      "name": "鲜菇与胡萝卜",
+      "glyph": "shiitake",
+      "cut": "菇5 mm片、胡萝卜5 mm丁",
+      "why": "选鲜菇省去泡发，胡萝卜小丁更好同时熟。"
+    }
+  ],
+  "steps": [
+    {
+      "title": "先煮饭，利用等待备菜",
+      "time": "按电饭煲程序",
+      "heat": "煮饭",
+      "before": "生米",
+      "after": "煮饭中",
+      "shape": "pot",
+      "detail": "150 g米淘洗后放电饭煲，按设备对应水线加水；约200 ml是起始参考。启动完整煮饭程序，期间备鸡菇。",
+      "check": "水量与米型、设备匹配，锅盖正常关闭。",
+      "fix": "不要用保温档煮生米；锅的量杯不等于通用克数。",
+      "visual": [
+        "rice:pieces",
+        "rice:pot"
+      ]
+    },
+    {
+      "title": "切鸡菇，短腌入味",
+      "time": "10分钟并行",
+      "heat": "冷藏",
+      "before": "鸡肉与配菜",
+      "after": "均匀小块",
+      "shape": "chunks",
+      "detail": "鸡切2 cm块，拌5 g生抽与姜丝，冷藏10分钟；鲜香菇切片、胡萝卜切丁，葱另放。",
+      "check": "生鸡与熟食器具分开，配菜小而均匀。",
+      "fix": "不长时间室温腌鸡；无需照搬原方两小时腌制。",
+      "visual": [
+        "chicken:whole",
+        "chicken:chunks"
+      ]
+    },
+    {
+      "title": "先炒鸡菇，加入少水煨",
+      "time": "5–7分钟",
+      "heat": "中火",
+      "before": "腌鸡与菇",
+      "after": "鸡菇浇头",
+      "shape": "pan",
+      "detail": "锅内8 g油，下鸡块翻炒，再加香菇和胡萝卜。倒40 ml水及余5 g生抽，盖锅短煨。",
+      "check": "菇软、胡萝卜小丁熟软，锅里保留少量汁。",
+      "fix": "太干就少量补热水，汤太多会把饭泡湿。",
+      "visual": [
+        "chicken:chunks",
+        "chicken:pan"
+      ]
+    },
+    {
+      "title": "鸡肉先验熟，再与饭合",
+      "time": "2–3分钟参考",
+      "heat": "中火",
+      "before": "浇头",
+      "after": "熟鸡与熟饭",
+      "shape": "bowl",
+      "detail": "较厚鸡块中心达到74°C后才盛出。待电饭煲完整程序结束，将熟浇头放在熟饭上，加盖静置约5分钟吸香。",
+      "check": "鸡已熟透，米饭无生芯，合入的全是熟食。",
+      "fix": "本版不把半生鸡放入余温饭中等它熟；米未熟按锅具说明续煮。",
+      "visual": [
+        "chicken:pan",
+        "rice:bowl"
+      ]
+    },
+    {
+      "title": "撒葱拌匀，一锅上桌",
+      "time": "约1分钟",
+      "heat": "离火",
+      "before": "熟饭与浇头",
+      "after": "颗粒均匀",
+      "shape": "plate",
+      "detail": "撒葱翻拌，另配一大盘叶菜。米饭已在配方中，不必再配另一份主食。",
+      "check": "饭粒熟透、浇头分布均匀、不水汪。",
+      "fix": "剩饭尽快冷却，理想1小时内冷藏，24小时内食用，只复热一次。",
+      "visual": [
+        "rice:bowl",
+        "rice:plate"
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "name": "米饭支路",
+      "input": "150 g生米",
+      "prep": "淘洗 / 水线",
+      "cook": "完整程序煮熟",
+      "join": "步骤04焖香"
+    },
+    {
+      "name": "鸡菇支路",
+      "input": "鸡200 g / 菇100 g",
+      "prep": "2 cm块 / 薄片",
+      "cook": "单独做熟至74°C",
+      "join": "步骤04合饭"
+    }
+  ],
+  "finish": [
+    "鸡已熟透，米饭无生芯，合入的全是熟食。",
+    "饭粒熟透、浇头分布均匀、不水汪。"
+  ],
+  "troubles": [
+    "本版不把半生鸡放入余温饭中等它熟；米未熟按锅具说明续煮。",
+    "剩饭尽快冷却，理想1小时内冷藏，24小时内食用，只复热一次。"
+  ],
+  "storage": "米饭尽快分浅盒冷却，理想1小时内冷藏至4°C以下，24小时内吃完；只复热一次，中心至少74°C。",
+  "references": [
+    {
+      "title": "香菇滑鸡饭",
+      "url": "https://m.xiachufang.com/recipe/100049947/",
+      "type": "做法参考"
+    },
+    {
+      "title": "FoodSafety.gov：熟度与复热",
+      "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-cooking-temperature",
+      "type": "食品安全"
+    },
+    {
+      "title": "英国FSA：米饭冷却与复热",
+      "url": "https://www.food.gov.uk/safety-hygiene/home-food-fact-checker",
+      "type": "保存依据"
+    }
+  ],
+  "scaleMode": "linear",
+  "scaleNote": "清单按人数换算；切配尺寸和每批装锅量不变，增加人数时分批。",
+  "synthesis": {
+    "title": "饭煮熟、鸡做熟，再一起焖香",
+    "points": [
+      "米和浇头分开确认熟度，合锅只为吸香。",
+      "鲜菇省泡发，切小块便于下班后安排。",
+      "不靠额外油煎出锅巴，保留定量油盐。"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "date": "2026-12-06",
+    "kind": "library-expansion",
+    "added": [
+      "green-peppercorn-bass",
+      "tomato-eggs",
+      "shrimp-egg-custard",
+      "winter-melon-soup",
+      "sour-spicy-potato",
+      "garlic-zucchini",
+      "pumpkin-millet-porridge",
+      "shiitake-chicken-rice"
+    ],
+    "historyAdded": [
+      "minced-pork-tofu"
+    ],
+    "note": "用户授权一次性扩充；不是每日自动运行。"
+  }
+]

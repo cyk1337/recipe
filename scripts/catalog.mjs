@@ -27,6 +27,7 @@ export const axes = {
       "蛋类",
       "加工肉",
       "谷物",
+      "奶类",
       "肉类（未细分）",
       "鱼虾",
       "大豆制品",
@@ -49,6 +50,10 @@ export const axes = {
       "咸鲜微辣",
       "葱香咸鲜",
       "蒜香微酸",
+      "酸甜",
+      "酸辣",
+      "清淡",
+      "椒麻鲜香",
     ],
     note: "按当前家庭做法标注口味；辣度随辣椒品种、用量和个人感受变化。",
   },
@@ -68,6 +73,7 @@ export const axes = {
       "新加坡潮州风味",
       "茶餐厅风味",
       "粤式清蒸",
+      "川味灵感",
     ],
     note: "用于浏览的风味标签，不作为正宗菜系认证；无明确地域特征的菜归为家常风味。",
   },
@@ -167,6 +173,16 @@ export function renderCatalog(
       values: [...new Set(entries.map((e) => e.method))],
     },
     taste: { label: "口味", values: [...new Set(entries.map((e) => e.taste))] },
+    ...(recommended
+      ? {
+          collection: {
+            label: "做饭场景",
+            values: [
+              ...new Set(entries.map((e) => e.recommendation.collection)),
+            ],
+          },
+        }
+      : {}),
     status: {
       label: "收录状态",
       values: recommended ? ["本周计划"] : ["做过", "本周计划"],
@@ -189,8 +205,9 @@ export function renderCatalog(
         `<a href="${prefix}weeks/${w.date}/"><span>${w.status === "cooked" ? "做过的菜单" : "计划菜单"}</span><time datetime="${w.date}">${w.date.replaceAll("-", ".")}</time><b>${esc(w.title)}</b><span aria-hidden="true">↗</span></a>`,
     )
     .join("");
-  return `<section class="recipe-library standalone-library${recommended ? " recommended-library" : ""}" id="archive" data-catalog-root><span id="undated-history" class="anchor-alias" aria-hidden="true"></span><header class="workspace-heading"><div><p class="eyebrow">RECIPE COLLECTION</p><h1>${title}</h1></div><p>${recommended ? `${entries.length} 道待尝试` : `${cooked} 道做过`}</p></header>${recommended ? '<p class="collection-intro">从高收藏、复做反馈较多的菜谱里，挑适合下一餐的做法。鱼虾、豆类、蔬菜换着来。</p><details class="recommendation-method"><summary>怎么选这批菜 <span aria-hidden="true">＋</span></summary><p>先看食材与做法是否适合家庭搭配，再参考原平台评分、收藏和复做反馈。分数仅在来源可核实时显示；小红书点赞、收藏与下厨房评分不是同一指标，不合成排行榜。热度属于原作者菜谱，站内版本另有油盐与份量调整，未经厨房实测。</p></details>' : '<p class="collection-intro">熟悉的味道，随时复做。<a href="../recommendations/">看看下一道想做什么 →</a></p>'}
+  return `<section class="recipe-library standalone-library${recommended ? " recommended-library" : ""}" id="archive" data-catalog-root><span id="undated-history" class="anchor-alias" aria-hidden="true"></span><header class="workspace-heading"><div><p class="eyebrow">RECIPE COLLECTION</p><h1>${title}</h1></div><p>${recommended ? `${entries.length} 道待尝试` : `${cooked} 道做过`}</p></header>${recommended ? '<p class="collection-intro">从高收藏、复做反馈较多的菜谱里，挑适合下一餐的做法。鱼虾、豆类、蔬菜换着来。</p><details class="recommendation-method"><summary>怎么选这批菜 <span aria-hidden="true">＋</span></summary><p>先看食材与做法是否适合家庭搭配，再参考原平台评分、收藏和复做反馈。分数仅在来源可核实时显示；小红书点赞、收藏与下厨房评分不是同一指标，不合成排行榜。热度属于原作者菜谱，站内版本另有油盐与份量调整，未经厨房实测。宁缺毋滥：重复、来源不清、明显高油盐且难调整、或依赖不可靠健康承诺的候选不收录。</p></details>' : '<p class="collection-intro">熟悉的味道，随时复做。<a href="../recommendations/">看看下一道想做什么 →</a></p>'}
 <div class="workspace-tabs" role="tablist" aria-label="菜谱档案视图"><button id="catalog-tab-browse" type="button" role="tab" aria-selected="true" aria-controls="catalog-panel-browse" tabindex="0" data-catalog-view="browse">找菜谱</button><button id="catalog-tab-stats" type="button" role="tab" aria-selected="false" aria-controls="catalog-panel-stats" tabindex="-1" data-catalog-view="stats">看统计</button></div>
+${recommended ? `<div class="recommendation-collections" role="group" aria-label="按做饭场景浏览"><button type="button" data-recommendation-collection="" aria-pressed="true">全部灵感</button>${choices.collection.values.map((value) => `<button type="button" data-recommendation-collection="${esc(value)}" aria-pressed="false">${esc(value)}</button>`).join("")}</div>` : ""}
 <div class="catalog-toolbar"><div class="catalog-category-controls" role="group" aria-label="菜品类别">${["", ...axes.kind.labels.filter((kind) => entries.some((e) => e.kind === kind))].map((kind) => `<button type="button" data-catalog-kind="${kind}" aria-pressed="${kind === ""}">${kind || "全部"}<span>${kind ? entries.filter((e) => e.kind === kind).length : entries.length}</span></button>`).join("")}</div><div class="catalog-toolbar-actions"><label class="catalog-search"><span class="sr-only">搜索菜名、食材或风味</span><input type="search" data-catalog-search placeholder="搜索菜名、食材" autocomplete="off"></label><button type="button" class="filter-trigger" data-filter-open aria-haspopup="dialog" aria-controls="catalog-filters-dialog">筛选 <span data-filter-count hidden></span></button></div></div>
 <div class="catalog-browse-dimensions" role="group" aria-label="快速浏览维度">${[
     ["style", "菜系 / 风味"],
@@ -218,5 +235,5 @@ export function renderCatalog(
       "",
     )}</div><div class="catalog-overview"><section class="catalog-distribution" aria-labelledby="distribution-title"><h2 id="distribution-title" data-distribution-title>菜品类别</h2><p class="distribution-unit" data-distribution-unit>${axes.kind.unit}</p><div data-catalog-distribution>${renderDistribution(entries)}</div><p class="distribution-caption" data-distribution-caption>${axes.kind.note}</p></section><aside class="catalog-takeaway"><p class="eyebrow">FOOD & BALANCE</p><h3>换个角度看搭配</h3>${recommended ? `<ul><li><strong>鱼虾替换部分红肉</strong><span>清蒸鱼与西兰花虾仁轮换，食物来源更丰富。</span></li><li><strong>豆腐加入蛋白来源</strong><span>家常豆腐配叶菜和主食；钙含量随凝固剂与产品变化。</span></li><li><strong>绿叶菜单独给足</strong><span>香菇油菜与生菜轮换，菌菇不替代整份叶菜。</span></li></ul>` : `<ul><li><strong>肉末杏鲍菇，属于含肉菜</strong><span>菌菇和肉末分别统计，找素菜时不会选错。</span></li><li><strong>地三鲜也有薯类</strong><span>土豆不与绿叶蔬菜合并看，一道菜可有多个食材标签。</span></li><li><strong>肉骨茶是汤，也有肉</strong><span>菜品类别方便找菜，食材分布帮助理解搭配。</span></li></ul>`}<p>${link("https://wjw.fj.gov.cn/ztzl/jkjy/jkzgxd/202206/t20220615_5930367.htm", "膳食搭配参考")}</p></aside></div></div>
 <dialog class="filter-drawer" id="catalog-filters-dialog" data-filter-dialog aria-labelledby="filter-dialog-title"><div class="filter-drawer-header"><div><p class="eyebrow">FIND YOUR DISH</p><h2 id="filter-dialog-title">筛选菜谱</h2></div><button type="button" class="drawer-close" data-filter-close aria-label="关闭筛选">×</button></div><div class="filter-drawer-content">${fields}</div><div class="filter-drawer-footer"><button type="button" class="text-button" data-filter-clear>重置条件</button><button type="button" class="button" data-filter-apply>查看 ${entries.length} 道菜</button></div></dialog>
-<script type="application/json" data-catalog-data>${JSON.stringify({ entries: ordered.map(({ id, title, kind, foods, style, method, ingredients, taste, cooked, planned }) => ({ id, title, kind, foods, style, method, ingredients, taste, cooked, planned })), axes, choices, pageSize: 6 }).replace(/</g, "\\u003c")}</script></section>`;
+<script type="application/json" data-catalog-data>${JSON.stringify({ entries: ordered.map(({ id, title, kind, foods, style, method, ingredients, taste, cooked, planned, recommendation }) => ({ id, title, kind, foods, style, method, ingredients, taste, cooked, planned, collection: recommendation?.collection || "" })), axes, choices, pageSize: 6 }).replace(/</g, "\\u003c")}</script></section>`;
 }

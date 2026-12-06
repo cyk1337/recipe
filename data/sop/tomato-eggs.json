@@ -1,0 +1,156 @@
+{
+  "version": "1.0",
+  "kicker": "TOMATO EGGS",
+  "equipment": [
+    "厨房秤",
+    "刀板",
+    "26 cm不粘锅"
+  ],
+  "prepTime": 8,
+  "cookTime": 7,
+  "variant": "原方用较多糖盐、蛋略生就盛；本站不加糖，蛋先凝固并在合锅后验熟。",
+  "preps": [
+    {
+      "name": "番茄",
+      "glyph": "tomato",
+      "cut": "350 g切2 cm块",
+      "why": "选成熟番茄，皮可保留；不必把汤汁全部滤掉。"
+    },
+    {
+      "name": "蛋液",
+      "glyph": "egg",
+      "cut": "2只打散，拌20 ml水和0.3 g盐",
+      "why": "水少量加入，蛋液更易形成柔软层。"
+    },
+    {
+      "name": "分油分盐",
+      "glyph": "sauce",
+      "cut": "油5 g炒蛋 + 3 g炒番茄；余盐0.7 g",
+      "why": "先量好，避免两次下锅都重加油盐。"
+    }
+  ],
+  "steps": [
+    {
+      "title": "番茄切块，蛋液打匀",
+      "time": "5分钟",
+      "heat": "不开火",
+      "before": "整番茄 / 鸡蛋",
+      "after": "块与蛋液",
+      "shape": "chunks",
+      "detail": "番茄洗净去蒂切块；蛋液拌水和0.3 g盐，小葱切碎，油分两份。",
+      "check": "蛋白充分打散，番茄块尺寸接近。",
+      "fix": "去皮可选，不把削皮当营养或安全必需步骤。",
+      "visual": [
+        "tomato:whole",
+        "tomato:chunks"
+      ]
+    },
+    {
+      "title": "中小火推蛋，凝固即盛",
+      "time": "2–3分钟参考",
+      "heat": "中小火",
+      "before": "蛋液",
+      "after": "软熟蛋层",
+      "shape": "fold",
+      "detail": "锅内5 g油，倒入蛋液，边缘凝固就轻推。全部凝固后盛到干净碗，稍后仍要合锅热透。",
+      "check": "蛋层宽而柔软，无流动生蛋液。",
+      "fix": "不靠高温猛炒求嫩，开始褐变就降火。",
+      "visual": [
+        "egg:liquid",
+        "egg:fold"
+      ]
+    },
+    {
+      "title": "番茄慢慢炒出汁",
+      "time": "3–4分钟",
+      "heat": "中火",
+      "before": "番茄块",
+      "after": "软块与汁",
+      "shape": "pan",
+      "detail": "余3 g油下番茄，加入0.7 g盐，边炒边压少量果肉；成熟番茄会出汁，不默认加糖。",
+      "check": "部分番茄变软，仍保留块状。",
+      "fix": "干而未软可补一小勺水，不持续加油。",
+      "visual": [
+        "tomato:chunks",
+        "tomato:pan"
+      ]
+    },
+    {
+      "title": "蛋回锅，裹匀番茄汁",
+      "time": "1–2分钟",
+      "heat": "中小火",
+      "before": "熟蛋与番茄",
+      "after": "热透合锅",
+      "shape": "pan",
+      "detail": "倒回鸡蛋轻推拌匀，含蛋菜中心达到71°C，撒葱花。",
+      "check": "鸡蛋已熟透，汁均匀裹住蛋层。",
+      "fix": "不要为收浓汁把蛋炒老；足够热就出锅。",
+      "visual": [
+        "egg:fold",
+        "egg:pan"
+      ]
+    },
+    {
+      "title": "装盘，搭配主食与绿菜",
+      "time": "约30秒",
+      "heat": "关火",
+      "before": "热菜",
+      "after": "酸甜成品",
+      "shape": "plate",
+      "detail": "趁热装盘。番茄提供清酸甜，本站不加糖、鸡精或番茄酱。",
+      "check": "汁不水汪，蛋软番茄有形。",
+      "fix": "若番茄酸，下一次选更成熟的果，不必靠更多糖补救。",
+      "visual": [
+        "egg:pan",
+        "egg:plate"
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "name": "蛋支路",
+      "input": "2个鸡蛋",
+      "prep": "打匀",
+      "cook": "小火推熟盛出",
+      "join": "步骤04回锅"
+    },
+    {
+      "name": "番茄支路",
+      "input": "350 g番茄",
+      "prep": "2 cm块",
+      "cook": "炒出汁",
+      "join": "步骤04合锅"
+    }
+  ],
+  "finish": [
+    "鸡蛋已熟透，汁均匀裹住蛋层。",
+    "汁不水汪，蛋软番茄有形。"
+  ],
+  "troubles": [
+    "不要为收浓汁把蛋炒老；足够热就出锅。",
+    "若番茄酸，下一次选更成熟的果，不必靠更多糖补救。"
+  ],
+  "storage": "熟食两小时内分装浅盒并冷藏至 4°C 或以下；环境高于 32°C 时缩短为一小时。冷藏 3–4 天内吃完，复热中心达到 74°C。",
+  "references": [
+    {
+      "title": "超嫩滑的番茄炒蛋",
+      "url": "https://m.xiachufang.com/recipe/104493058/",
+      "type": "做法参考"
+    },
+    {
+      "title": "FoodSafety.gov：熟度与复热",
+      "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-cooking-temperature",
+      "type": "食品安全"
+    }
+  ],
+  "scaleMode": "linear",
+  "scaleNote": "清单按人数换算；切配尺寸和每批装锅量不变，增加人数时分批。",
+  "synthesis": {
+    "title": "先蛋后番茄，最后合锅",
+    "points": [
+      "原方先炒滑蛋、再做番茄汁，分段做更容易。",
+      "本站把油盐分配到两锅，不叠加。",
+      "成熟番茄的酸甜即可，不采用未经测量的健康评分。"
+    ]
+  }
+}

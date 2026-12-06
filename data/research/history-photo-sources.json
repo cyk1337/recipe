@@ -3,6 +3,21 @@
   "scope": "External reference photos for confirmed cooked dishes; not personal meal photos, no dates or ingredients inferred.",
   "photos": [
     {
+      "dish": "minced-pork-tofu",
+      "platform": "下厨房",
+      "author": "小何的减脂日常",
+      "title": "肉末嫩豆腐｜嫩滑口感爽口！这道快手菜超级下饭！！（减脂少油版）",
+      "url": "https://m.xiachufang.com/recipe/104697207/",
+      "image": "https://i2.chuimg.com/de5502b3309d4388a885900139021a49_4032w_3024h.jpg",
+      "checked": "2026-12-06",
+      "saves": "33.4万",
+      "cooks": "2303",
+      "reason": "肉末先炒香，嫩豆腐轻煨，薄汁裹住每一口。",
+      "local": "photos/minced-pork-tofu.webp",
+      "bytes": 134036,
+      "imageTreatment": "Original photo retained, resized/encoded only. Reference dish, not a personal meal photo."
+    },
+    {
       "dish": "cilantro-beef-rolls",
       "platform": "下厨房",
       "author": "小小吃货的厨艺进阶",

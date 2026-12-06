@@ -1,0 +1,156 @@
+{
+  "version": "1.0",
+  "kicker": "WINTER MELON SOUP",
+  "equipment": [
+    "厨房秤",
+    "刀板",
+    "26 cm不粘锅"
+  ],
+  "prepTime": 5,
+  "cookTime": 10,
+  "variant": "参考清炒冬瓜后煮汤的顺序，本站只加一次定量盐，省去鸡精。",
+  "preps": [
+    {
+      "name": "冬瓜",
+      "glyph": "wintermelon",
+      "cut": "去皮去籽后350 g，切4–5 mm片",
+      "why": "生重按可食部分，不把厚皮和籽算进汤。"
+    },
+    {
+      "name": "葱姜",
+      "glyph": "aromatics",
+      "cut": "姜切2 mm片，葱切末",
+      "why": "葱最后放，姜随汤煮出香。"
+    },
+    {
+      "name": "水和盐",
+      "glyph": "sauce",
+      "cut": "水650 ml，盐0.8 g",
+      "why": "不叠加高汤块和鸡精，量取盐更容易控制。"
+    }
+  ],
+  "steps": [
+    {
+      "title": "冬瓜去皮，切均匀片",
+      "time": "5分钟",
+      "heat": "不开火",
+      "before": "冬瓜块",
+      "after": "薄片",
+      "shape": "slices",
+      "detail": "冬瓜洗净去硬皮和松软籽瓤，切4–5 mm片。姜切片，葱切碎。",
+      "check": "瓜片厚度接近，无硬皮残留。",
+      "fix": "先切出平面放稳再削皮，避免圆弧打滑。",
+      "visual": [
+        "wintermelon:whole",
+        "wintermelon:slices"
+      ]
+    },
+    {
+      "title": "少油炒姜与瓜片",
+      "time": "1–2分钟",
+      "heat": "中火",
+      "before": "姜与瓜片",
+      "after": "表面润亮",
+      "shape": "pan",
+      "detail": "锅内4 g油，姜片短炒出香，再下瓜片翻拌到表面润亮。",
+      "check": "姜不焦，瓜片没有上深色。",
+      "fix": "此步为香气，不用把冬瓜煎黄。",
+      "visual": [
+        "wintermelon:slices",
+        "wintermelon:pan"
+      ]
+    },
+    {
+      "title": "加水煮沸，转小火",
+      "time": "约3分钟",
+      "heat": "大火转中小火",
+      "before": "瓜片",
+      "after": "清汤",
+      "shape": "pot",
+      "detail": "倒650 ml清水煮沸，转中小火，轻搅让瓜片散开。",
+      "check": "持续小泡，锅底不粘。",
+      "fix": "锅里太满换大锅，避免汤沸溢出。",
+      "visual": [
+        "wintermelon:pan",
+        "wintermelon:pot"
+      ]
+    },
+    {
+      "title": "煮到边缘半透明",
+      "time": "4–6分钟参考",
+      "heat": "中小火",
+      "before": "略硬瓜片",
+      "after": "熟软瓜片",
+      "shape": "simmer",
+      "detail": "煮到边缘半透明、筷子易插入但尚未碎，加入0.8 g盐。",
+      "check": "瓜片软熟、有形，汤清爽。",
+      "fix": "厚片需更久，不能只凭颜色判全熟。",
+      "visual": [
+        "wintermelon:pot",
+        "wintermelon:simmer"
+      ]
+    },
+    {
+      "title": "撒葱出锅",
+      "time": "约30秒",
+      "heat": "关火",
+      "before": "熟汤",
+      "after": "清香冬瓜汤",
+      "shape": "bowl",
+      "detail": "撒葱花上桌。汤是配餐的一部分，不把一碗清汤当作蛋白或整餐。",
+      "check": "没有额外鸡精与浓缩高汤的重咸味。",
+      "fix": "不必为“鲜”不断加盐，葱姜即可增加香气。",
+      "visual": [
+        "wintermelon:simmer",
+        "wintermelon:bowl"
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "name": "冬瓜支路",
+      "input": "350 g冬瓜",
+      "prep": "4–5 mm片",
+      "cook": "少油炒 → 清水煮",
+      "join": "步骤04软熟"
+    },
+    {
+      "name": "调味支路",
+      "input": "葱姜与盐",
+      "prep": "定量",
+      "cook": "姜先葱后",
+      "join": "步骤05上桌"
+    }
+  ],
+  "finish": [
+    "瓜片软熟、有形，汤清爽。",
+    "没有额外鸡精与浓缩高汤的重咸味。"
+  ],
+  "troubles": [
+    "厚片需更久，不能只凭颜色判全熟。",
+    "不必为“鲜”不断加盐，葱姜即可增加香气。"
+  ],
+  "storage": "熟食两小时内分装浅盒并冷藏至 4°C 或以下；环境高于 32°C 时缩短为一小时。冷藏 3–4 天内吃完，复热中心达到 74°C。",
+  "references": [
+    {
+      "title": "冬瓜汤",
+      "url": "https://m.xiachufang.com/recipe/103499766/",
+      "type": "做法参考"
+    },
+    {
+      "title": "FoodSafety.gov：熟度与复热",
+      "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-cooking-temperature",
+      "type": "食品安全"
+    }
+  ],
+  "scaleMode": "linear",
+  "scaleNote": "清单按人数换算；切配尺寸和每批装锅量不变，增加人数时分批。",
+  "synthesis": {
+    "title": "薄片冬瓜，葱姜清汤",
+    "points": [
+      "先切薄片，冬瓜更易均匀煮软。",
+      "不在炒和煮两个阶段重复加盐。",
+      "清汤不宣称排毒、利尿减重或代餐功效。"
+    ]
+  }
+}

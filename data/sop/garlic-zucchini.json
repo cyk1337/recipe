@@ -1,0 +1,156 @@
+{
+  "version": "1.0",
+  "kicker": "GARLIC ZUCCHINI",
+  "equipment": [
+    "厨房秤",
+    "刀板",
+    "26 cm不粘锅"
+  ],
+  "prepTime": 8,
+  "cookTime": 7,
+  "variant": "参考切条爽脆思路，本站取消盐腌和复合酱汁，直接炒；用时需以熟度调整，不能套原方20秒。",
+  "preps": [
+    {
+      "name": "西葫芦",
+      "glyph": "zucchini",
+      "cut": "350 g切长约4 cm、粗约5 mm条",
+      "why": "老瓜籽瓤太软则挖去；鲜嫩瓜不用全去瓤。"
+    },
+    {
+      "name": "蒜",
+      "glyph": "garlic",
+      "cut": "10 g切2 mm末",
+      "why": "先短炒出香，切太细容易焦。"
+    },
+    {
+      "name": "盐与醋",
+      "glyph": "sauce",
+      "cut": "盐0.7 g，米醋3 g",
+      "why": "此版不预腌出水，盐最后放，避免腌盐叠加。"
+    }
+  ],
+  "steps": [
+    {
+      "title": "去软籽，切均匀条",
+      "time": "5–6分钟",
+      "heat": "不开火",
+      "before": "整瓜",
+      "after": "5 mm条",
+      "shape": "batons",
+      "detail": "瓜洗净去两端，纵剖后检查软籽瓤，需要时挖去，切4 cm长细条。",
+      "check": "瓜条粗细接近，表面干爽。",
+      "fix": "若瓜异常苦不要食用，烹调不能可靠消除瓜类苦味毒素。",
+      "visual": [
+        "zucchini:whole",
+        "zucchini:batons"
+      ]
+    },
+    {
+      "title": "蒜末小火出香",
+      "time": "20–30秒",
+      "heat": "中小火",
+      "before": "蒜末",
+      "after": "蒜香油",
+      "shape": "pan",
+      "detail": "不粘锅内7 g油，蒜末短炒到有香味仍浅色。",
+      "check": "油不冒烟，蒜没变黑。",
+      "fix": "闻到焦味立即离火，不让苦味混进瓜。",
+      "visual": [
+        "garlic:pieces",
+        "garlic:pan"
+      ]
+    },
+    {
+      "title": "瓜条铺开，翻炒软化",
+      "time": "2–3分钟参考",
+      "heat": "中大火",
+      "before": "生瓜条",
+      "after": "边缘略透明",
+      "shape": "pan",
+      "detail": "倒入瓜条铺开，稍停再翻，让水分散出。此版不经过盐腌，不能照搬原方十几秒的时长。",
+      "check": "表面略透明，瓜条弯曲但仍挺。",
+      "fix": "锅小分批，避免一锅堆满只出水。",
+      "visual": [
+        "zucchini:batons",
+        "zucchini:pan"
+      ]
+    },
+    {
+      "title": "最后加盐，尝软硬",
+      "time": "约1分钟",
+      "heat": "中火",
+      "before": "略熟瓜条",
+      "after": "熟软带脆",
+      "shape": "pan",
+      "detail": "加入0.7 g盐翻匀，尝一根确认无生硬味，沿锅边加3 g米醋。",
+      "check": "瓜熟而有口感，不泡在大量水中。",
+      "fix": "如果水已多，不靠更多盐补味，先稍散汽。",
+      "visual": [
+        "zucchini:pan",
+        "zucchini:pan"
+      ]
+    },
+    {
+      "title": "及时出锅",
+      "time": "约30秒",
+      "heat": "关火",
+      "before": "蒜香瓜条",
+      "after": "清爽成品",
+      "shape": "plate",
+      "detail": "装盘即吃，配主菜。本站去掉原方糖、蚝油、鸡粉、番茄酱与香油。",
+      "check": "蒜香轻，瓜甜味明显。",
+      "fix": "久留热锅会软塌，安排最后做。",
+      "visual": [
+        "zucchini:pan",
+        "zucchini:plate"
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "name": "瓜支路",
+      "input": "西葫芦350 g",
+      "prep": "细条 / 沥干",
+      "cook": "直接快炒",
+      "join": "步骤04调味"
+    },
+    {
+      "name": "蒜支路",
+      "input": "蒜10 g",
+      "prep": "切末",
+      "cook": "中小火短炒",
+      "join": "步骤03合炒"
+    }
+  ],
+  "finish": [
+    "瓜熟而有口感，不泡在大量水中。",
+    "蒜香轻，瓜甜味明显。"
+  ],
+  "troubles": [
+    "如果水已多，不靠更多盐补味，先稍散汽。",
+    "久留热锅会软塌，安排最后做。"
+  ],
+  "storage": "熟食两小时内分装浅盒并冷藏至 4°C 或以下；环境高于 32°C 时缩短为一小时。冷藏 3–4 天内吃完，复热中心达到 74°C。",
+  "references": [
+    {
+      "title": "小炒西葫芦",
+      "url": "https://m.xiachufang.com/recipe/106163145/",
+      "type": "做法参考"
+    },
+    {
+      "title": "FoodSafety.gov：熟度与复热",
+      "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-cooking-temperature",
+      "type": "食品安全"
+    }
+  ],
+  "scaleMode": "linear",
+  "scaleNote": "清单按人数换算；切配尺寸和每批装锅量不变，增加人数时分批。",
+  "synthesis": {
+    "title": "瓜条直接炒，盐留到后段",
+    "points": [
+      "原方有盐腌，本站直接炒是另一条家庭路线。",
+      "保留均匀细条和后段调味，减少出水。",
+      "不把少油或西葫芦本身写成减脂效果。"
+    ]
+  }
+}

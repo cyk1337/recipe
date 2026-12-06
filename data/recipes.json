@@ -1652,5 +1652,789 @@
       "accessNote": "分享页返回登录与网络访问限制，尚未核实原文、作者、图片或互动数据。",
       "reason": "用户指定笔记并确认做过；本站温拌配方另参考公开同名做法，不冒称原方。"
     }
+  },
+  {
+    "id": "minced-pork-tofu",
+    "title": "肉末豆腐",
+    "category": "荤菜",
+    "minutes": 20,
+    "serves": "2 人共享",
+    "art": "plate",
+    "color": "clay",
+    "tag": "咸鲜",
+    "blurb": "肉末先炒香，嫩豆腐轻煨，薄汁裹住每一口。",
+    "cardSummary": "肉末先炒香，嫩豆腐轻煨，薄汁裹住每一口。",
+    "role": "含猪肉与豆制品，配一盘叶菜；不用再叠加大份荤菜。",
+    "health": "本站为两人家庭复做配方；历史实际用量未知。",
+    "vegetables": 0,
+    "animal": 100,
+    "oil": 6,
+    "spice": 0,
+    "difficulty": 2,
+    "notes": "肉熟透、豆腐嫩，咸味轻。",
+    "ingredients": [
+      {
+        "name": "嫩豆腐",
+        "amount": 300,
+        "unit": "克"
+      },
+      {
+        "name": "瘦肉末",
+        "amount": 100,
+        "unit": "克"
+      },
+      {
+        "name": "鲜香菇",
+        "amount": 50,
+        "unit": "克"
+      },
+      {
+        "name": "蒜",
+        "amount": 8,
+        "unit": "克"
+      },
+      {
+        "name": "小葱",
+        "amount": 5,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 6,
+        "unit": "克"
+      },
+      {
+        "name": "生抽",
+        "amount": 8,
+        "unit": "克"
+      },
+      {
+        "name": "玉米淀粉",
+        "amount": 3,
+        "unit": "克"
+      },
+      {
+        "name": "清水",
+        "amount": 150,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "豆腐沥水切块，鲜香菇去硬蒂切5 mm丁，蒜和葱切末。肉末用另一碗，淀粉与20 ml冷水调开。",
+      "锅内6 g油，蒜末短炒出香后下肉末，压散成小粒。肉末中心达到71°C，再下香菇丁炒软。",
+      "加入130 ml清水与8 g生抽，煮沸后沿盘边滑入豆腐，轻摇锅让汤汁分布。",
+      "保持微沸，把底部肉末轻推到上层。豆腐热透后重新搅匀水淀粉，分次加入，煮至略透明。",
+      "加入葱花翻匀装盘，配熟叶菜与米饭。用户只确认做过，本站用量是复做建议。"
+    ],
+    "tip": "原作者图片、反馈与本站调整配方分开标注；时间仅为观察窗口。",
+    "photo": "minced-pork-tofu.webp",
+    "source": {
+      "platform": "下厨房",
+      "author": "小何的减脂日常",
+      "title": "肉末嫩豆腐｜嫩滑口感爽口！这道快手菜超级下饭！！（减脂少油版）",
+      "url": "https://m.xiachufang.com/recipe/104697207/",
+      "image": "https://i2.chuimg.com/de5502b3309d4388a885900139021a49_4032w_3024h.jpg",
+      "checked": "2026-12-06",
+      "saves": "33.4万",
+      "cooks": "2303",
+      "reason": "肉末先炒香，嫩豆腐轻煨，薄汁裹住每一口。"
+    },
+    "photoSource": {
+      "platform": "下厨房",
+      "author": "小何的减脂日常",
+      "title": "肉末嫩豆腐｜嫩滑口感爽口！这道快手菜超级下饭！！（减脂少油版）",
+      "url": "https://m.xiachufang.com/recipe/104697207/",
+      "image": "https://i2.chuimg.com/de5502b3309d4388a885900139021a49_4032w_3024h.jpg",
+      "checked": "2026-12-06",
+      "saves": "33.4万",
+      "cooks": "2303",
+      "reason": "肉末先炒香，嫩豆腐轻煨，薄汁裹住每一口。"
+    }
+  },
+  {
+    "id": "tomato-eggs",
+    "title": "番茄炒蛋",
+    "category": "素菜",
+    "minutes": 15,
+    "serves": "2 人共享",
+    "art": "plate",
+    "color": "green",
+    "tag": "酸甜",
+    "blurb": "常见食材、15分钟上桌，适合练习蛋与番茄分开控火。",
+    "cardSummary": "常见食材、15分钟上桌，适合练习蛋与番茄分开控火。",
+    "role": "配杂粮饭和绿叶菜；本菜含蛋，不是纯植物菜。",
+    "health": "配杂粮饭和绿叶菜；本菜含蛋，不是纯植物菜。",
+    "vegetables": 350,
+    "animal": 100,
+    "oil": 8,
+    "spice": 0,
+    "difficulty": 2,
+    "notes": "汁不水汪，蛋软番茄有形。",
+    "ingredients": [
+      {
+        "name": "番茄",
+        "amount": 350,
+        "unit": "克"
+      },
+      {
+        "name": "鸡蛋",
+        "amount": 2,
+        "unit": "个"
+      },
+      {
+        "name": "食用油",
+        "amount": 8,
+        "unit": "克"
+      },
+      {
+        "name": "盐",
+        "amount": 1,
+        "unit": "克"
+      },
+      {
+        "name": "小葱",
+        "amount": 5,
+        "unit": "克"
+      },
+      {
+        "name": "清水",
+        "amount": 20,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "番茄洗净去蒂切块；蛋液拌水和0.3 g盐，小葱切碎，油分两份。",
+      "锅内5 g油，倒入蛋液，边缘凝固就轻推。全部凝固后盛到干净碗，稍后仍要合锅热透。",
+      "余3 g油下番茄，加入0.7 g盐，边炒边压少量果肉；成熟番茄会出汁，不默认加糖。",
+      "倒回鸡蛋轻推拌匀，含蛋菜中心达到71°C，撒葱花。",
+      "趁热装盘。番茄提供清酸甜，本站不加糖、鸡精或番茄酱。"
+    ],
+    "tip": "原作者图片、反馈与本站调整配方分开标注；时间仅为观察窗口。",
+    "photo": "tomato-eggs.webp",
+    "source": {
+      "platform": "下厨房",
+      "author": "cheese喵喵喵喵喵",
+      "title": "超嫩滑的番茄炒蛋",
+      "url": "https://m.xiachufang.com/recipe/104493058/",
+      "image": "https://i2.chuimg.com/adcb20d4547d4f598f8d3f7f14928ba3_1280w_1024h.jpg",
+      "checked": "2026-12-06",
+      "saves": "27.5万",
+      "cooks": "4501",
+      "reason": "常见食材、15分钟上桌，适合练习蛋与番茄分开控火。"
+    },
+    "photoSource": {
+      "platform": "下厨房",
+      "author": "cheese喵喵喵喵喵",
+      "title": "超嫩滑的番茄炒蛋",
+      "url": "https://m.xiachufang.com/recipe/104493058/",
+      "image": "https://i2.chuimg.com/adcb20d4547d4f598f8d3f7f14928ba3_1280w_1024h.jpg",
+      "checked": "2026-12-06",
+      "saves": "27.5万",
+      "cooks": "4501",
+      "reason": "常见食材、15分钟上桌，适合练习蛋与番茄分开控火。"
+    }
+  },
+  {
+    "id": "shrimp-egg-custard",
+    "title": "虾仁玉子豆腐蒸蛋",
+    "category": "荤菜",
+    "minutes": 25,
+    "serves": "2 人共享",
+    "art": "plate",
+    "color": "clay",
+    "tag": "咸鲜",
+    "blurb": "用蒸制换一次炒菜，练好蛋水比例和分阶段放虾。",
+    "cardSummary": "用蒸制换一次炒菜，练好蛋水比例和分阶段放虾。",
+    "role": "配一大盘绿叶菜与主食；玉子豆腐通常是蛋制品，不等于吃了一份大豆。",
+    "health": "配一大盘绿叶菜与主食；玉子豆腐通常是蛋制品，不等于吃了一份大豆。",
+    "vegetables": 0,
+    "animal": 200,
+    "oil": 0,
+    "spice": 0,
+    "difficulty": 2,
+    "notes": "蛋嫩而全熟，虾分布均匀。",
+    "ingredients": [
+      {
+        "name": "虾仁",
+        "amount": 100,
+        "unit": "克"
+      },
+      {
+        "name": "玉子豆腐",
+        "amount": 150,
+        "unit": "克"
+      },
+      {
+        "name": "鸡蛋",
+        "amount": 2,
+        "unit": "个"
+      },
+      {
+        "name": "生抽",
+        "amount": 5,
+        "unit": "克"
+      },
+      {
+        "name": "小葱",
+        "amount": 5,
+        "unit": "克"
+      },
+      {
+        "name": "清水",
+        "amount": 130,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "玉子豆腐切片放宽浅耐热碗；虾仁去线吸干，先放另一碗。鸡蛋打散加130 ml温水。",
+      "把蛋液过筛倒在豆腐旁，撇大泡，覆盖耐热盘或盖子防冷凝水滴落。",
+      "水沸后入锅，中火蒸到表面能承托虾仁、内部还会轻晃。此时还未完成熟度检查。",
+      "小心开盖，把虾均匀摆在表面，盖回继续蒸。蛋中心至少71°C，虾肉至少63°C且不透明。",
+      "用隔热手套取碗，淋5 g生抽，撒葱花。本站不泼热油，不追加盐。"
+    ],
+    "tip": "原作者图片、反馈与本站调整配方分开标注；时间仅为观察窗口。",
+    "photo": "shrimp-egg-custard.webp",
+    "source": {
+      "platform": "下厨房",
+      "author": "爱吃水果爱下厨的小蘑菇",
+      "title": "🌸年夜菜（蒸蒸日上）虾仁玉子豆腐蒸蛋🍮",
+      "url": "https://m.xiachufang.com/recipe/106072650/",
+      "image": "https://i2.chuimg.com/d0b28afca63b43eb9ab94d9415c8ed06_3024w_3024h.jpg",
+      "checked": "2026-12-06",
+      "saves": "4.5万",
+      "cooks": "137",
+      "reason": "用蒸制换一次炒菜，练好蛋水比例和分阶段放虾。"
+    },
+    "photoSource": {
+      "platform": "下厨房",
+      "author": "爱吃水果爱下厨的小蘑菇",
+      "title": "🌸年夜菜（蒸蒸日上）虾仁玉子豆腐蒸蛋🍮",
+      "url": "https://m.xiachufang.com/recipe/106072650/",
+      "image": "https://i2.chuimg.com/d0b28afca63b43eb9ab94d9415c8ed06_3024w_3024h.jpg",
+      "checked": "2026-12-06",
+      "saves": "4.5万",
+      "cooks": "137",
+      "reason": "用蒸制换一次炒菜，练好蛋水比例和分阶段放虾。"
+    }
+  },
+  {
+    "id": "winter-melon-soup",
+    "title": "清香冬瓜汤",
+    "category": "汤羹",
+    "minutes": 15,
+    "serves": "2 人共享",
+    "art": "plate",
+    "color": "clay",
+    "tag": "清淡",
+    "blurb": "清水、冬瓜和葱姜就能做，适合作为口味清淡的配汤。",
+    "cardSummary": "清水、冬瓜和葱姜就能做，适合作为口味清淡的配汤。",
+    "role": "搭配豆腐、鱼或鸡肉与主食；冬瓜汤本身不是完整一餐。",
+    "health": "搭配豆腐、鱼或鸡肉与主食；冬瓜汤本身不是完整一餐。",
+    "vegetables": 350,
+    "animal": 0,
+    "oil": 4,
+    "spice": 0,
+    "difficulty": 2,
+    "notes": "没有额外鸡精与浓缩高汤的重咸味。",
+    "ingredients": [
+      {
+        "name": "冬瓜",
+        "amount": 350,
+        "unit": "克"
+      },
+      {
+        "name": "姜",
+        "amount": 5,
+        "unit": "克"
+      },
+      {
+        "name": "小葱",
+        "amount": 5,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 4,
+        "unit": "克"
+      },
+      {
+        "name": "盐",
+        "amount": 0.8,
+        "unit": "克"
+      },
+      {
+        "name": "清水",
+        "amount": 650,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "冬瓜洗净去硬皮和松软籽瓤，切4–5 mm片。姜切片，葱切碎。",
+      "锅内4 g油，姜片短炒出香，再下瓜片翻拌到表面润亮。",
+      "倒650 ml清水煮沸，转中小火，轻搅让瓜片散开。",
+      "煮到边缘半透明、筷子易插入但尚未碎，加入0.8 g盐。",
+      "撒葱花上桌。汤是配餐的一部分，不把一碗清汤当作蛋白或整餐。"
+    ],
+    "tip": "原作者图片、反馈与本站调整配方分开标注；时间仅为观察窗口。",
+    "photo": "winter-melon-soup.webp",
+    "source": {
+      "platform": "下厨房",
+      "author": "手机用户8953_4hfi",
+      "title": "冬瓜汤",
+      "url": "https://m.xiachufang.com/recipe/103499766/",
+      "image": "https://i2.chuimg.com/20c4cd059c4147bdb2afbfedb9567dbb_592w_392h.png",
+      "checked": "2026-12-06",
+      "saves": "1.2万",
+      "cooks": "97",
+      "reason": "清水、冬瓜和葱姜就能做，适合作为口味清淡的配汤。"
+    },
+    "photoSource": {
+      "platform": "下厨房",
+      "author": "手机用户8953_4hfi",
+      "title": "冬瓜汤",
+      "url": "https://m.xiachufang.com/recipe/103499766/",
+      "image": "https://i2.chuimg.com/20c4cd059c4147bdb2afbfedb9567dbb_592w_392h.png",
+      "checked": "2026-12-06",
+      "saves": "1.2万",
+      "cooks": "97",
+      "reason": "清水、冬瓜和葱姜就能做，适合作为口味清淡的配汤。"
+    }
+  },
+  {
+    "id": "sour-spicy-potato",
+    "title": "酸辣土豆丝",
+    "category": "素菜",
+    "minutes": 20,
+    "serves": "2 人共享",
+    "art": "plate",
+    "color": "green",
+    "tag": "酸辣",
+    "blurb": "练细丝、短焯和快炒，酸辣口味给清淡餐桌一点变化。",
+    "cardSummary": "练细丝、短焯和快炒，酸辣口味给清淡餐桌一点变化。",
+    "role": "土豆作为薯类相应减少米饭；另配鱼、豆腐或鸡蛋与叶菜。",
+    "health": "土豆作为薯类相应减少米饭；另配鱼、豆腐或鸡蛋与叶菜。",
+    "vegetables": 50,
+    "animal": 0,
+    "oil": 8,
+    "spice": 1,
+    "difficulty": 2,
+    "notes": "盘底少汁，酸味明显但不过咸。",
+    "ingredients": [
+      {
+        "name": "土豆",
+        "amount": 300,
+        "unit": "克"
+      },
+      {
+        "name": "青椒",
+        "amount": 50,
+        "unit": "克"
+      },
+      {
+        "name": "蒜",
+        "amount": 8,
+        "unit": "克"
+      },
+      {
+        "name": "干辣椒",
+        "amount": 1,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 8,
+        "unit": "克"
+      },
+      {
+        "name": "米醋",
+        "amount": 10,
+        "unit": "克"
+      },
+      {
+        "name": "盐",
+        "amount": 0.8,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "选完好土豆去皮，切薄片再切细丝。流水快速洗两次表面淀粉，沥干；青椒切丝，蒜切末。",
+      "水沸后下土豆丝，变得可弯折、仍有硬度就捞出沥干。锅面炒制还会继续加热。",
+      "锅内8 g油，小火短炒蒜末和干辣椒，香味出来下土豆丝，转中火翻散。",
+      "加入青椒、5 g米醋与0.8 g盐，快速翻拌到土豆无生硬芯，再加余5 g醋。",
+      "立刻装盘。土豆属于薯类，有淀粉；这餐米饭可以按食量减少，另配叶菜与蛋白来源。"
+    ],
+    "tip": "原作者图片、反馈与本站调整配方分开标注；时间仅为观察窗口。",
+    "photo": "sour-spicy-potato.webp",
+    "source": {
+      "platform": "下厨房",
+      "author": "橙moon",
+      "title": "酸辣土豆丝",
+      "url": "https://m.xiachufang.com/recipe/107497074/",
+      "image": "https://i2.chuimg.com/8845126914e3441eb621bd6acdc13e6e_1170w_1425h.jpg",
+      "checked": "2026-12-06",
+      "saves": "10.1万",
+      "cooks": "130",
+      "reason": "练细丝、短焯和快炒，酸辣口味给清淡餐桌一点变化。"
+    },
+    "photoSource": {
+      "platform": "下厨房",
+      "author": "橙moon",
+      "title": "酸辣土豆丝",
+      "url": "https://m.xiachufang.com/recipe/107497074/",
+      "image": "https://i2.chuimg.com/8845126914e3441eb621bd6acdc13e6e_1170w_1425h.jpg",
+      "checked": "2026-12-06",
+      "saves": "10.1万",
+      "cooks": "130",
+      "reason": "练细丝、短焯和快炒，酸辣口味给清淡餐桌一点变化。"
+    }
+  },
+  {
+    "id": "garlic-zucchini",
+    "title": "蒜香西葫芦",
+    "category": "素菜",
+    "minutes": 15,
+    "serves": "2 人共享",
+    "art": "plate",
+    "color": "green",
+    "tag": "蒜香",
+    "blurb": "常见蔬菜换个口感，蒜香轻炒，适合搭配味道较浓的主菜。",
+    "cardSummary": "常见蔬菜换个口感，蒜香轻炒，适合搭配味道较浓的主菜。",
+    "role": "搭配青花椒鱼或黄焖鸡与适量米饭，做餐桌上的清爽一盘。",
+    "health": "搭配青花椒鱼或黄焖鸡与适量米饭，做餐桌上的清爽一盘。",
+    "vegetables": 350,
+    "animal": 0,
+    "oil": 7,
+    "spice": 0,
+    "difficulty": 2,
+    "notes": "蒜香轻，瓜甜味明显。",
+    "ingredients": [
+      {
+        "name": "西葫芦",
+        "amount": 350,
+        "unit": "克"
+      },
+      {
+        "name": "蒜",
+        "amount": 10,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 7,
+        "unit": "克"
+      },
+      {
+        "name": "盐",
+        "amount": 0.7,
+        "unit": "克"
+      },
+      {
+        "name": "米醋",
+        "amount": 3,
+        "unit": "克"
+      }
+    ],
+    "steps": [
+      "瓜洗净去两端，纵剖后检查软籽瓤，需要时挖去，切4 cm长细条。",
+      "不粘锅内7 g油，蒜末短炒到有香味仍浅色。",
+      "倒入瓜条铺开，稍停再翻，让水分散出。此版不经过盐腌，不能照搬原方十几秒的时长。",
+      "加入0.7 g盐翻匀，尝一根确认无生硬味，沿锅边加3 g米醋。",
+      "装盘即吃，配主菜。本站去掉原方糖、蚝油、鸡粉、番茄酱与香油。"
+    ],
+    "tip": "原作者图片、反馈与本站调整配方分开标注；时间仅为观察窗口。",
+    "photo": "garlic-zucchini.webp",
+    "source": {
+      "platform": "下厨房",
+      "author": "爱吃的潘小厨",
+      "title": "小炒西葫芦",
+      "url": "https://m.xiachufang.com/recipe/106163145/",
+      "image": "https://i2.chuimg.com/fd713f93786a464994b6a7da1f8e56ad_2934w_2745h.jpg",
+      "checked": "2026-12-06",
+      "saves": "13.3万",
+      "cooks": "928",
+      "reason": "常见蔬菜换个口感，蒜香轻炒，适合搭配味道较浓的主菜。"
+    },
+    "photoSource": {
+      "platform": "下厨房",
+      "author": "爱吃的潘小厨",
+      "title": "小炒西葫芦",
+      "url": "https://m.xiachufang.com/recipe/106163145/",
+      "image": "https://i2.chuimg.com/fd713f93786a464994b6a7da1f8e56ad_2934w_2745h.jpg",
+      "checked": "2026-12-06",
+      "saves": "13.3万",
+      "cooks": "928",
+      "reason": "常见蔬菜换个口感，蒜香轻炒，适合搭配味道较浓的主菜。"
+    }
+  },
+  {
+    "id": "pumpkin-millet-porridge",
+    "title": "南瓜小米粥",
+    "category": "主食",
+    "minutes": 40,
+    "serves": "2 人共享",
+    "art": "plate",
+    "color": "clay",
+    "tag": "清甜",
+    "blurb": "给主食加一点谷物变化，南瓜与牛奶带来温和甜味，不另加糖。",
+    "cardSummary": "给主食加一点谷物变化，南瓜与牛奶带来温和甜味，不另加糖。",
+    "role": "这是一份主食，配鸡蛋或豆腐和蔬菜；若用它配米饭，注意总主食份量。",
+    "health": "这是一份主食，配鸡蛋或豆腐和蔬菜；若用它配米饭，注意总主食份量。",
+    "vegetables": 200,
+    "animal": 0,
+    "oil": 0,
+    "spice": 0,
+    "difficulty": 2,
+    "notes": "小米熟软，甜味来自南瓜与奶。",
+    "ingredients": [
+      {
+        "name": "小米",
+        "amount": 70,
+        "unit": "克"
+      },
+      {
+        "name": "南瓜",
+        "amount": 200,
+        "unit": "克"
+      },
+      {
+        "name": "低脂牛奶",
+        "amount": 200,
+        "unit": "克"
+      },
+      {
+        "name": "清水",
+        "amount": 650,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "小米快速冲洗，南瓜去硬皮籽切1.5 cm块，牛奶量好冷藏备用。",
+      "650 ml水煮沸，缓慢倒小米并搅拌，转小火留缝煮。",
+      "加入南瓜，保持小泡，每隔几分钟沿底轻搅。煮到小米无硬芯，南瓜筷子可压开。",
+      "加入200 g牛奶轻搅，加热到全锅冒热气、边缘小泡，再关火。压碎部分南瓜增加自然稠度。",
+      "盛碗稍降温再吃。本站不加糖盐，配一份鸡蛋或豆制品与蔬菜；原图肉桂为参考装饰，本站省去。"
+    ],
+    "tip": "原作者图片、反馈与本站调整配方分开标注；时间仅为观察窗口。",
+    "photo": "pumpkin-millet-porridge.webp",
+    "source": {
+      "platform": "下厨房",
+      "author": "米瑞食记",
+      "title": "小米南瓜粥",
+      "url": "https://m.xiachufang.com/recipe/262726/",
+      "image": "https://i2.chuimg.com/539100fe873411e6a9a10242ac110002_690w_456h.jpg",
+      "checked": "2026-12-06",
+      "saves": "4454",
+      "cooks": "33",
+      "reason": "给主食加一点谷物变化，南瓜与牛奶带来温和甜味，不另加糖。"
+    },
+    "photoSource": {
+      "platform": "下厨房",
+      "author": "米瑞食记",
+      "title": "小米南瓜粥",
+      "url": "https://m.xiachufang.com/recipe/262726/",
+      "image": "https://i2.chuimg.com/539100fe873411e6a9a10242ac110002_690w_456h.jpg",
+      "checked": "2026-12-06",
+      "saves": "4454",
+      "cooks": "33",
+      "reason": "给主食加一点谷物变化，南瓜与牛奶带来温和甜味，不另加糖。"
+    }
+  },
+  {
+    "id": "shiitake-chicken-rice",
+    "title": "香菇鸡肉焖饭",
+    "category": "主食",
+    "minutes": 50,
+    "serves": "2 人共享",
+    "art": "plate",
+    "color": "clay",
+    "tag": "咸鲜",
+    "blurb": "米饭、鸡肉与菌菇一起安排，适合想省一道菜的日子。",
+    "cardSummary": "米饭、鸡肉与菌菇一起安排，适合想省一道菜的日子。",
+    "role": "另配绿叶菜；此配方已含米饭，不再另加同等份主食。",
+    "health": "另配绿叶菜；此配方已含米饭，不再另加同等份主食。",
+    "vegetables": 100,
+    "animal": 200,
+    "oil": 8,
+    "spice": 0,
+    "difficulty": 2,
+    "notes": "饭粒熟透、浇头分布均匀、不水汪。",
+    "ingredients": [
+      {
+        "name": "大米",
+        "amount": 150,
+        "unit": "克"
+      },
+      {
+        "name": "去骨鸡腿肉",
+        "amount": 200,
+        "unit": "克"
+      },
+      {
+        "name": "鲜香菇",
+        "amount": 100,
+        "unit": "克"
+      },
+      {
+        "name": "胡萝卜",
+        "amount": 100,
+        "unit": "克"
+      },
+      {
+        "name": "姜",
+        "amount": 8,
+        "unit": "克"
+      },
+      {
+        "name": "小葱",
+        "amount": 5,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 8,
+        "unit": "克"
+      },
+      {
+        "name": "生抽",
+        "amount": 10,
+        "unit": "克"
+      },
+      {
+        "name": "清水",
+        "amount": 240,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "150 g米淘洗后放电饭煲，按设备对应水线加水；约200 ml是起始参考。启动完整煮饭程序，期间备鸡菇。",
+      "鸡切2 cm块，拌5 g生抽与姜丝，冷藏10分钟；鲜香菇切片、胡萝卜切丁，葱另放。",
+      "锅内8 g油，下鸡块翻炒，再加香菇和胡萝卜。倒40 ml水及余5 g生抽，盖锅短煨。",
+      "较厚鸡块中心达到74°C后才盛出。待电饭煲完整程序结束，将熟浇头放在熟饭上，加盖静置约5分钟吸香。",
+      "撒葱翻拌，另配一大盘叶菜。米饭已在配方中，不必再配另一份主食。"
+    ],
+    "tip": "原作者图片、反馈与本站调整配方分开标注；时间仅为观察窗口。",
+    "photo": "shiitake-chicken-rice.webp",
+    "source": {
+      "platform": "下厨房",
+      "author": "0夏天0",
+      "title": "香菇滑鸡饭",
+      "url": "https://m.xiachufang.com/recipe/100049947/",
+      "image": "https://i2.chuimg.com/6807f85c880c11e6a9a10242ac110002_600w_400h.jpg",
+      "checked": "2026-12-06",
+      "saves": "3488",
+      "cooks": "55",
+      "reason": "米饭、鸡肉与菌菇一起安排，适合想省一道菜的日子。"
+    },
+    "photoSource": {
+      "platform": "下厨房",
+      "author": "0夏天0",
+      "title": "香菇滑鸡饭",
+      "url": "https://m.xiachufang.com/recipe/100049947/",
+      "image": "https://i2.chuimg.com/6807f85c880c11e6a9a10242ac110002_600w_400h.jpg",
+      "checked": "2026-12-06",
+      "saves": "3488",
+      "cooks": "55",
+      "reason": "米饭、鸡肉与菌菇一起安排，适合想省一道菜的日子。"
+    }
+  },
+  {
+    "id": "green-peppercorn-bass",
+    "title": "青花椒鲈鱼",
+    "category": "荤菜",
+    "minutes": 30,
+    "serves": "2 人共享",
+    "art": "plate",
+    "color": "clay",
+    "tag": "椒麻鲜香",
+    "blurb": "清蒸鱼之外的椒香选择，鱼片薄浆、微沸煮熟，麻度可以调整。",
+    "cardSummary": "清蒸鱼之外的椒香选择，鱼片薄浆、微沸煮熟，麻度可以调整。",
+    "role": "这道菜已有鱼与配菜，米饭适量；再配清淡瓜菜，避免同桌多道麻辣重味。",
+    "health": "这道菜已有鱼与配菜，米饭适量；再配清淡瓜菜，避免同桌多道麻辣重味。",
+    "vegetables": 200,
+    "animal": 300,
+    "oil": 10,
+    "spice": 1,
+    "difficulty": 2,
+    "notes": "鱼熟嫩，椒香鲜明但不靠厚油层。",
+    "ingredients": [
+      {
+        "name": "鲈鱼净肉",
+        "amount": 300,
+        "unit": "克"
+      },
+      {
+        "name": "生菜",
+        "amount": 200,
+        "unit": "克"
+      },
+      {
+        "name": "鲜香菇",
+        "amount": 100,
+        "unit": "克"
+      },
+      {
+        "name": "青花椒",
+        "amount": 2,
+        "unit": "克"
+      },
+      {
+        "name": "姜",
+        "amount": 10,
+        "unit": "克"
+      },
+      {
+        "name": "蒜",
+        "amount": 10,
+        "unit": "克"
+      },
+      {
+        "name": "食用油",
+        "amount": 10,
+        "unit": "克"
+      },
+      {
+        "name": "盐",
+        "amount": 1.2,
+        "unit": "克"
+      },
+      {
+        "name": "玉米淀粉",
+        "amount": 4,
+        "unit": "克"
+      },
+      {
+        "name": "清水",
+        "amount": 550,
+        "unit": "毫升"
+      }
+    ],
+    "steps": [
+      "买处理好的鲈鱼净肉，检查并拔去可见刺，斜刀切约3 mm片。生菜洗净撕块，鲜菇切片，姜蒜切片。",
+      "鱼片轻吸水，拌0.4 g盐、10 ml清水和4 g淀粉，轻抓到薄薄附着，冷藏10分钟。青花椒分1 g打底、1 g后加。",
+      "锅内10 g油，小火炒姜蒜与1 g青花椒约20–30秒，香味出来加余540 ml水。沸后下香菇煮软，再下生菜煮熟，捞到大碗。",
+      "汤重新烧热后调成微沸，鱼片逐片放入，不堆成团。表面定形后轻推，较厚片中心达到63°C；加入余0.8 g盐与剩余青花椒，短煮出香。",
+      "把鱼片铺在熟菜上，加入适量清汤。青花椒可挑掉，吃时继续留意鱼刺。照片为另一份白灼鲈鱼参考，本站是定量油的清汤版。"
+    ],
+    "tip": "原作者图片、反馈与本站调整配方分开标注；时间仅为观察窗口。",
+    "photo": "green-peppercorn-bass.webp",
+    "source": {
+      "platform": "下厨房",
+      "author": "hey_its-me",
+      "title": "水煮鱼（沸腾鱼版）",
+      "url": "https://m.xiachufang.com/recipe/103718351/",
+      "image": "https://i2.chuimg.com/e0099dacca8d4ef2b0959b330f8c6433_1280w_1024h.jpg",
+      "checked": "2026-12-06",
+      "saves": "9.8万",
+      "cooks": "1405",
+      "reason": "清蒸鱼之外的椒香选择，鱼片薄浆、微沸煮熟，麻度可以调整。"
+    },
+    "photoSource": {
+      "platform": "什么值得买",
+      "author": "猫仔仔",
+      "title": "白灼鲈鱼片成品参考",
+      "url": "https://post.smzdm.com/p/a7pnvxkg/",
+      "image": "https://qnam.smzdm.com/202410/08/6705438784e897654.jpg_e1080.jpg",
+      "checked": "2026-12-06"
+    }
   }
 ]
